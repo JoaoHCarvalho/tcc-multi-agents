@@ -1,0 +1,8 @@
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+se n der
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+python -m pip install --upgrade pip
+pip install langchain langchain-core langchain-google-genai langgraph google-genai python-dotenv psutil openpyxl tenacity
+.env
+GOOGLE_API_KEY=a chave
