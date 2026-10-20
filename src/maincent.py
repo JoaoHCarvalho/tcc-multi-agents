@@ -6,7 +6,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-
+from task1 import TAREFAS
 # ==========================================
 # CARREGAR .ENV
 # ==========================================
@@ -29,19 +29,9 @@ def main():
     # ==========================================
 
     tarefa_id = "T01"
+    execucao = 1
 
-    execucao = 10
-
-    tarefa = """
-Uma biblioteca universitária deseja desenvolver
-um sistema para recomendar livros aos estudantes.
-
-Proponha uma solução considerando:
-
-- personalização;
-- desempenho;
-- facilidade de manutenção.
-"""
+    tarefa = TAREFAS[tarefa_id]
 
     # ==========================================
     # EXECUTAR ARQUITETURA
