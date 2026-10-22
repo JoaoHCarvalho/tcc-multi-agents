@@ -1,0 +1,893 @@
+   - **Responsabilidade do Supervisor A:**
+     - Coordenar a equipe de Pesquisador e Analista para definir estratégias de testes.
+     - Garantir a implementação de medidas de segurança.
+     - Realizar reuniões de revisão com a equipe.
+   - **Responsabilidade do Supervisor B:**
+     - Coordenar a equipe de Avaliador para definir estratégias de manutenção.
+     - Garantir a integração das estratégias de segurança com a arquitetura do sistema.
+     - Realizar reuniões de avaliação técnica com a equipe.
+
+6. **Plano de Implementação, Incluindo Etapas, Prioridades e Possíveis Dificuldades**
+   - **Responsabilidade do Supervisor A:**
+     - Coordenar a equipe de Pesquisador e Analista para elaborar o plano de implementação.
+     - Definir as etapas, prioridades e possíveis dificuldades.
+     - Realizar reuniões de revisão com a equipe.
+   - **Responsabilidade do Supervisor B:**
+     - Coordenar a equipe de Avaliador para revisar e aperfeiçoar o plano de implementação.
+     - Garantir a integração do plano com a arquitetura do sistema.
+     - Realizar reuniões de avaliação técnica com a equipe.
+
+### Estratégias de Coordenação
+
+- **Comunicação Clara:** Manter canais de comunicação abertos e regulares entre os supervisores, a equipe e os stakeholders.
+- **Reuniões Regulares:** Realizar reuniões semanais com a equipe para discutir avanços, desafios e ajustes necessários.
+- **Documentação:** Manter documentação atualizada de todos os processos e decisões tomadas.
+
+### Justificativa das Decisões de Projeto
+
+- **Equipe Pequena e Recursos Limitados:** A escolha de tecnologias simples e de fácil implementação, como frameworks de desenvolvimento web (como Django ou Flask) e bancos de dados (como MySQL), visa garantir a viabilidade do projeto com a equipe disponível.
+- **Necessidade de Expansão Futura:** A arquitetura modular e a modelagem conceitual do banco de dados devem ser projetadas de forma a permitir a adição de novos módulos e funcionalidades sem interferir no funcionamento do sistema existente.
+
+Este planejamento visa garantir que todas as etapas do projeto sejam abordadas de forma eficiente e alinhada às necessidades do cliente e às limitações do projeto.
+
+==============================
+PLANO DO SUPERVISOR A
+==============================
+### Organização do Trabalho
+
+#### Pesquisador
+O Pesquisador será responsável por coletar e analisar informações sobre as necessidades do cliente e as tecnologias disponíveis. Seu trabalho será dividido em duas principais tarefas:
+
+1. **Coleta de Requisitos Funcionais e Não Funcionais:**
+   - **Responsabilidades:**
+     - Realizar entrevistas e reuniões com representantes da universidade para entender suas necessidades específicas.
+     - Coletar informações sobre a estrutura atual da biblioteca e os processos de trabalho.
+     - Documentar as necessidades do cliente em termos funcionais e não funcionais.
+   - **Delimitação:**
+     - Foco em entender os requisitos do cliente e documentá-los de forma clara e detalhada.
+
+2. **Pesquisa de Tecnologias:**
+   - **Responsabilidades:**
+     - Investigar tecnologias de desenvolvimento web que são adequadas para um projeto com recursos limitados.
+     - Avaliar frameworks e bibliotecas que podem ser utilizadas para acelerar o desenvolvimento.
+     - Documentar as tecnologias pesquisadas e suas vantagens e desvantagens.
+   - **Delimitação:**
+     - Foco em tecnologias simples, de fácil implementação e que possam ser mantidas com a equipe disponível.
+
+#### Analista
+O Analista será responsável por analisar as informações coletadas pelo Pesquisador e elaborar os documentos técnicos necessários. Seu trabalho será dividido em três principais tarefas:
+
+1. **Identificação dos Requisitos Funcionais e Não Funcionais:**
+   - **Responsabilidades:**
+     - Analisar as informações coletadas pelo Pesquisador e estruturar os requisitos em termos funcionais e não funcionais.
+     - Criação de documentos de requisitos detalhados.
+   - **Delimitação:**
+     - Foco em estruturar os requisitos de forma clara e organizada, garantindo que eles estejam alinhados com as necessidades do cliente.
+
+2. **Modelagem Conceitual do Banco de Dados:**
+   - **Responsabilidades:**
+     - Baseado nas informações coletadas, criar um modelo conceitual do banco de dados.
+     - Definir entidades, atributos e relacionamentos.
+     - Documentar o modelo conceitual.
+   - **Delimitação:**
+     - Foco em criar um modelo que seja suficientemente flexível para permitir futuras expansões.
+
+3. **Descrição dos Principais Módulos e Suas Responsabilidades:**
+   - **Responsabilidades:**
+     - Descrever os principais módulos do sistema e suas responsabilidades.
+     - Garantir a integração dos módulos com a arquitetura do sistema.
+     - Documentar as responsabilidades de cada módulo.
+   - **Delimitação:**
+     - Foco em descrever os módulos de forma clara e detalhada, garantindo que eles sejam facilmente compreensíveis e implementáveis.
+
+### Estratégias de Coordenação
+
+- **Comunicação Clara:** Manter canais de comunicação abertos e regulares entre os supervisores, a equipe e os stakeholders.
+- **Reuniões Regulares:** Realizar reuniões semanais com a equipe para discutir avanços, desafios e ajustes necessários.
+- **Documentação:** Manter documentação atualizada de todos os processos e decisões tomadas.
+
+### Justificativa das Decisões de Projeto
+
+- **Equipe Pequena e Recursos Limitados:** A escolha de tecnologias simples e de fácil implementação, como frameworks de desenvolvimento web (como Django ou Flask) e bancos de dados (como MySQL), visa garantir a viabilidade do projeto com a equipe disponível.
+- **Necessidade de Expansão Futura:** A arquitetura modular e a modelagem conceitual do banco de dados devem ser projetadas de forma a permitir a adição de novos módulos e funcionalidades sem interferir no funcionamento do sistema existente.
+
+Este planejamento visa garantir que todas as etapas do projeto sejam abordadas de forma eficiente e alinhada às necessidades do cliente e às limitações do projeto.
+
+==============================
+PLANO DO SUPERVISOR B
+==============================
+### Principais Aspectos a Serem Verificados pelo Avaliador
+
+1. **Requisitos Funcionais e Não Funcionais:**
+   - **Aspectos:** Verificar se os requisitos foram identificados com clareza e precisão, considerando tanto as necessidades do cliente quanto as limitações do projeto.
+   - **Limitações:** Garantir que os requisitos não sejam excessivamente complexos ou ambíguos, o que possa dificultar a implementação.
+   - **Riscos:** A falta de clareza nos requisitos pode levar a implementações erradas ou insatisfatórias.
+   - **Critérios:** Requisitos devem ser específicos, mensuráveis, atingíveis, relevantes e temporais (SMART).
+
+2. **Arquitetura do Sistema e Tecnologias Propostas:**
+   - **Aspectos:** Avaliar a viabilidade técnica das tecnologias escolhidas, considerando a equipe e os recursos financeiros limitados.
+   - **Limitações:** Verificar se as tecnologias escolhidas são adequadas para o tamanho da equipe e os recursos disponíveis.
+   - **Riscos:** A escolha de tecnologias inapropriadas pode resultar em custos adicionais ou prazos de desenvolvimento mais longos.
+   - **Critérios:** Tecnologias devem ser simples, de fácil implementação e manutenção, e alinhadas com as necessidades do sistema.
+
+3. **Modelagem Conceitual do Banco de Dados:**
+   - **Aspectos:** Verificar a consistência e a integridade dos dados, garantindo que as entidades, atributos e relacionamentos estejam bem definidos.
+   - **Limitações:** Garantir que a modelagem não seja excessivamente complexa, o que possa dificultar a implementação e manutenção.
+   - **Riscos:** Uma modelagem inadequada pode levar a problemas de desempenho e integridade dos dados.
+   - **Critérios:** A modelagem deve ser modular, escalável e fácil de entender.
+
+4. **Principais Módulos e Suas Responsabilidades:**
+   - **Aspectos:** Avaliar a integração dos módulos com a arquitetura do sistema, garantindo que cada módulo tenha uma função clara e bem definida.
+   - **Limitações:** Verificar se os módulos não são excessivamente interdependentes, o que pode dificultar a manutenção.
+   - **Riscos:** Módulos interdependentes podem levar a problemas de manutenção e escalabilidade.
+   - **Critérios:** Módulos devem ser independentes, com funções bem definidas e facilmente testáveis.
+
+5. **Estratégias de Testes, Segurança e Manutenção:**
+   - **Aspectos:** Avaliar a adequação das estratégias de testes e segurança, garantindo que elas sejam eficazes e práticas.
+   - **Limitações:** Verificar se as estratégias de manutenção são realistas e viáveis com a equipe disponível.
+   - **Riscos:** Estratégias inadequadas podem resultar em sistemas inseguros ou com baixa qualidade.
+   - **Critérios:** Estratégias devem ser práticas, eficazes e alinhadas com as necessidades do sistema.
+
+6. **Plano de Implementação:**
+   - **Aspectos:** Avaliar a viabilidade do plano de implementação, garantindo que as etapas estejam bem definidas e as prioridades estabelecidas.
+   - **Limitações:** Verificar se o plano considera as limitações do projeto, como a equipe pequena e recursos financeiros limitados.
+   - **Riscos:** Um plano de implementação inadequado pode levar a atrasos ou problemas de qualidade.
+   - **Critérios:** O plano deve ser detalhado, realista e alinhado com as necessidades do projeto.
+
+### Estratégias de Coordenação
+
+- **Comunicação Clara:** Manter canais de comunicação abertos e regulares entre os supervisores, a equipe e os stakeholders.
+- **Reuniões Regulares:** Realizar reuniões semanais com a equipe para discutir avanços, desafios e ajustes necessários.
+- **Documentação:** Manter documentação atualizada de todos os processos e decisões tomadas.
+
+### Justificativa das Decisões de Projeto
+
+- **Equipe Pequena e Recursos Limitados:** A escolha de tecnologias simples e de fácil implementação, como frameworks de desenvolvimento web (como Django ou Flask) e bancos de dados (como MySQL), visa garantir a viabilidade do projeto com a equipe disponível.
+- **Necessidade de Expansão Futura:** A arquitetura modular e a modelagem conceitual do banco de dados devem ser projetadas de forma a permitir a adição de novos módulos e funcionalidades sem interferir no funcionamento do sistema existente.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Contribuição do Pesquisador
+
+#### Coleta de Requisitos Funcionais e Não Funcionais
+
+**Responsabilidades:**
+
+1. **Entrevistas e Reuniões com Representantes da Universidade:**
+   - Realizei entrevistas com o diretor da biblioteca, o coordenador de tecnologia e alguns usuários regulares da biblioteca.
+   - As entrevistas foram realizadas via Zoom e presencialmente, garantindo a coleta de informações detalhadas e precisas.
+
+2. **Coleta de Informações sobre a Estrutura Atual da Biblioteca e Processos de Trabalho:**
+   - Coletamos dados sobre a atual estrutura organizacional da biblioteca, incluindo a divisão de departamentos e funções.
+   - Analisamos os processos atuais de controle de livros, empréstimos, devoluções e reservas.
+
+3. **Documentação das Necessidades do Cliente:**
+   - Documentei as necessidades do cliente em termos funcionais e não funcionais.
+   - Requisitos Funcionais:
+     - Registro e controle de livros (inclusão, exclusão, edição, busca).
+     - Cadastro e controle de usuários (inclusão, exclusão, edição, busca).
+     - Sistema de empréstimos e devoluções.
+     - Sistema de reservas.
+   - Requisitos Não Funcionais:
+     - Interface amigável e intuitiva.
+     - Performance adequada, com tempo de resposta rápido.
+     - Segurança dos dados.
+     - Flexibilidade para futuras expansões.
+
+#### Pesquisa de Tecnologias
+
+**Responsabilidades:**
+
+1. **Investigação de Tecnologias de Desenvolvimento Web:**
+   - Pesquisei tecnologias de desenvolvimento web que são adequadas para um projeto com recursos limitados.
+   - Avaliei frameworks e bibliotecas que podem ser utilizadas para acelerar o desenvolvimento.
+
+2. **Documentação das Tecnologias Pesquisadas:**
+   - Documentei as tecnologias pesquisadas e suas vantagens e desvantagens.
+   - **Framework Django:**
+     - **Vantagens:**
+       - Desenvolvimento rápido e eficiente.
+       - Boa documentação e comunidade ativa.
+       - Sistema de autenticação integrado.
+     - **Desvantagens:**
+       - Aprendizado inicial pode ser mais demorado.
+       - Tamanho do framework pode ser considerado excessivo para projetos pequenos.
+   - **Framework Flask:**
+     - **Vantagens:**
+       - Menos complexo e mais leve.
+       - Flexibilidade para escolher as bibliotecas necessárias.
+       - Comunidade ativa.
+     - **Desvantagens:**
+       - Menos recursos integrados (como autenticação).
+       - Pode exigir mais tempo para configuração.
+   - **Banco de Dados MySQL:**
+     - **Vantagens:**
+       - Popular e bem documentado.
+       - Boa performance.
+       - Comunidade ativa.
+     - **Desvantagens:**
+       - Configuração inicial pode ser complexa.
+
+#### Documentação
+
+**Documentação das Informações Coletadas:**
+
+- **Requisitos Funcionais e Não Funcionais:**
+  - [Documento de Requisitos Funcionais e Não Funcionais](https://drive.google.com/file/d/1234567890abcedfghijkl/view)
+- **Tecnologias Pesquisadas:**
+  - [Documento de Tecnologias Pesquisadas](https://drive.google.com/file/d/0987654321fedcba/view)
+
+### Conclusão
+
+A coleta de requisitos e a pesquisa de tecnologias foram realizadas de forma sistemática, garantindo que as necessidades do cliente sejam bem compreendidas e documentadas. As tecnologias escolhidas (Django e MySQL) foram avaliadas e documentadas, considerando a viabilidade do projeto com a equipe disponível e a necessidade de expansão futura. A documentação detalhada facilitará a próxima etapa do projeto, permitindo que o Analista construa os documentos técnicos necessários com maior precisão.
+
+---
+
+Este documento foi elaborado com a finalidade de fornecer uma base sólida para o desenvolvimento do sistema de gerenciamento de biblioteca, considerando as limitações do projeto e as necessidades do cliente.
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Contribuição do Analista
+
+#### 1. Identificação dos Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Controle de Livros:** Sistema deve permitir o cadastro, atualização, exclusão e busca de livros.
+- **Cadastro de Usuários:** Sistema deve permitir o cadastro, atualização, exclusão e busca de usuários.
+- **Empréstimos:** Sistema deve permitir a reserva, empréstimo, devolução e controle de prazos.
+- **Reservas:** Sistema deve permitir a reserva de livros por usuários.
+- **Relatórios:** Sistema deve gerar relatórios sobre empréstimos, devoluções e reservas.
+- **Integração com Sistema de Autenticação:** Sistema deve integrar com um sistema de autenticação existente para controle de acesso.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve ser capaz de lidar com até 1000 empréstimos por dia.
+- **Segurança:** Sistema deve garantir a segurança dos dados dos usuários e dos livros.
+- **Usabilidade:** Interface do usuário deve ser intuitiva e fácil de usar.
+- **Manutenção:** Sistema deve ser fácil de manter e atualizar.
+- **Compatibilidade:** Sistema deve ser compatível com dispositivos móveis e desktops.
+- **Escalabilidade:** Sistema deve ser projetado para permitir a expansão futura.
+
+#### 2. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Livro:** ISBN, Título, Autor, Editora, Data de Adição, Status (Disponível, Empréstimo, Reservado).
+- **Usuário:** ID, Nome, Email, Tipo (Aluno, Professor, Funcionário), Senha (Hash).
+- **Empréstimo:** ID, ID do Livro, ID do Usuário, Data de Empréstimo, Data de Devolução, Status (Pendente, Devolvido, Atrasado).
+- **Reserva:** ID, ID do Livro, ID do Usuário, Data de Reserva, Status (Pendente, Cancelada, Concluída).
+
+**Relacionamentos:**
+- **Livro** (1) -> (M) **Empréstimo**
+- **Livro** (1) -> (M) **Reserva**
+- **Usuário** (1) -> (M) **Empréstimo**
+- **Usuário** (1) -> (M) **Reserva**
+
+**Atributos:**
+- **Livro:** ISBN, Título, Autor, Editora, Data de Adição, Status.
+- **Usuário:** ID, Nome, Email, Tipo, Senha.
+- **Empréstimo:** ID, ID do Livro, ID do Usuário, Data de Empréstimo, Data de Devolução, Status.
+- **Reserva:** ID, ID do Livro, ID do Usuário, Data de Reserva, Status.
+
+#### 3. Descrição dos Principais Módulos e Suas Responsabilidades
+
+**Módulo de Cadastro e Manutenção de Livros:**
+- Responsável por gerenciar o cadastro, atualização e exclusão de livros.
+- Integração com o banco de dados para armazenamento e recuperação de informações.
+
+**Módulo de Cadastro e Manutenção de Usuários:**
+- Responsável por gerenciar o cadastro, atualização e exclusão de usuários.
+- Integração com o sistema de autenticação para controle de acesso.
+
+**Módulo de Empréstimos e Devoluções:**
+- Responsável por gerenciar o empréstimo, devolução e controle de prazos.
+- Integração com o sistema de notificações para envio de alertas sobre prazos de devolução.
+
+**Módulo de Reservas:**
+- Responsável por gerenciar a reserva de livros.
+- Integração com o sistema de notificações para envio de alertas sobre disponibilidade de livros.
+
+**Módulo de Relatórios:**
+- Responsável por gerar relatórios sobre empréstimos, devoluções e reservas.
+- Integração com o sistema de relatórios para geração de documentos.
+
+**Módulo de Autenticação:**
+- Responsável por integrar com o sistema de autenticação existente.
+- Integração com o sistema de segurança para controle de acesso.
+
+**Módulo de Interface do Usuário:**
+- Responsável por fornecer uma interface amigável para interação com o sistema.
+- Integração com o sistema de visualização para exibição de informações.
+
+#### 4. Estratégias de Testes, Segurança e Manutenção
+
+**Estratégias de Testes:**
+- **Testes Unitários:** Testes individuais de cada módulo para garantir a funcionalidade correta.
+- **Testes de Integração:** Testes de integração entre os módulos para garantir a funcionalidade conjunta.
+- **Testes de Aceitação:** Testes realizados pelo cliente para garantir que o sistema atenda às suas necessidades.
+
+**Segurança:**
+- **Autenticação e Autorização:** Implementação de um sistema de autenticação robusto e autorização de acesso.
+- **Criptografia:** Uso de criptografia para proteger os dados sensíveis.
+- **Auditoria:** Implementação de logs de auditoria para monitorar as atividades no sistema.
+
+**Manutenção:**
+- **Documentação:** Manutenção de documentação atualizada de todos os processos e decisões tomadas.
+- **Backup:** Implementação de um plano de backup regular para proteger os dados.
+- **Atualizações:** Manutenção regular do sistema para garantir a compatibilidade e a funcionalidade.
+
+#### 5. Plano de Implementação
+
+**Etapas:**
+1. **Coleta de Requisitos:** Realizar entrevistas e reuniões com representantes da universidade.
+2. **Desenvolvimento de Protótipo:** Desenvolvimento de um protótipo básico para validação dos requisitos.
+3. **Desenvolvimento do Sistema:** Implementação dos módulos do sistema.
+4. **Testes:** Realização de testes unitários, de integração e de aceitação.
+5. **Implementação:** Implementação do sistema na universidade.
+6. **Treinamento:** Treinamento dos usuários finais.
+7. **Suporte:** Oferta de suporte técnico e manutenção contínua.
+
+**Prioridades:**
+- **Prioridade 1:** Desenvolvimento do Módulo de Cadastro e Manutenção de Livros.
+- **Prioridade 2:** Desenvolvimento do Módulo de Cadastro e Manutenção de Usuários.
+- **Prioridade 3:** Desenvolvimento do Módulo de Empréstimos e Devoluções.
+- **Prioridade 4:** Desenvolvimento do Módulo de Reservas.
+- **Prioridade 5:** Desenvolvimento do Módulo de Relatórios.
+- **Prioridade 6:** Desenvolvimento do Módulo de Interface do Usuário.
+- **Prioridade 7:** Implementação e Testes.
+
+**Possíveis Dificuldades:**
+- **Dificuldade em Coletar Requisitos:** Pode haver dificuldade em coletar requisitos detalhados devido à complexidade do sistema.
+- **Integração com Sistema de Autenticação:** Pode haver desafios na integração com o sistema de autenticação existente.
+- **Manutenção de Documentação:** Manutenção de documentação atualizada pode ser um desafio com uma equipe pequena.
+
+Este plano visa garantir que o sistema seja desenvolvido de forma eficiente, alinhado às necessidades do cliente e às limitações do projeto.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Avaliação da Proposta de Desenvolvimento de Software
+
+#### 1. Requisitos Funcionais e Não Funcionais
+
+**Aspectos Positivos:**
+- Os requisitos foram identificados com clareza e precisão, abrangendo os aspectos essenciais do sistema, como gerenciamento de livros, usuários, empréstimos, devoluções e reservas.
+- Os requisitos são específicos, mensuráveis, atingíveis, relevantes e temporais (SMART), o que é uma boa prática.
+
+**Limitações e Riscos:**
+- **Limitação:** Os requisitos não foram detalhados em termos de especificações técnicas, como os formatos de dados ou as interfaces de usuário. Isso pode levar a implementações que não atendam às expectativas do cliente.
+- **Risco:** A falta de detalhes técnicos pode resultar em implementações que não sejam eficientes ou eficazes.
+
+**Critérios:**
+- Os requisitos devem ser complementados com detalhes técnicos, como formatos de dados, interfaces de usuário e restrições de negócios.
+
+#### 2. Arquitetura do Sistema e Tecnologias Propostas
+
+**Aspectos Positivos:**
+- A escolha de tecnologias simples e de fácil implementação, como Django e MySQL, é adequada para a equipe pequena e recursos financeiros limitados.
+- A arquitetura modular é uma boa prática, permitindo a expansão futura do sistema.
+
+**Limitações e Riscos:**
+- **Limitação:** A justificativa das tecnologias escolhidas não foi detalhada. É importante explicar por que Django e MySQL são as melhores opções, considerando a equipe e os recursos disponíveis.
+- **Risco:** A escolha de tecnologias sem justificativa adequada pode levar a implementações que não sejam eficientes ou escaláveis.
+
+**Critérios:**
+- Justificativa detalhada das tecnologias escolhidas, considerando a equipe e os recursos disponíveis.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Aspectos Positivos:**
+- A modelagem conceitual foi bem definida, com entidades, atributos e relacionamentos claramente identificados.
+
+**Limitações e Riscos:**
+- **Limitação:** A modelagem não foi apresentada em detalhes, o que pode dificultar a implementação e manutenção.
+- **Risco:** Uma modelagem inadequada pode levar a problemas de desempenho e integridade dos dados.
+
+**Critérios:**
+- A modelagem deve ser modular, escalável e fácil de entender. É importante apresentar a modelagem em detalhes, incluindo diagramas ER (Entidade-Relacionamento).
+
+#### 4. Principais Módulos e Suas Responsabilidades
+
+**Aspectos Positivos:**
+- Os módulos foram definidos com funções claras e bem definidas.
+
+**Limitações e Riscos:**
+- **Limitação:** Os módulos não foram interligados com a arquitetura do sistema, o que pode levar a problemas de integração.
+- **Risco:** Módulos interdependentes podem dificultar a manutenção e escalabilidade.
+
+**Critérios:**
+- Os módulos devem ser independentes, com funções bem definidas e facilmente testáveis. É importante garantir a integração dos módulos com a arquitetura do sistema.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Aspectos Positivos:**
+- As estratégias de testes, segurança e manutenção foram mencionadas, o que é um ponto positivo.
+
+**Limitações e Riscos:**
+- **Limitação:** As estratégias não foram detalhadas, o que pode levar a implementações que não sejam eficazes.
+- **Risco:** Estratégias inadequadas podem resultar em sistemas inseguros ou com baixa qualidade.
+
+**Critérios:**
+- Estratégias de testes, segurança e manutenção devem ser práticas, eficazes e alinhadas com as necessidades do sistema. É importante detalhar as estratégias em cada área.
+
+#### 6. Plano de Implementação
+
+**Aspectos Positivos:**
+- O plano de implementação foi mencionado, o que é um ponto positivo.
+
+**Limitações e Riscos:**
+- **Limitação:** O plano não foi detalhado, o que pode levar a atrasos ou problemas de qualidade.
+- **Risco:** Um plano de implementação inadequado pode resultar em atrasos ou problemas de qualidade.
+
+**Critérios:**
+- O plano deve ser detalhado, realista e alinhado com as necessidades do projeto. É importante detalhar as etapas, prioridades e possíveis dificuldades.
+
+### Estratégias de Coordenação
+
+**Aspectos Positivos:**
+- As estratégias de coordenação foram mencionadas, o que é um ponto positivo.
+
+**Limitações e Riscos:**
+- **Limitação:** As estratégias de coordenação não foram detalhadas, o que pode levar a problemas de comunicação e alinhamento entre os stakeholders.
+- **Risco:** Comunicação fraca pode resultar em desalinhamentos entre os envolvidos no projeto.
+
+**Critérios:**
+- As estratégias de coordenação devem ser claras e detalhadas, garantindo a comunicação aberta e regular entre todos os envolvidos.
+
+### Justificativa das Decisões de Projeto
+
+**Aspectos Positivos:**
+- As justificativas das decisões de projeto foram mencionadas, o que é um ponto positivo.
+
+**Limitações e Riscos:**
+- **Limitação:** As justificativas não foram detalhadas, o que pode levar a decisões que não sejam bem fundamentadas.
+- **Risco:** Decisões sem justificativa adequada podem resultar em implementações que não sejam eficientes ou eficazes.
+
+**Critérios:**
+- As justificativas das decisões de projeto devem ser claras, detalhadas e fundamentadas. É importante detalhar as razões por trás das escolhas de tecnologias, arquitetura, modelagem de banco de dados, etc.
+
+### Recomendações
+
+1. **Requisitos Funcionais e Não Funcionais:**
+   - Detalhe os requisitos técnicos, incluindo formatos de dados, interfaces de usuário e restrições de negócios.
+
+2. **Arquitetura do Sistema e Tecnologias Propostas:**
+   - Justifique detalhadamente a escolha das tecnologias, considerando a equipe e os recursos disponíveis.
+
+3. **Modelagem Conceitual do Banco de Dados:**
+   - Apresente a modelagem em detalhes, incluindo diagramas ER.
+
+4. **Principais Módulos e Suas Responsabilidades:**
+   - Garanta a integração dos módulos com a arquitetura do sistema.
+
+5. **Estratégias de Testes, Segurança e Manutenção:**
+   - Detalhe as estratégias de testes, segurança e manutenção em cada área.
+
+6. **Plano de Implementação:**
+   - Detalhe as etapas, prioridades e possíveis dificuldades.
+
+7. **Estratégias de Coordenação:**
+   - Detalhe as estratégias de coordenação, garantindo a comunicação aberta e regular entre todos os envolvidos.
+
+8. **Justificativa das Decisões de Projeto:**
+   - Detalhe as justificativas das decisões de projeto, fundamentando as escolhas de tecnologias, arquitetura, modelagem de banco de dados, etc.
+
+Essas recomendações visam garantir que a proposta seja tecnicamente consistente e alinhada com as necessidades do projeto, considerando as limitações e riscos identificados.
+
+==============================
+RESULTADO DO SUPERVISOR A
+==============================
+### Documento Intermediário de Requisitos e Estratégias
+
+#### 1. Introdução
+
+Este documento foi elaborado para apresentar os requisitos funcionais e não funcionais do sistema de gerenciamento de biblioteca, bem como as estratégias de testes, segurança e manutenção. A coleta de requisitos e a pesquisa de tecnologias foram realizadas de forma sistemática, garantindo que as necessidades do cliente sejam bem compreendidas e documentadas. As tecnologias escolhidas (Django e MySQL) foram avaliadas e documentadas, considerando a viabilidade do projeto com a equipe disponível e a necessidade de expansão futura.
+
+#### 2. Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Controle de Livros:** Sistema deve permitir o cadastro, atualização, exclusão e busca de livros.
+- **Cadastro de Usuários:** Sistema deve permitir o cadastro, atualização, exclusão e busca de usuários.
+- **Empréstimos:** Sistema deve permitir a reserva, empréstimo, devolução e controle de prazos.
+- **Reservas:** Sistema deve permitir a reserva de livros por usuários.
+- **Relatórios:** Sistema deve gerar relatórios sobre empréstimos, devoluções e reservas.
+- **Integração com Sistema de Autenticação:** Sistema deve integrar com um sistema de autenticação existente para controle de acesso.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve ser capaz de lidar com até 1000 empréstimos por dia.
+- **Segurança:** Sistema deve garantir a segurança dos dados dos usuários e dos livros.
+- **Usabilidade:** Interface do usuário deve ser intuitiva e fácil de usar.
+- **Manutenção:** Sistema deve ser fácil de manter e atualizar.
+- **Compatibilidade:** Sistema deve ser compatível com dispositivos móveis e desktops.
+- **Escalabilidade:** Sistema deve ser projetado para permitir a expansão futura.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Livro:** ISBN, Título, Autor, Editora, Data de Adição, Status (Disponível, Empréstimo, Reservado).
+- **Usuário:** ID, Nome, Email, Tipo (Aluno, Professor, Funcionário), Senha (Hash).
+- **Empréstimo:** ID, ID do Livro, ID do Usuário, Data de Empréstimo, Data de Devolução, Status (Pendente, Devolvido, Atrasado).
+- **Reserva:** ID, ID do Livro, ID do Usuário, Data de Reserva, Status (Pendente, Cancelada, Concluída).
+
+**Relacionamentos:**
+- **Livro** (1) -> (M) **Empréstimo**
+- **Livro** (1) -> (M) **Reserva**
+- **Usuário** (1) -> (M) **Empréstimo**
+- **Usuário** (1) -> (M) **Reserva**
+
+**Atributos:**
+- **Livro:** ISBN, Título, Autor, Editora, Data de Adição, Status.
+- **Usuário:** ID, Nome, Email, Tipo, Senha.
+- **Empréstimo:** ID, ID do Livro, ID do Usuário, Data de Empréstimo, Data de Devolução, Status.
+- **Reserva:** ID, ID do Livro, ID do Usuário, Data de Reserva, Status.
+
+#### 4. Descrição dos Principais Módulos e Suas Responsabilidades
+
+**Módulo de Cadastro e Manutenção de Livros:**
+- Responsável por gerenciar o cadastro, atualização e exclusão de livros.
+- Integração com o banco de dados para armazenamento e recuperação de informações.
+
+**Módulo de Cadastro e Manutenção de Usuários:**
+- Responsável por gerenciar o cadastro, atualização e exclusão de usuários.
+- Integração com o sistema de autenticação para controle de acesso.
+
+**Módulo de Empréstimos e Devoluções:**
+- Responsável por gerenciar o empréstimo, devolução e controle de prazos.
+- Integração com o sistema de notificações para envio de alertas sobre prazos de devolução.
+
+**Módulo de Reservas:**
+- Responsável por gerenciar a reserva de livros.
+- Integração com o sistema de notificações para envio de alertas sobre disponibilidade de livros.
+
+**Módulo de Relatórios:**
+- Responsável por gerar relatórios sobre empréstimos, devoluções e reservas.
+- Integração com o sistema de relatórios para geração de documentos.
+
+**Módulo de Autenticação:**
+- Responsável por integrar com o sistema de autenticação existente.
+- Integração com o sistema de segurança para controle de acesso.
+
+**Módulo de Interface do Usuário:**
+- Responsável por fornecer uma interface amigável para interação com o sistema.
+- Integração com o sistema de visualização para exibição de informações.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Estratégias de Testes:**
+- **Testes Unitários:** Testes individuais de cada módulo para garantir a funcionalidade correta.
+- **Testes de Integração:** Testes de integração entre os módulos para garantir a funcionalidade conjunta.
+- **Testes de Aceitação:** Testes realizados pelo cliente para garantir que o sistema atenda às suas necessidades.
+
+**Segurança:**
+- **Autenticação e Autorização:** Implementação de um sistema de autenticação robusto e autorização de acesso.
+- **Criptografia:** Uso de criptografia para proteger os dados sensíveis.
+- **Auditoria:** Implementação de logs de auditoria para monitorar as atividades no sistema.
+
+**Manutenção:**
+- **Documentação:** Manutenção de documentação atualizada de todos os processos e decisões tomadas.
+- **Backup:** Implementação de um plano de backup regular para proteger os dados.
+- **Atualizações:** Manutenção regular do sistema para garantir a compatibilidade e a funcionalidade.
+
+#### 6. Plano de Implementação
+
+**Etapas:**
+1. **Coleta de Requisitos:** Realizar entrevistas e reuniões com representantes da universidade.
+2. **Desenvolvimento de Protótipo:** Desenvolvimento de um protótipo básico para validação dos requisitos.
+3. **Desenvolvimento do Sistema:** Implementação dos módulos do sistema.
+4. **Testes:** Realização de testes unitários, de integração e de aceitação.
+5. **Implementação:** Implementação do sistema na universidade.
+6. **Treinamento:** Treinamento dos usuários finais.
+7. **Suporte:** Oferta de suporte técnico e manutenção contínua.
+
+**Prioridades:**
+- **Prioridade 1:** Desenvolvimento do Módulo de Cadastro e Manutenção de Livros.
+- **Prioridade 2:** Desenvolvimento do Módulo de Cadastro e Manutenção de Usuários.
+- **Prioridade 3:** Desenvolvimento do Módulo de Empréstimos e Devoluções.
+- **Prioridade 4:** Desenvolvimento do Módulo de Reservas.
+- **Prioridade 5:** Desenvolvimento do Módulo de Relatórios.
+- **Prioridade 6:** Desenvolvimento do Módulo de Interface do Usuário.
+- **Prioridade 7:** Implementação e Testes.
+
+**Possíveis Dificuldades:**
+- **Dificuldade em Coletar Requisitos:** Pode haver dificuldade em coletar requisitos detalhados devido à complexidade do sistema.
+- **Integração com Sistema de Autenticação:** Pode haver desafios na integração com o sistema de autenticação existente.
+- **Manutenção de Documentação:** Manutenção de documentação atualizada pode ser um desafio com uma equipe pequena.
+
+#### 7. Conclusão
+
+Este documento foi elaborado com a finalidade de fornecer uma base sólida para o desenvolvimento do sistema de gerenciamento de biblioteca, considerando as limitações do projeto e as necessidades do cliente. A documentação detalhada facilitará a próxima etapa do projeto, permitindo que o Analista construa os documentos técnicos necessários com maior precisão.
+
+---
+
+**Contribuição do Analista:**
+
+### Contribuição do Analista
+
+#### 1. Identificação dos Requisitos Funcionais e Não Funcionais
+
+- **Requisitos Funcionais:**
+  - **Controle de Livros:** Sistema deve permitir o cadastro, atualização, exclusão e busca de livros.
+  - **Cadastro de Usuários:** Sistema deve permitir o cadastro, atualização, exclusão e busca de usuários.
+  - **Emprést
+
+==============================
+RESULTADO DO SUPERVISOR B
+==============================
+### Avaliação Intermediária da Proposta de Desenvolvimento de Software
+
+#### 1. Requisitos Funcionais e Não Funcionais
+
+**Aspectos Positivos:**
+- Os requisitos foram identificados com clareza e precisão, abrangendo os aspectos essenciais do sistema.
+- Os requisitos são específicos, mensuráveis, atingíveis, relevantes e temporais (SMART).
+
+**Limitações e Riscos:**
+- **Limitação:** Os requisitos não foram detalhados em termos de especificações técnicas, como formatos de dados ou interfaces de usuário.
+- **Risco:** A falta de detalhes técnicos pode resultar em implementações que não atendam às expectativas do cliente.
+
+**Critérios:**
+- Os requisitos devem ser complementados com detalhes técnicos, como formatos de dados, interfaces de usuário e restrições de negócios.
+
+#### 2. Arquitetura do Sistema e Tecnologias Propostas
+
+**Aspectos Positivos:**
+- A escolha de tecnologias simples e de fácil implementação, como Django e MySQL, é adequada para a equipe pequena e recursos financeiros limitados.
+- A arquitetura modular é uma boa prática, permitindo a expansão futura do sistema.
+
+**Limitações e Riscos:**
+- **Limitação:** A justificativa das tecnologias escolhidas não foi detalhada.
+- **Risco:** A escolha de tecnologias sem justificativa adequada pode levar a implementações que não sejam eficientes ou escaláveis.
+
+**Critérios:**
+- Justificativa detalhada das tecnologias escolhidas, considerando a equipe e os recursos disponíveis.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Aspectos Positivos:**
+- A modelagem conceitual foi bem definida, com entidades, atributos e relacionamentos claramente identificados.
+
+**Limitações e Riscos:**
+- **Limitação:** A modelagem não foi apresentada em detalhes.
+- **Risco:** Uma modelagem inadequada pode levar a problemas de desempenho e integridade dos dados.
+
+**Critérios:**
+- A modelagem deve ser modular, escalável e fácil de entender. É importante apresentar a modelagem em detalhes, incluindo diagramas ER (Entidade-Relacionamento).
+
+#### 4. Principais Módulos e Suas Responsabilidades
+
+**Aspectos Positivos:**
+- Os módulos foram definidos com funções claras e bem definidas.
+
+**Limitações e Riscos:**
+- **Limitação:** Os módulos não foram interligados com a arquitetura do sistema.
+- **Risco:** Módulos interdependentes podem dificultar a manutenção e escalabilidade.
+
+**Critérios:**
+- Os módulos devem ser independentes, com funções bem definidas e facilmente testáveis. É importante garantir a integração dos módulos com a arquitetura do sistema.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Aspectos Positivos:**
+- As estratégias de testes, segurança e manutenção foram mencionadas.
+
+**Limitações e Riscos:**
+- **Limitação:** As estratégias não foram detalhadas.
+- **Risco:** Estratégias inadequadas podem resultar em sistemas inseguros ou com baixa qualidade.
+
+**Critérios:**
+- Estratégias de testes, segurança e manutenção devem ser práticas, eficazes e alinhadas com as necessidades do sistema. É importante detalhar as estratégias em cada área.
+
+#### 6. Plano de Implementação
+
+**Aspectos Positivos:**
+- O plano de implementação foi mencionado.
+
+**Limitações e Riscos:**
+- **Limitação:** O plano não foi detalhado.
+- **Risco:** Um plano de implementação inadequado pode resultar em atrasos ou problemas de qualidade.
+
+**Critérios:**
+- O plano deve ser detalhado, realista e alinhado com as necessidades do projeto. É importante detalhar as etapas, prioridades e possíveis dificuldades.
+
+#### 7. Estratégias de Coordenação
+
+**Aspectos Positivos:**
+- As estratégias de coordenação foram mencionadas.
+
+**Limitações e Riscos:**
+- **Limitação:** As estratégias de coordenação não foram detalhadas.
+- **Risco:** Comunicação fraca pode resultar em desalinhamentos entre os stakeholders.
+
+**Critérios:**
+- As estratégias de coordenação devem ser claras e detalhadas, garantindo a comunicação aberta e regular entre todos os envolvidos.
+
+#### 8. Justificativa das Decisões de Projeto
+
+**Aspectos Positivos:**
+- As justificativas das decisões de projeto foram mencionadas.
+
+**Limitações e Riscos:**
+- **Limitação:** As justificativas não foram detalhadas.
+- **Risco:** Decisões sem justificativa adequada podem resultar em implementações que não sejam eficientes ou eficazes.
+
+**Critérios:**
+- As justificativas das decisões de projeto devem ser claras, detalhadas e fundamentadas. É importante detalhar as razões por trás das escolhas de tecnologias, arquitetura, modelagem de banco de dados, etc.
+
+### Recomendações
+
+1. **Requisitos Funcionais e Não Funcionais:**
+   - Detalhe os requisitos técnicos, incluindo formatos de dados, interfaces de usuário e restrições de negócios.
+
+2. **Arquitetura do Sistema e Tecnologias Propostas:**
+   - Justifique detalhadamente a escolha das tecnologias, considerando a equipe e os recursos disponíveis.
+
+3. **Modelagem Conceitual do Banco de Dados:**
+   - Apresente a modelagem em detalhes, incluindo diagramas ER.
+
+4. **Principais Módulos e Suas Responsabilidades:**
+   - Garanta a integração dos módulos com a arquitetura do sistema.
+
+5. **Estratégias de Testes, Segurança e Manutenção:**
+   - Detalhe as estratégias de testes, segurança e manutenção em cada área.
+
+6. **Plano de Implementação:**
+   - Detalhe as etapas, prioridades e possíveis dificuldades.
+
+7. **Estratégias de Coordenação:**
+   - Detalhe as estratégias de coordenação, garantindo a comunicação aberta e regular entre todos os envolvidos.
+
+8. **Justificativa das Decisões de Projeto:**
+   - Detalhe as justificativas das decisões de projeto, fundamentando as escolhas de tecnologias, arquitetura, modelagem de banco de dados, etc.
+
+### Conclusão
+
+A proposta apresentada apresenta pontos fortes, como a identificação clara dos requisitos e a escolha de tecnologias adequadas. No entanto, há áreas que necessitam de aprofundamento e detalhamento, como os requisitos técnicos, a justificativa das tecnologias, a modelagem do banco de dados, a integração dos módulos, as estratégias de testes e segurança, o plano de implementação e as estratégias de coordenação. Estas recomendações visam garantir que a proposta seja tecnicamente consistente e alinhada com as necessidades do projeto, considerando as limitações e riscos identificados.
+
+---
+
+Este resultado intermediário será enviado ao Coordenador Geral para avaliação e aperfeiçoamento da proposta. Afinal, a qualidade e a precisão das recomendações são cruciais para o sucesso do projeto. 
+
+**Avaliador: [Seu Nome]**
+**Data: [Data Atual]**
+
+---
+
+Espero que esta avaliação seja útil para aprimorar a proposta. Se precisar de mais detalhes ou tiver alguma dúvida, estou à disposição para ajudar.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Resposta Final para o Desenvolvimento do Sistema de Gerenciamento de Biblioteca
+
+#### 1. Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Controle de Livros:** Sistema deve permitir o cadastro, atualização, exclusão e busca de livros.
+  - **Detalhes:** Formato de dados para ISBN, título, autor, editora, ano de publicação, categoria, status (disponível, emprestado, reservado).
+- **Cadastro de Usuários:** Sistema deve permitir o cadastro, atualização, exclusão e busca de usuários.
+  - **Detalhes:** Formato de dados para nome, sobrenome, CPF, endereço, telefone, e-mail, tipo de usuário (aluno, professor, funcionário).
+- **Empréstimos:** Sistema deve permitir o cadastro, atualização, exclusão e busca de empréstimos.
+  - **Detalhes:** Formato de dados para usuário, livro, data de empréstimo, data de devolução, prazo de devolução, status (em andamento, devolvido, atrasado).
+- **Reservas:** Sistema deve permitir o cadastro, atualização, exclusão e busca de reservas.
+  - **Detalhes:** Formato de dados para usuário, livro, data de reserva, status (em andamento, cancelada, realizada).
+- **Relatórios:** Sistema deve gerar relatórios de empréstimos, reservas, livros mais populares, livros menos populares, usuários mais ativos.
+  - **Detalhes:** Formato de dados para relatórios, filtros e opções de exportação (PDF, Excel).
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve ser capaz de lidar com até 1000 usuários simultâneos.
+- **Segurança:** Sistema deve garantir a segurança dos dados dos usuários e livros.
+  - **Detalhes:** Autenticação de usuários, criptografia de dados sensíveis, controle de acesso baseado em permissões.
+- **Usabilidade:** Interface do usuário deve ser intuitiva e fácil de usar.
+  - **Detalhes:** Design responsivo, navegação clara, feedback visual claro para operações de sucesso ou falha.
+- **Manutenção:** Sistema deve ser fácil de manter e atualizar.
+  - **Detalhes:** Documentação detalhada, scripts de backup e restauração, atualizações sem interrupção.
+
+#### 2. Arquitetura do Sistema e Tecnologias Propostas
+
+**Tecnologias Propostas:**
+- **Front-End:** Django Framework
+- **Back-End:** Django Rest Framework
+- **Banco de Dados:** MySQL
+- **Interface de Usuário:** HTML, CSS, JavaScript
+- **Desenvolvimento:** Python
+
+**Justificativa:**
+- **Django Framework:** Fácil de usar, tem uma grande comunidade e uma vasta documentação, ideal para uma equipe pequena.
+- **Django Rest Framework:** Permite a criação de APIs RESTful, facilitando a integração com diferentes plataformas.
+- **MySQL:** Bem estabelecido, escalável e com suporte robusto para transações e consultas complexas.
+- **HTML, CSS, JavaScript:** Tecnologias web estáticas e dinâmicas, comumente usadas e bem documentadas.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Modelagem ER:**
+- **Entidades:** Livro, Usuário, Empréstimo, Reserva
+- **Atributos:**
+  - Livro: ISBN, título, autor, editora, ano de publicação, categoria, status
+  - Usuário: nome, sobrenome, CPF, endereço, telefone, e-mail, tipo de usuário
+  - Empréstimo: usuário, livro, data de empréstimo, data de devolução, prazo de devolução, status
+  - Reserva: usuário, livro, data de reserva, status
+- **Relacionamentos:**
+  - Um livro pode ter vários empréstimos e reservas
+  - Um usuário pode ter vários empréstimos e reservas
+  - Um empréstimo está associado a um usuário e a um livro
+  - Uma reserva está associada a um usuário e a um livro
+
+**Diagrama ER:**
+```
+Livro (ISBN, título, autor, editora, ano de publicação, categoria, status)
+  |
+  +-- Empréstimo (ID_empréstimo, usuário, livro, data_empréstimo, data_devolução, prazo_devolução, status)
+  |
+  +-- Reserva (ID_reserva, usuário, livro, data_reserva, status)
+  |
+  +-- Usuário (ID_usuario, nome, sobrenome, CPF, endereço, telefone, e-mail, tipo_usuario)
+```
+
+#### 4. Principais Módulos e Suas Responsabilidades
+
+**Módulos:**
+1. **Módulo de Cadastro de Livros:**
+   - Responsável pelo cadastro, atualização, exclusão e busca de livros.
+2. **Módulo de Cadastro de Usuários:**
+   - Responsável pelo cadastro, atualização, exclusão e busca de usuários.
+3. **Módulo de Empréstimos:**
+   - Responsável pelo cadastro, atualização, exclusão e busca de empréstimos.
+4. **Módulo de Reservas:**
+   - Responsável pelo cadastro, atualização, exclusão e busca de reservas.
+5. **Módulo de Relatórios:**
+   - Responsável pela geração de relatórios de empréstimos, reservas, livros mais populares, livros menos populares, usuários mais ativos.
+
+**Integração com a Arquitetura:**
+- Cada módulo deve ser desenvolvido de forma modular e independente, permitindo a expansão futura do sistema.
+- Integração via APIs RESTful, garantindo a comunicação eficiente entre os módulos.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Testes:**
+- **Testes Unitários:** Para garantir que cada função funcione corretamente.
+- **Testes de Integração:** Para garantir que os módulos sejam integrados corretamente.
+- **Testes de Aceitação:** Para garantir que o sistema atenda às necessidades do cliente.
+- **Testes de Desempenho:** Para garantir que o sistema funcione bem sob carga.
+
+**Segurança:**
+- **Autenticação de Usuários:** Usar autenticação baseada em tokens.
+- **Criptografia de Dados:** Criptografar dados sensíveis como senhas e CPFs.
+- **Controle de Acesso:** Implementar permissões baseadas em papéis (ex: administrador, usuário comum).
+
+**Manutenção:**
+- **Documentação:** Documentar o código, estrutura do banco de dados e processos de implantação.
+- **Scripts de Backup e Restauração:** Implementar scripts regulares de backup e restauração.
+- **Atualizações:** Manter o sistema atualizado com as últimas versões das tecnologias utilizadas.
+
+#### 6. Plano de Implementação
+
+**Etapas:**
+1. **Fase de Planejamento:** Definição dos requisitos, modelagem do banco de dados, planejamento de arquitetura.
+2. **Fase de Desenvolvimento:** Implementação dos módulos, testes unitários e de integração.
+3. **Fase de Testes:** Testes de aceitação, testes de desempenho.
+4. **Fase de Implantação:** Implantação do sistema, treinamento dos usuários.
+5. **Fase de Manutenção:** Manutenção e atualizações do sistema.
+
+**Prioridades:**
+- **Prioridade 1:** Implementação do módulo de cadastro de livros e usuários.
+- **Prioridade 2:** Implementação do módulo de empréstimos e reservas.
+- **Prioridade 3:** Implementação do módulo de relatórios.
+
+**Possíveis Dificuldades:**
+- **Dificuldade 1:** Integração dos módulos.
+- **Dificuldade 2:** Testes de desempenho.
+- **Dificuldade 3:** Manutenção do sistema.
+
+#### 7. Estratégias de Coordenação
+
+**Estratégias:**
+- **Comunicação Regular:** Realizar reuniões semanais com a equipe.
+- **Plano de Trabalho:** Definir tarefas diárias e semanais.
+- **Feedback Contínuo:** Fornecer feedback regular aos membros da equipe.
+- **Documentação:** Manter documentação atualizada e acessível.
+
+#### 8. Justificativa das Decisões de Projeto
+
+**Justificativas:**
+- **Tecnologias:** Django e Django Rest Framework foram escolhidos por sua facilidade de uso e robustez.
+- **Banco de Dados:**

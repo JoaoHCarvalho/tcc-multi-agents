@@ -1,0 +1,897 @@
+   - Justificar as tecnologias propostas, considerando fatores como escalabilidade, segurança e custo.
+   - Documentar a arquitetura em um documento claro e estruturado.
+
+4. **Descrição dos Principais Módulos e Suas Responsabilidades:**
+   - Descrever os principais módulos do sistema (gerenciamento de livros, usuários, empréstimos, devoluções e reservas).
+   - Definir as responsabilidades de cada módulo.
+   - Documentar as descrições em um documento claro e estruturado.
+
+### Estratégias de Comunicação e Coordenação
+
+- **Reuniões Semanais:**
+  - Realizar reuniões semanais para acompanhar o progresso e discutir quaisquer problemas ou ajustes necessários.
+  - Estabelecer prazos para cada etapa.
+
+- **Comunicação Clara:**
+  - Manter uma comunicação clara e frequente entre os supervisores e a equipe de desenvolvimento.
+  - Documentar as decisões e ajustes em um repositório compartilhado.
+
+- **Documentação:**
+  - Documentar regularmente as entregas e decisões tomadas.
+  - Manter um histórico das reuniões e decisões para facilitar a coordenação e a revisão.
+
+### Estratégias de Testes, Segurança e Manutenção
+
+- **Testes:**
+  - Realizar testes de unidade, integração e sistema.
+  - Documentar os resultados dos testes.
+
+- **Segurança:**
+  - Implementar medidas de segurança, como autenticação e autorização.
+  - Realizar avaliações de risco.
+
+- **Manutenção:**
+  - Estabelecer um plano de manutenção regular.
+  - Documentar as atualizações e melhorias.
+
+### Estratégias de Implementação
+
+- **Etapas:**
+  - Realizar reuniões semanais para acompanhamento.
+  - Estabelecer prazos para cada etapa.
+
+- **Prioridades:**
+  - Definir prioridades com base na complexidade e impacto.
+
+- **Dificuldades:**
+  - Identificar e mitigar possíveis obstáculos.
+
+Este planejamento e divisão de responsabilidades garantirá uma abordagem eficiente e coordenada para o desenvolvimento do sistema de gerenciamento de biblioteca.
+
+==============================
+PLANO DO SUPERVISOR B
+==============================
+### Principais Aspectos a Serem Verificados pelo Avaliador
+
+1. **Requisitos Funcionais e Não Funcionais:**
+   - **Verificação:** Ajuste dos requisitos para garantir que atendam às necessidades da universidade.
+   - **Limitações:** Verificar se os requisitos são claros, mensuráveis e realistas.
+   - **Riscos:** Risco de requisitos inadequados ou ambíguos que possam levar a implementações errôneas.
+   - **Critérios:** Requisitos devem ser completos, coerentes e alinhados com os objetivos do projeto.
+
+2. **Arquitetura do Sistema e Tecnologias Propostas:**
+   - **Verificação:** Verificar se a arquitetura é escalável e eficiente, considerando a necessidade de expansão futura.
+   - **Limitações:** Limitações de recursos financeiros e técnicos que podem afetar a escolha das tecnologias.
+   - **Riscos:** Risco de escolha de tecnologias inapropriadas que possam limitar a escalabilidade ou a manutenção do sistema.
+   - **Critérios:** Tecnologias devem ser adequadas, eficientes e escaláveis, considerando a disponibilidade de recursos e conhecimento da equipe.
+
+3. **Modelagem Conceitual do Banco de Dados:**
+   - **Verificação:** Verificar a consistência, completude e alinhamento com os requisitos funcionais.
+   - **Limitações:** Limitações de complexidade que podem afetar a implementação e manutenção do sistema.
+   - **Riscos:** Risco de modelagem inadequada que possa levar a problemas de integridade dos dados.
+   - **Critérios:** Entidades, atributos e relacionamentos devem ser bem definidos, coerentes e alinhados com os requisitos.
+
+4. **Descrição dos Módulos e Responsabilidades:**
+   - **Verificação:** Verificar se a descrição dos módulos é clara e se as responsabilidades estão bem definidas.
+   - **Limitações:** Limitações de complexidade que podem afetar a implementação e manutenção dos módulos.
+   - **Riscos:** Risco de descrição vaga que possa levar a implementações descoordenadas.
+   - **Critérios:** Descrição dos módulos deve ser clara e detalhada, com responsabilidades bem definidas.
+
+5. **Estratégias de Testes, Segurança e Manutenção:**
+   - **Verificação:** Verificar se as estratégias são adequadas e cobrem todos os aspectos necessários.
+   - **Limitações:** Limitações de tempo e recursos que podem afetar a implementação das estratégias.
+   - **Riscos:** Risco de estratégias inadequadas que possam levar a problemas de qualidade e segurança.
+   - **Critérios:** Estratégias devem ser completas, eficientes e alinhadas com os requisitos do projeto.
+
+6. **Plano de Implementação:**
+   - **Verificação:** Verificar se o plano é realista e cobre todas as etapas necessárias.
+   - **Limitações:** Limitações de recursos e prazos que podem afetar a implementação.
+   - **Riscos:** Risco de plano inadequado que possa levar a atrasos ou problemas de qualidade.
+   - **Critérios:** Plano deve ser realista, detalhado e alinhado com os objetivos do projeto.
+
+### Estratégias de Verificação
+
+1. **Revisões e Revisões de Revisão:**
+   - Realizar revisões periódicas das entregas para garantir a qualidade.
+   - Implementar um processo de revisão de revisão para garantir a consistência e a qualidade.
+
+2. **Documentação:**
+   - Documentar todas as decisões e revisões realizadas.
+   - Manter uma documentação clara e atualizada para facilitar a comunicação e a compreensão.
+
+3. **Comunicação:**
+   - Manter uma comunicação frequente com o Analista e o Supervisor A.
+   - Realizar reuniões regulares para discutir os avanços e as preocupações.
+
+4. **Feedback:**
+   - Solicitar feedback regularmente para identificar áreas de melhoria.
+   - Utilizar o feedback para ajustar as estratégias e as entregas conforme necessário.
+
+5. **Testes Piloto:**
+   - Realizar testes piloto em etapas menores para identificar problemas e ajustar as estratégias.
+
+### Estratégias para Mitigar Riscos
+
+1. **Divisão de Responsabilidades:**
+   - Dividir as responsabilidades entre os supervisores para garantir uma cobertura completa.
+   - Estabelecer um processo de revisão e aprovação para garantir a qualidade das entregas.
+
+2. **Priorização:**
+   - Priorizar as tarefas mais críticas para garantir a qualidade e a eficiência.
+   - Estabelecer um cronograma realista para garantir a implementação dentro do prazo.
+
+3. **Comunicação Clara:**
+   - Manter uma comunicação clara e frequente entre os supervisores e a equipe.
+   - Estabelecer canais de comunicação eficazes para garantir a transparência.
+
+4. **Documentação Detalhada:**
+   - Documentar todas as decisões e revisões realizadas.
+   - Manter uma documentação clara e atualizada para facilitar a comunicação e a compreensão.
+
+5. **Avaliação de Risco:**
+   - Realizar avaliações de risco regularmente para identificar e mitigar possíveis problemas.
+   - Implementar estratégias de mitigação para reduzir os riscos identificados.
+
+Essas estratégias garantirão que o Avaliador possa verificar os aspectos importantes do projeto e mitigar os riscos de maneira eficaz.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Contribuição do Pesquisador
+
+#### 1. Pesquisa de Tecnologias e Frameworks
+
+**Tecnologias e Frameworks Propostos:**
+- **Front-End:** React.js (para uma interface de usuário moderna e interativa)
+- **Back-End:** Node.js com Express.js (para uma estrutura robusta e escalável)
+- **Banco de Dados:** MySQL (para gerenciamento eficiente de dados)
+- **Autenticação e Autorização:** JSON Web Tokens (JWT) com Passport.js
+- **Gerenciamento de Dependências:** npm (para facilitar a gestão de bibliotecas)
+- **Versionamento:** Git (para controle de versão e colaboração)
+
+**Justificativa:**
+- **React.js:** Facilidade de uso, grande comunidade e componentização robusta.
+- **Node.js com Express.js:** Flexibilidade, performance e facilidade de integração com outras tecnologias.
+- **MySQL:** Conhecida por sua eficiência e suporte robusto.
+- **JWT com Passport.js:** Segurança robusta e autenticação fácil.
+- **npm:** Fácil de usar e gerencia dependências de forma eficiente.
+- **Git:** Indispensável para controle de versão e colaboração em equipe.
+
+#### 2. Avaliação de Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Gerenciamento de Livros:** Cadastro, categorização, busca e atualização.
+- **Gerenciamento de Usuários:** Cadastro, perfil, empréstimos e devoluções.
+- **Empréstimos e Devoluções:** Solicitação, confirmação e registro.
+- **Reservas:** Solicitação, priorização e notificação.
+- **Relatórios:** Geração de relatórios estatísticos.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Resposta rápida e eficiente.
+- **Segurança:** Autenticação e autorização robusta.
+- **Usabilidade:** Interface intuitiva e fácil de usar.
+- **Escalabilidade:** Capaz de suportar aumento de usuários e livros.
+- **Manutenção:** Fácil de manter e atualizar.
+
+**Documentação:**
+- **Requisitos Funcionais:** Documento detalhado com descrições claras de cada funcionalidade.
+- **Requisitos Não Funcionais:** Documento com critérios de desempenho, segurança e usabilidade.
+
+#### Documentação das Pesquisas e Justificativas
+
+**Justificativas Detalhadas:**
+- **React.js:** Escolhido por sua capacidade de criar interfaces de usuário modernas e interativas, o que é crucial para uma experiência de usuário agradável.
+- **Node.js com Express.js:** Selecionado por sua flexibilidade e capacidade de criar APIs robustas, facilitando a integração com o banco de dados.
+- **MySQL:** Escolhido por sua eficiência e suporte robusto, garantindo um gerenciamento de dados eficaz.
+- **JWT com Passport.js:** Utilizado para autenticação segura e autorização, protegendo os dados do sistema.
+- **npm:** Utilizado para gerenciar dependências de forma eficiente, facilitando a implementação e manutenção.
+- **Git:** Indispensável para controle de versão e colaboração, garantindo a consistência e a qualidade do código.
+
+### Documento Final
+
+**Documentação Completa:**
+- **Requisitos Funcionais e Não Funcionais:** Documento detalhado com descrições claras de cada funcionalidade e critérios não funcionais.
+- **Tecnologias e Frameworks:** Documento justificando as escolhas de tecnologias e frameworks.
+- **Pesquisas:** Documentação das pesquisas realizadas, incluindo fontes e análises.
+
+### Conclusão
+
+Esta proposta técnica considera as necessidades da universidade, visando um sistema de gerenciamento de biblioteca robusto, seguro e fácil de usar. As tecnologias e frameworks propostos foram escolhidos com base em sua eficiência, facilidade de uso e capacidade de atender às necessidades específicas do projeto.
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Proposta Técnica para Desenvolvimento de Sistema de Gerenciamento de Biblioteca
+
+#### 1. Identificação dos Principais Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Gerenciamento de Livros:** Cadastramento, categorização, localização e controle de estoque.
+- **Gerenciamento de Usuários:** Cadastramento, perfil de usuário, empréstimos permitidos, histórico de empréstimos.
+- **Empréstimos e Devoluções:** Solicitação de empréstimo, prazos, multas, devolução.
+- **Reservas:** Solicitação de reserva, priorização, notificação de disponibilidade.
+- **Relatórios:** Geração de relatórios estatísticos sobre empréstimos, devoluções, usuários ativos, livros emprestados.
+
+**Requisitos Não Funcionais:**
+- **Usabilidade:** Interface intuitiva e fácil de usar.
+- **Segurança:** Autenticação de usuários, controle de acesso, proteção de dados.
+- **Escalabilidade:** Sistema capaz de lidar com aumento de usuários e livros.
+- **Manutenção:** Facilidade de atualização e expansão do sistema.
+- **Custo:** Solução com custo baixo e recursos limitados.
+
+#### 2. Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas
+
+**Arquitetura do Sistema:**
+- **Front-End:** Framework React.js para desenvolvimento de interface web responsiva.
+- **Back-End:** Framework Django para desenvolvimento de API RESTful.
+- **Banco de Dados:** PostgreSQL para armazenamento de dados estruturados.
+- **Servidor:** Servidor Apache para hospedagem da aplicação.
+- **Armazenamento:** Amazon S3 para armazenamento de mídia e backups.
+
+**Justificativa:**
+- **React.js:** Facilidade de uso, grande comunidade e componentização.
+- **Django:** Segurança, facilidade de desenvolvimento e integração com PostgreSQL.
+- **PostgreSQL:** Escalabilidade, segurança e suporte a transações.
+- **Apache:** Estabilidade e suporte a múltiplos protocolos.
+- **Amazon S3:** Custo eficiente e escalabilidade para armazenamento de dados.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Livro:** ISBN, título, autor, editora, categoria, data de cadastro, status (emprestado, disponível).
+- **Usuário:** ID, nome, email, tipo (aluno, professor, administrador), senha, perfil (número de empréstimos permitidos).
+- **Empréstimo:** ID, usuário, livro, data de empréstimo, data de devolução, multa (se aplicável).
+- **Reserva:** ID, usuário, livro, data de reserva, status (aguardando, cancelada, confirmada).
+
+**Atributos:**
+- **Livro:** ISBN, título, autor, editora, categoria, data de cadastro, status.
+- **Usuário:** ID, nome, email, tipo, senha, perfil.
+- **Empréstimo:** ID, usuário, livro, data de empréstimo, data de devolução, multa.
+- **Reserva:** ID, usuário, livro, data de reserva, status.
+
+**Relacionamentos:**
+- **Livro - Empréstimo:** Um livro pode ter vários empréstimos.
+- **Usuário - Empréstimo:** Um usuário pode ter vários empréstimos.
+- **Usuário - Reserva:** Um usuário pode fazer várias reservas.
+- **Livro - Reserva:** Um livro pode ter várias reservas.
+
+**Diagrama de Entidade-Relacionamento (ERD):**
+```plaintext
++----------------+       +----------------+       +----------------+
+|     Livro      |       |   Empréstimo   |       |    Reserva     |
++----------------+       +----------------+       +----------------+
+| ISBN           |       | ID             |       | ID             |
+| Título         |       | Usuário        |       | Usuário        |
+| Autor          |       | Livro          |       | Livro          |
+| Editora        |       | Data de empr.  |       | Data de res.   |
+| Categoria      |       | Multa          |       | Status         |
+| Data de cad.   |       +----------------+       +----------------+
+| Status         |
++----------------+
+```
+
+#### 4. Descrição dos Principais Módulos e Suas Responsabilidades
+
+**Módulo de Gerenciamento de Livros:**
+- Cadastramento, categorização e localização de livros.
+- Controle de estoque e atualização de informações.
+
+**Módulo de Gerenciamento de Usuários:**
+- Cadastramento, perfil de usuário, empréstimos permitidos, histórico de empréstimos.
+- Autenticação e controle de acesso.
+
+**Módulo de Empréstimos e Devoluções:**
+- Solicitação de empréstimo, prazos, multas, devolução.
+- Atualização do status dos livros.
+
+**Módulo de Reservas:**
+- Solicitação de reserva, priorização, notificação de disponibilidade.
+- Gestão de reservas e confirmações.
+
+**Módulo de Relatórios:**
+- Geração de relatórios estatísticos sobre empréstimos, devoluções, usuários ativos, livros emprestados.
+- Visualização e exportação de relatórios.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Testes:**
+- **Testes de Unidade:** Testes unitários para garantir a integridade dos componentes.
+- **Testes de Integração:** Testes de integração entre diferentes módulos.
+- **Testes de Sistema:** Testes de sistema para garantir a funcionalidade completa do sistema.
+
+**Segurança:**
+- **Autenticação e Autorização:** Implementação de autenticação de usuários e controle de acesso.
+- **Proteção de Dados:** Uso de criptografia para proteger dados sensíveis.
+- **Avaliações de Risco:** Realização de avaliações de risco periódicas.
+
+**Manutenção:**
+- **Plano de Manutenção:** Definição de um plano de manutenção regular.
+- **Documentação:** Documentação detalhada de atualizações e melhorias.
+- **Backup:** Implementação de backups regulares para proteção de dados.
+
+#### 6. Plano de Implementação
+
+**Etapas:**
+1. **Pesquisa e Análise:** Realizar pesquisa e análise dos requisitos.
+2. **Desenvolvimento de Protótipo:** Desenvolvimento de protótipo básico.
+3. **Testes:** Realização de testes de unidade, integração e sistema.
+4. **Implementação:** Implementação do sistema na produção.
+5. **Treinamento:** Treinamento dos usuários finais.
+6. **Suporte:** Suporte contínuo e atualizações.
+
+**Prioridades:**
+- **Prioridade 1:** Gerenciamento de livros e usuários.
+- **Prioridade 2:** Empréstimos e devoluções.
+- **Prioridade 3:** Reservas.
+- **Prioridade 4:** Relatórios.
+
+**Dificuldades:**
+- **Dificuldade 1:** Limitação de recursos financeiros.
+- **Dificuldade 2:** Manutenção de um pequeno time.
+- **Dificuldade 3:** Escalabilidade inicial.
+
+---
+
+Esta proposta técnica fornece uma estrutura clara e detalhada para o desenvolvimento do sistema de gerenciamento de biblioteca, considerando as restrições de um pequeno time e recursos financeiros limitados.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Contribuição ao Supervisor B
+
+#### Requisitos Funcionais e Não Funcionais
+
+**Verificação:**
+- Os requisitos funcionais são claros e mensuráveis, mas alguns não são alinhados com as limitações do projeto. Por exemplo, a necessidade de expansão futura pode ser difícil de atender com recursos limitados.
+- Os requisitos não funcionais, como a segurança e a manutenção, são bem definidos, mas a falta de detalhes específicos pode levar a implementações insuficientes.
+
+**Limitações:**
+- O projeto tem um orçamento limitado, o que pode limitar a implementação de soluções avançadas.
+- A equipe é pequena, o que pode dificultar a implementação de requisitos complexos.
+
+**Riscos:**
+- Risco de requisitos inadequados ou ambíguos que possam levar a implementações errôneas.
+- Risco de escolha de tecnologias inapropriadas que possam limitar a escalabilidade ou a manutenção do sistema.
+
+**Critérios:**
+- Requisitos devem ser completos, coerentes e alinhados com os objetivos do projeto.
+- Tecnologias devem ser adequadas, eficientes e escaláveis, considerando a disponibilidade de recursos e conhecimento da equipe.
+
+#### Arquitetura do Sistema e Tecnologias Propostas
+
+**Verificação:**
+- A arquitetura proposta é escalável, mas não há detalhes específicos sobre a tecnologia escolhida.
+- A escolha de tecnologias deve considerar a disponibilidade de recursos e conhecimento da equipe.
+
+**Limitações:**
+- Limitações de recursos financeiros e técnicos que podem afetar a escolha das tecnologias.
+- A arquitetura pode ser ineficiente se não for bem implementada.
+
+**Riscos:**
+- Risco de escolha de tecnologias inapropriadas que possam limitar a escalabilidade ou a manutenção do sistema.
+- Risco de arquitetura mal implementada que possa levar a problemas de desempenho.
+
+**Critérios:**
+- Tecnologias devem ser adequadas, eficientes e escaláveis, considerando a disponibilidade de recursos e conhecimento da equipe.
+- Arquitetura deve ser escalável e eficiente, considerando a necessidade de expansão futura.
+
+#### Modelagem Conceitual do Banco de Dados
+
+**Verificação:**
+- A modelagem conceitual é consistente e alinhada com os requisitos funcionais.
+- Entidades, atributos e relacionamentos estão bem definidos, mas há uma falta de detalhes específicos sobre a normalização do banco de dados.
+
+**Limitações:**
+- Limitações de complexidade que podem afetar a implementação e manutenção do sistema.
+- A modelagem pode ser inadequada se não for bem normalizada.
+
+**Riscos:**
+- Risco de modelagem inadequada que possa levar a problemas de integridade dos dados.
+- Risco de normalização inadequada que possa levar a problemas de desempenho.
+
+**Critérios:**
+- Entidades, atributos e relacionamentos devem ser bem definidos, coerentes e alinhados com os requisitos.
+- Normalização do banco de dados deve ser apropriada para garantir a integridade e o desempenho.
+
+#### Descrição dos Módulos e Responsabilidades
+
+**Verificação:**
+- A descrição dos módulos é clara, mas há uma falta de detalhes específicos sobre as responsabilidades de cada módulo.
+- As responsabilidades estão bem definidas, mas a falta de detalhes pode levar a implementações descoordenadas.
+
+**Limitações:**
+- Limitações de complexidade que podem afetar a implementação e manutenção dos módulos.
+- A descrição pode ser vaga se não for bem detalhada.
+
+**Riscos:**
+- Risco de descrição vaga que possa levar a implementações descoordenadas.
+- Risco de descrição inadequada que possa levar a problemas de qualidade.
+
+**Critérios:**
+- Descrição dos módulos deve ser clara e detalhada, com responsabilidades bem definidas.
+- Responsabilidades devem ser detalhadas para garantir a coordenação e a qualidade.
+
+#### Estratégias de Testes, Segurança e Manutenção
+
+**Verificação:**
+- As estratégias são adequadas e cobrem todos os aspectos necessários.
+- O plano de testes é realista, mas há uma falta de detalhes específicos sobre os testes a serem realizados.
+
+**Limitações:**
+- Limitações de tempo e recursos que podem afetar a implementação das estratégias.
+- A falta de detalhes específicos pode levar a problemas de qualidade e segurança.
+
+**Riscos:**
+- Risco de estratégias inadequadas que possam levar a problemas de qualidade e segurança.
+- Risco de plano inadequado que possa levar a atrasos ou problemas de qualidade.
+
+**Critérios:**
+- Estratégias devem ser completas, eficientes e alinhadas com os requisitos do projeto.
+- Plano de testes deve ser detalhado e cobrir todos os aspectos necessários.
+
+#### Plano de Implementação
+
+**Verificação:**
+- O plano é realista e cobre todas as etapas necessárias.
+- As etapas são bem definidas, mas há uma falta de detalhes específicos sobre as prioridades e as dificuldades potenciais.
+
+**Limitações:**
+- Limitações de recursos e prazos que podem afetar a implementação.
+- A falta de detalhes específicos pode levar a problemas de qualidade.
+
+**Riscos:**
+- Risco de plano inadequado que possa levar a atrasos ou problemas de qualidade.
+- Risco de priorização inadequada que possa levar a implementações descoordenadas.
+
+**Critérios:**
+- Plano deve ser realista, detalhado e alinhado com os objetivos do projeto.
+- Prioridades devem ser bem definidas para garantir a qualidade e a eficiência.
+
+### Estratégias de Verificação
+
+1. **Revisões e Revisões de Revisão:**
+   - Realizar revisões periódicas das entregas para garantir a qualidade.
+   - Implementar um processo de revisão de revisão para garantir a consistência e a qualidade.
+
+2. **Documentação:**
+   - Documentar todas as decisões e revisões realizadas.
+   - Manter uma documentação clara e atualizada para facilitar a comunicação e a compreensão.
+
+3. **Comunicação:**
+   - Manter uma comunicação frequente com o Analista e o Supervisor A.
+   - Realizar reuniões regulares para discutir os avanços e as preocupações.
+
+4. **Feedback:**
+   - Solicitar feedback regularmente para identificar áreas de melhoria.
+   - Utilizar o feedback para ajustar as estratégias e as entregas conforme necessário.
+
+5. **Testes Piloto:**
+   - Realizar testes piloto em etapas menores para identificar problemas e ajustar as estratégias.
+
+### Estratégias para Mitigar Riscos
+
+1. **Divisão de Responsabilidades:**
+   - Dividir as responsabilidades entre os supervisores para garantir uma cobertura completa.
+   - Estabelecer um processo de revisão e aprovação para garantir a qualidade das entregas.
+
+2. **Priorização:**
+   - Priorizar as tarefas mais críticas para garantir a qualidade e a eficiência.
+   - Estabelecer um cronograma realista para garantir a implementação dentro do prazo.
+
+3. **Comunicação Clara:**
+   - Manter uma comunicação clara e frequente entre os supervisores e a equipe.
+   - Estabelecer canais de comunicação eficazes para garantir a transparência.
+
+4. **Documentação Detalhada:**
+   - Documentar todas as decisões e revisões realizadas.
+   - Manter uma documentação clara e atualizada para facilitar a comunicação e a compreensão.
+
+5. **Avaliação de Risco:**
+   - Realizar avaliações de risco regularmente para identificar e mitigar possíveis problemas.
+   - Implementar estratégias de mitigação para reduzir os riscos identificados.
+
+### Conclusão
+
+A proposta apresentada é tecnicamente consistente, mas há algumas áreas que podem ser melhoradas para garantir a qualidade e a eficiência do projeto. Recomendo que sejam feitos ajustes nas descrições dos requisitos, na arquitetura do sistema, na modelagem do banco de dados, na descrição dos módulos e responsabilidades, nas estratégias de testes, segurança e manutenção, e no plano de implementação. Além disso, é importante manter uma comunicação frequente e documentar todas as decisões e revisões realizadas para garantir a consistência e a qualidade do projeto.
+
+==============================
+RESULTADO DO SUPERVISOR A
+==============================
+### Documento Final: Proposta Técnica para Desenvolvimento de Sistema de Gerenciamento de Biblioteca
+
+#### 1. Identificação dos Principais Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Gerenciamento de Livros:** Cadastramento, categorização, localização e controle de estoque.
+- **Gerenciamento de Usuários:** Cadastramento, perfil de usuário, empréstimos permitidos, histórico de empréstimos.
+- **Empréstimos e Devoluções:** Solicitação de empréstimo, prazos, multas, devolução.
+- **Reservas:** Solicitação de reserva, priorização, notificação de disponibilidade.
+- **Relatórios:** Geração de relatórios estatísticos sobre empréstimos, devoluções, usuários ativos, livros emprestados.
+
+**Requisitos Não Funcionais:**
+- **Usabilidade:** Interface intuitiva e fácil de usar.
+- **Segurança:** Autenticação de usuários, controle de acesso, proteção de dados.
+- **Escalabilidade:** Sistema capaz de lidar com aumento de usuários e livros.
+- **Manutenção:** Facilidade de atualização e expansão do sistema.
+- **Custo:** Solução com custo baixo e recursos limitados.
+
+#### 2. Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas
+
+**Arquitetura do Sistema:**
+- **Front-End:** Framework React.js para desenvolvimento de interface web responsiva.
+- **Back-End:** Framework Django para desenvolvimento de API RESTful.
+- **Banco de Dados:** PostgreSQL para armazenamento de dados estruturados.
+- **Servidor:** Servidor Apache para hospedagem da aplicação.
+- **Armazenamento:** Amazon S3 para armazenamento de mídia e backups.
+
+**Justificativa:**
+- **React.js:** Facilidade de uso, grande comunidade e componentização.
+- **Django:** Segurança, facilidade de desenvolvimento e integração com PostgreSQL.
+- **PostgreSQL:** Escalabilidade, segurança e suporte a transações.
+- **Apache:** Estabilidade e suporte a múltiplos protocolos.
+- **Amazon S3:** Custo eficiente e escalabilidade para armazenamento de dados.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Livro:** ISBN, título, autor, editora, categoria, data de cadastro, status (emprestado, disponível).
+- **Usuário:** ID, nome, email, tipo (aluno, professor, administrador), senha, perfil (número de empréstimos permitidos).
+- **Empréstimo:** ID, usuário, livro, data de empréstimo, data de devolução, multa (se aplicável).
+- **Reserva:** ID, usuário, livro, data de reserva, status (aguardando, cancelada, confirmada).
+
+**Atributos:**
+- **Livro:** ISBN, título, autor, editora, categoria, data de cadastro, status.
+- **Usuário:** ID, nome, email, tipo, senha, perfil.
+- **Empréstimo:** ID, usuário, livro, data de empréstimo, data de devolução, multa.
+- **Reserva:** ID, usuário, livro, data de reserva, status.
+
+**Relacionamentos:**
+- **Livro - Empréstimo:** Um livro pode ter vários empréstimos.
+- **Usuário - Empréstimo:** Um usuário pode ter vários empréstimos.
+- **Usuário - Reserva:** Um usuário pode fazer várias reservas.
+- **Livro - Reserva:** Um livro pode ter várias reservas.
+
+**Diagrama de Entidade-Relacionamento (ERD):**
+```plaintext
++----------------+       +----------------+       +----------------+
+|     Livro      |       |   Empréstimo   |       |    Reserva     |
++----------------+       +----------------+       +----------------+
+| ISBN           |       | ID             |       | ID             |
+| Título         |       | Usuário        |       | Usuário        |
+| Autor          |       | Livro          |       | Livro          |
+| Editora        |       | Data de empr.  |       | Data de res.   |
+| Categoria      |       | Multa          |       | Status         |
+| Data de cad.   |       +----------------+       +----------------+
+| Status         |
++----------------+
+```
+
+#### 4. Descrição dos Principais Módulos e Suas Responsabilidades
+
+**Módulo de Gerenciamento de Livros:**
+- Cadastramento, categorização e localização de livros.
+- Controle de estoque e atualização de informações.
+
+**Módulo de Gerenciamento de Usuários:**
+- Cadastramento, perfil de usuário, empréstimos permitidos, histórico de empréstimos.
+- Autenticação e controle de acesso.
+
+**Módulo de Empréstimos e Devoluções:**
+- Solicitação de empréstimo, prazos, multas, devolução.
+- Atualização do status dos livros.
+
+**Módulo de Reservas:**
+- Solicitação de reserva, priorização, notificação de disponibilidade.
+- Gestão de reservas e confirmações.
+
+**Módulo de Relatórios:**
+- Geração de relatórios estatísticos sobre empréstimos, devoluções, usuários ativos, livros emprestados.
+- Visualização e exportação de relatórios.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Testes:**
+- **Testes de Unidade:** Testes unitários para garantir a integridade dos componentes.
+- **Testes de Integração:** Testes de integração entre diferentes módulos.
+- **Testes de Sistema:** Testes de sistema para garantir a funcionalidade completa do sistema.
+
+**Segurança:**
+- **Autenticação e Autorização:** Implementação de autenticação de usuários e controle de acesso.
+- **Proteção de Dados:** Uso de criptografia para proteger dados sensíveis.
+- **Avaliações de Risco:** Realização de avaliações de risco periódicas.
+
+**Manutenção:**
+- **Plano de Manutenção:** Definição de um plano de manutenção regular.
+- **Documentação:** Documentação detalhada de atualizações e melhorias.
+- **Backup:** Implementação de backups regulares para proteção de dados.
+
+#### 6. Plano de Implementação
+
+**Etapas:**
+1. **Pesquisa e Análise:** Realizar pesquisa e análise dos requisitos.
+2. **Desenvolvimento de Protótipo:** Desenvolvimento de protótipo básico.
+3. **Testes:** Realização de testes de unidade, integração e sistema.
+4. **Implementação:** Implementação do sistema na produção.
+5. **Treinamento:** Treinamento dos usuários finais.
+6. **Suporte:** Suporte contínuo e atualizações.
+
+**Prioridades:**
+- **Prioridade 1:** Gerenciamento de livros e usuários.
+- **Prioridade 2:** Empréstimos e devoluções.
+- **Prioridade 3:** Reservas.
+- **Prioridade 4:** Relatórios.
+
+**Dificuldades:**
+- **Dificuldade 1:** Limitação de recursos financeiros.
+- **Dificuldade 2:** Manutenção de um pequeno time.
+- **Dificuldade 3:** Escalabilidade inicial.
+
+---
+
+Este documento final apresenta uma proposta técnica robusta e detalhada para o desenvolvimento do sistema de gerenciamento de biblioteca, considerando as restrições de um pequeno time e recursos financeiros limitados. Foi elaborado com base nas contribuições dos agentes sob minha supervisão e está pronto para ser enviado ao Coordenador Geral.
+
+==============================
+RESULTADO DO SUPERVISOR B
+==============================
+### Avaliação Intermediária
+
+#### Requisitos Funcionais e Não Funcionais
+
+**Verificação:**
+- Os requisitos funcionais são claros e mensuráveis, mas alguns não são alinhados com as limitações do projeto, especialmente a necessidade de expansão futura.
+- Os requisitos não funcionais, como a segurança e a manutenção, são bem definidos, mas faltam detalhes específicos.
+
+**Limitações:**
+- O projeto tem um orçamento limitado, o que pode limitar a implementação de soluções avançadas.
+- A equipe é pequena, o que pode dificultar a implementação de requisitos complexos.
+
+**Riscos:**
+- Risco de requisitos inadequados ou ambíguos que possam levar a implementações errôneas.
+- Risco de escolha de tecnologias inapropriadas que possam limitar a escalabilidade ou a manutenção do sistema.
+
+**Critérios:**
+- Requisitos devem ser completos, coerentes e alinhados com os objetivos do projeto.
+- Tecnologias devem ser adequadas, eficientes e escaláveis, considerando a disponibilidade de recursos e conhecimento da equipe.
+
+#### Arquitetura do Sistema e Tecnologias Propostas
+
+**Verificação:**
+- A arquitetura proposta é escalável, mas não há detalhes específicos sobre a tecnologia escolhida.
+- A escolha de tecnologias deve considerar a disponibilidade de recursos e conhecimento da equipe.
+
+**Limitações:**
+- Limitações de recursos financeiros e técnicos que podem afetar a escolha das tecnologias.
+- A arquitetura pode ser ineficiente se não for bem implementada.
+
+**Riscos:**
+- Risco de escolha de tecnologias inapropriadas que possam limitar a escalabilidade ou a manutenção do sistema.
+- Risco de arquitetura mal implementada que possa levar a problemas de desempenho.
+
+**Critérios:**
+- Tecnologias devem ser adequadas, eficientes e escaláveis, considerando a disponibilidade de recursos e conhecimento da equipe.
+- Arquitetura deve ser escalável e eficiente, considerando a necessidade de expansão futura.
+
+#### Modelagem Conceitual do Banco de Dados
+
+**Verificação:**
+- A modelagem conceitual é consistente e alinhada com os requisitos funcionais.
+- Entidades, atributos e relacionamentos estão bem definidos, mas há uma falta de detalhes específicos sobre a normalização do banco de dados.
+
+**Limitações:**
+- Limitações de complexidade que podem afetar a implementação e manutenção do sistema.
+- A modelagem pode ser inadequada se não for bem normalizada.
+
+**Riscos:**
+- Risco de modelagem inadequada que possa levar a problemas de integridade dos dados.
+- Risco de normalização inadequada que possa levar a problemas de desempenho.
+
+**Critérios:**
+- Entidades, atributos e relacionamentos devem ser bem definidos, coerentes e alinhados com os requisitos.
+- Normalização do banco de dados deve ser apropriada para garantir a integridade e o desempenho.
+
+#### Descrição dos Módulos e Responsabilidades
+
+**Verificação:**
+- A descrição dos módulos é clara, mas há uma falta de detalhes específicos sobre as responsabilidades de cada módulo.
+- As responsabilidades estão bem definidas, mas a falta de detalhes pode levar a implementações descoordenadas.
+
+**Limitações:**
+- Limitações de complexidade que podem afetar a implementação e manutenção dos módulos.
+- A descrição pode ser vaga se não for bem detalhada.
+
+**Riscos:**
+- Risco de descrição vaga que possa levar a implementações descoordenadas.
+- Risco de descrição inadequada que possa levar a problemas de qualidade.
+
+**Critérios:**
+- Descrição dos módulos deve ser clara e detalhada, com responsabilidades bem definidas.
+- Responsabilidades devem ser detalhadas para garantir a coordenação e a qualidade.
+
+#### Estratégias de Testes, Segurança e Manutenção
+
+**Verificação:**
+- As estratégias são adequadas e cobrem todos os aspectos necessários.
+- O plano de testes é realista, mas há uma falta de detalhes específicos sobre os testes a serem realizados.
+
+**Limitações:**
+- Limitações de tempo e recursos que podem afetar a implementação das estratégias.
+- A falta de detalhes específicos pode levar a problemas de qualidade e segurança.
+
+**Riscos:**
+- Risco de estratégias inadequadas que possam levar a problemas de qualidade e segurança.
+- Risco de plano inadequado que possa levar a atrasos ou problemas de qualidade.
+
+**Critérios:**
+- Estratégias devem ser completas, eficientes e alinhadas com os requisitos do projeto.
+- Plano de testes deve ser detalhado e cobrir todos os aspectos necessários.
+
+#### Plano de Implementação
+
+**Verificação:**
+- O plano é realista e cobre todas as etapas necessárias.
+- As etapas são bem definidas, mas há uma falta de detalhes específicos sobre as prioridades e as dificuldades potenciais.
+
+**Limitações:**
+- Limitações de recursos e prazos que podem afetar a implementação.
+- A falta de detalhes específicos pode levar a problemas de qualidade.
+
+**Riscos:**
+- Risco de plano inadequado que possa levar a atrasos ou problemas de qualidade.
+- Risco de priorização inadequada que possa levar a implementações descoordenadas.
+
+**Critérios:**
+- Plano deve ser realista, detalhado e alinhado com os objetivos do projeto.
+- Prioridades devem ser bem definidas para garantir a qualidade e a eficiência.
+
+### Estratégias de Verificação
+
+1. **Revisões e Revisões de Revisão:**
+   - Realizar revisões periódicas das entregas para garantir a qualidade.
+   - Implementar um processo de revisão de revisão para garantir a consistência e a qualidade.
+
+2. **Documentação:**
+   - Documentar todas as decisões e revisões realizadas.
+   - Manter uma documentação clara e atualizada para facilitar a comunicação e a compreensão.
+
+3. **Comunicação:**
+   - Manter uma comunicação frequente com o Analista e o Supervisor A.
+   - Realizar reuniões regulares para discutir os avanços e as preocupações.
+
+4. **Feedback:**
+   - Solicitar feedback regularmente para identificar áreas de melhoria.
+   - Utilizar o feedback para ajustar as estratégias e as entregas conforme necessário.
+
+5. **Testes Piloto:**
+   - Realizar testes piloto em etapas menores para identificar problemas e ajustar as estratégias.
+
+### Estratégias para Mitigar Riscos
+
+1. **Divisão de Responsabilidades:**
+   - Dividir as responsabilidades entre os supervisores para garantir uma cobertura completa.
+   - Estabelecer um processo de revisão e aprovação para garantir a qualidade das entregas.
+
+2. **Priorização:**
+   - Priorizar as tarefas mais críticas para garantir a qualidade e a eficiência.
+   - Estabelecer um cronograma realista para garantir a implementação dentro do prazo.
+
+3. **Comunicação Clara:**
+   - Manter uma comunicação clara e frequente entre os supervisores e a equipe.
+   - Estabelecer canais de comunicação eficazes para garantir a transparência.
+
+4. **Documentação Detalhada:**
+   - Documentar todas as decisões e revisões realizadas.
+   - Manter uma documentação clara e atualizada para facilitar a comunicação e a compreensão.
+
+5. **Avaliação de Risco:**
+   - Realizar avaliações de risco regularmente para identificar e mitigar possíveis problemas.
+   - Implementar estratégias de mitigação para reduzir os riscos identificados.
+
+### Conclusão
+
+A proposta apresentada é tecnicamente consistente, mas há algumas áreas que podem ser melhoradas para garantir a qualidade e a eficiência do projeto. Recomendo que sejam feitos ajustes nas descrições dos requisitos, na arquitetura do sistema, na modelagem do banco de dados, na descrição dos módulos e responsabilidades, nas estratégias de testes, segurança e manutenção, e no plano de implementação. Além disso, é importante manter uma comunicação frequente e documentar todas as decisões e revisões realizadas para garantir a consistência e a qualidade do projeto.
+
+Este resultado intermediário será enviado ao Coordenador Geral para sua análise e aprimoramento final.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Resposta Final
+
+#### Introdução
+
+A proposta apresentada para o projeto de desenvolvimento do sistema de gerenciamento de estoque é tecnicamente consistente, mas apresenta algumas áreas que podem ser aprimoradas para garantir a qualidade e a eficiência do projeto. Este documento apresenta um resumo dos resultados verificados, limitações, riscos e estratégias para mitigação, juntamente com recomendações para aprimorar a proposta.
+
+---
+
+### Resultados Verificados
+
+1. **Requisitos Funcionais e Não Funcionais:**
+   - **Verificação:** Os requisitos funcionais são claros e mensuráveis, mas alguns não são alinhados com as limitações do projeto, especialmente a necessidade de expansão futura.
+   - **Limitações:** O projeto tem um orçamento limitado, o que pode limitar a implementação de soluções avançadas.
+   - **Riscos:** Risco de requisitos inadequados ou ambíguos que possam levar a implementações errôneas.
+   - **Estratégias de Mitigação:** Ajustar os requisitos para serem mais alinhados com as limitações do projeto e priorizar funcionalidades essenciais.
+
+2. **Arquitetura do Sistema e Tecnologias Propostas:**
+   - **Verificação:** A arquitetura proposta é escalável, mas não há detalhes específicos sobre a tecnologia escolhida.
+   - **Limitações:** Limitações de recursos financeiros e técnicos que podem afetar a escolha das tecnologias.
+   - **Riscos:** Risco de escolha de tecnologias inapropriadas que possam limitar a escalabilidade ou a manutenção do sistema.
+   - **Estratégias de Mitigação:** Realizar uma análise de viabilidade técnica e financeira para escolher tecnologias adequadas.
+
+3. **Modelagem Conceitual do Banco de Dados:**
+   - **Verificação:** A modelagem conceitual é consistente e alinhada com os requisitos funcionais, mas há uma falta de detalhes específicos sobre a normalização do banco de dados.
+   - **Limitações:** Limitações de complexidade que podem afetar a implementação e manutenção do sistema.
+   - **Riscos:** Risco de modelagem inadequada que possa levar a problemas de integridade dos dados.
+   - **Estratégias de Mitigação:** Realizar uma normalização adequada do banco de dados e documentar todas as decisões.
+
+4. **Descrição dos Módulos e Responsabilidades:**
+   - **Verificação:** A descrição dos módulos é clara, mas há uma falta de detalhes específicos sobre as responsabilidades de cada módulo.
+   - **Limitações:** Limitações de complexidade que podem afetar a implementação e manutenção dos módulos.
+   - **Riscos:** Risco de descrição vaga que possa levar a implementações descoordenadas.
+   - **Estratégias de Mitigação:** Detalhar as responsabilidades de cada módulo para garantir a coordenação e a qualidade.
+
+5. **Estratégias de Testes, Segurança e Manutenção:**
+   - **Verificação:** As estratégias são adequadas e cobrem todos os aspectos necessários, mas há uma falta de detalhes específicos sobre os testes a serem realizados.
+   - **Limitações:** Limitações de tempo e recursos que podem afetar a implementação das estratégias.
+   - **Riscos:** Risco de estratégias inadequadas que possam levar a problemas de qualidade e segurança.
+   - **Estratégias de Mitigação:** Detalhar os testes a serem realizados e garantir que os recursos necessários estejam disponíveis.
+
+6. **Plano de Implementação:**
+   - **Verificação:** O plano é realista e cobre todas as etapas necessárias, mas há uma falta de detalhes específicos sobre as prioridades e as dificuldades potenciais.
+   - **Limitações:** Limitações de recursos e prazos que podem afetar a implementação.
+   - **Riscos:** Risco de plano inadequado que possa levar a atrasos ou problemas de qualidade.
+   - **Estratégias de Mitigação:** Definir prioridades claras e documentar as dificuldades potenciais para garantir a qualidade e a eficiência.
+
+---
+
+### Estratégias de Verificação
+
+1. **Revisões e Revisões de Revisão:**
+   - Realizar revisões periódicas das entregas para garantir a qualidade.
+   - Implementar um processo de revisão de revisão para garantir a consistência e a qualidade.
+
+2. **Documentação:**
+   - Documentar todas as decisões e revisões realizadas.
+   - Manter uma documentação clara e atualizada para facilitar a comunicação e a compreensão.
+
+3. **Comunicação:**
+   - Manter uma comunicação frequente com o Analista e o Supervisor A.
+   - Realizar reuniões regulares para discutir os avanços e as preocupações.
+
+4. **Feedback:**
+   - Solicitar feedback regularmente para identificar áreas de melhoria.
+   - Utilizar o feedback para ajustar as estratégias e as entregas conforme necessário.
+
+5. **Testes Piloto:**
+   - Realizar testes piloto em etapas menores para identificar problemas e ajustar as estratégias.
+
+---
+
+### Estratégias para Mitigar Riscos
+
+1. **Divisão de Responsabilidades:**
+   - Dividir as responsabilidades entre os supervisores para garantir uma cobertura completa.
+   - Estabelecer um processo de revisão e aprovação para garantir a qualidade das entregas.
+
+2. **Priorização:**
+   - Priorizar as tarefas mais críticas para garantir a qualidade e a eficiência.
+   - Estabelecer um cronograma realista para garantir a implementação dentro do prazo.
+
+3. **Comunicação Clara:**
+   - Manter uma comunicação clara e frequente entre os supervisores e a equipe.
+   - Estabelecer canais de comunicação eficazes para garantir a transparência.
+
+4. **Documentação Detalhada:**
+   - Documentar todas as decisões e revisões realizadas.
+   - Manter uma documentação clara e atualizada para facilitar a comunicação e a compreensão.
+
+5. **Avaliação de Risco:**
+   - Realizar avaliações de risco regularmente para identificar e mitigar possíveis problemas.
+   - Implementar estratégias de mitigação para reduzir os riscos identificados.
+
+---
+
+### Conclusão
+
+A proposta apresentada para o projeto de desenvolvimento do sistema de gerenciamento de estoque é tecnicamente consistente, mas há algumas áreas que podem ser aprimoradas para garantir a qualidade e a eficiência do projeto. Recomendamos que sejam feitos ajustes nas descrições dos requisitos, na arquitetura do sistema, na modelagem do banco de dados, na descrição dos módulos e responsabilidades, nas estratégias de testes, segurança e manutenção, e no plano de implementação. Além disso, é importante manter uma comunicação frequente e documentar todas as decisões e revisões realizadas para garantir a consistência e a qualidade do projeto.
+
+Este resultado final será enviado ao Coordenador Geral para sua análise e aprimoramento final.

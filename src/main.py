@@ -27,8 +27,8 @@ from metrics.exporter import salvar_resultado_excel
 # CONFIGURAÇÃO DO EXPERIMENTO
 # ==========================================
 
-ARQUITETURA = "descentralizada"
-TAREFA_ID = "T02"
+ARQUITETURA = "centralizada"
+TAREFA_ID = "T03"
 EXECUCAO = 1
 
 

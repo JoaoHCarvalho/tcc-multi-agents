@@ -1,0 +1,867 @@
+==============================
+PESQUISA INICIAL
+==============================
+### Proposta de Desenvolvimento de Sistema de Gerenciamento de Biblioteca
+
+#### 1. Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Cadastro de Usuários:** Cadastro, edição e exclusão de usuários.
+- **Cadastro de Livros:** Cadastro, edição e exclusão de livros.
+- **Empréstimos:** Criação, cancelamento e prorrogação de empréstimos.
+- **Devoluções:** Registro de devoluções e atualização do status dos livros.
+- **Reservas:** Criação, cancelamento e atualização de reservas.
+- **Relatórios:** Geração de relatórios sobre empréstimos, devoluções e reservas.
+
+**Requisitos Não Funcionais:**
+- **Usabilidade:** Interface intuitiva e fácil de usar.
+- **Performance:** Resposta rápida e eficiente, mesmo com um número elevado de usuários.
+- **Segurança:** Proteção contra acessos não autorizados e manutenção de dados confidenciais.
+- **Manutenção:** Facilidade de atualizações e expansões futuras.
+- **Interoperabilidade:** Capacidade de integrar com outros sistemas da universidade, se necessário.
+
+#### 2. Arquitetura do Sistema e Tecnologias Propostas
+
+**Arquitetura:**
+- **Arquitetura Monolítica:** Inicialmente, será implementada uma arquitetura monolítica para facilitar o desenvolvimento e manutenção. Posteriormente, pode ser refatorada para uma arquitetura microserviços se necessário.
+- **Frontend:** React.js para uma interface de usuário moderna e responsiva.
+- **Backend:** Node.js com Express.js para o servidor.
+- **Banco de Dados:** MySQL ou PostgreSQL para armazenamento de dados.
+- **Framework de Autenticação:** JSON Web Tokens (JWT) para autenticação de usuários.
+- **Gerenciamento de Dependências:** NPM para gerenciamento de pacotes.
+- **Documentação:** Swagger para documentação da API.
+
+**Justificativa:**
+- **React.js:** Facilita a criação de interfaces de usuário modernas e interativas.
+- **Node.js e Express.js:** Flexibilidade e facilidade de desenvolvimento.
+- **MySQL ou PostgreSQL:** Boa performance e suporte a transações.
+- **JWT:** Segurança robusta e fácil de implementar.
+- **Swagger:** Documentação clara e fácil de consumir.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Usuários:** ID, nome, email, senha, tipo (aluno, professor, administrador).
+- **Livros:** ID, título, autor, editora, ano de publicação, categoria, status (disponível, emprestado, reservado).
+- **Empréstimos:** ID, ID do usuário, ID do livro, data de empréstimo, data de devolução, prazo de prorrogação, status (pendente, realizado, cancelado).
+- **Reservas:** ID, ID do usuário, ID do livro, data de reserva, status (pendente, realizada, cancelada).
+
+**Relacionamentos:**
+- **Usuários e Empréstimos:** Um usuário pode ter vários empréstimos.
+- **Livros e Empréstimos:** Um livro pode ser emprestado a vários usuários.
+- **Usuários e Reservas:** Um usuário pode fazer várias reservas.
+- **Livros e Reservas:** Um livro pode ter várias reservas pendentes.
+
+#### 4. Principais Módulos e Responsabilidades
+
+**Módulo de Usuários:**
+- Cadastro, edição e exclusão de usuários.
+- Autenticação e autorização.
+
+**Módulo de Livros:**
+- Cadastro, edição e exclusão de livros.
+- Manutenção do status dos livros (disponível, emprestado, reservado).
+
+**Módulo de Empréstimos:**
+- Criação, cancelamento e prorrogação de empréstimos.
+- Atualização do status dos livros.
+
+**Módulo de Reservas:**
+- Criação, cancelamento e atualização de reservas.
+- Monitoramento de livros reservados.
+
+**Módulo de Relatórios:**
+- Geração de relatórios sobre empréstimos, devoluções e reservas.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Estratégias de Testes:**
+- **Testes Unitários:** Testes individuais de funções e métodos.
+- **Testes de Integração:** Testes de interação entre diferentes módulos.
+- **Testes de Aceitação:** Testes de usabilidade e funcionalidade final.
+
+**Segurança:**
+- **Autenticação:** Implementação de JWT para autenticação de usuários.
+- **Permissões:** Definição de permissões para diferentes tipos de usuários.
+- **Criptografia:** Criptografia de senhas e dados sensíveis.
+- **Segurança de Dados:** Implementação de práticas de segurança de dados, como backup e restauração.
+
+**Manutenção:**
+- **Documentação:** Documentação clara e detalhada do sistema.
+- **Atualizações:** Fornecimento de atualizações regulares para correção de bugs e melhorias.
+- **Feedback:** Recepção de feedback dos usuários para aprimorar o sistema.
+
+#### 6. Plano de Implementação
+
+**Etapas:**
+1. **Análise e Planejamento:** Definição dos requisitos e planejamento do projeto.
+2. **Desenvolvimento:** Implementação dos módulos e funcionalidades.
+3. **Testes:** Execução de testes unitários, de integração e de aceitação.
+4. **Implementação:** Deploy do sistema na produção.
+5. **Manutenção:** Monitoramento e atualizações regulares.
+
+**Prioridades:**
+- **Prioridade 1:** Implementação do módulo de usuários e login.
+- **Prioridade 2:** Implementação do módulo de livros e empréstimos.
+- **Prioridade 3:** Implementação do módulo de reservas e relatórios.
+
+**Dificuldades Potenciais:**
+- **Limitações de Recursos:** Manter o desenvolvimento dentro do orçamento limitado.
+- **Manutenção:** Garantir a manutenção do sistema com uma equipe pequena.
+- **Expansão Futura:** Adaptar o sistema para futuras expansões, como integração com outros sistemas da universidade.
+
+### Conclusão
+
+A proposta apresentada considera os requisitos funcionais e não funcionais do sistema, a arquitetura do sistema, a modelagem conceitual do banco de dados, os principais módulos e suas responsabilidades, as estratégias de testes, segurança e manutenção, e um plano de implementação detalhado. As decisões de projeto foram justificadas com base na necessidade de uma solução eficiente, segura e escalável, mesmo com recursos limitados.
+
+==============================
+ANÁLISE INICIAL
+==============================
+### Proposta de Desenvolvimento de Sistema de Gerenciamento de Biblioteca
+
+#### 1. Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Cadastro de Usuários:** Inclusão, alteração e exclusão de usuários.
+- **Cadastro de Livros:** Inclusão, alteração, exclusão e busca de livros.
+- **Empréstimos:** Realização, cancelamento e prorrogação de empréstimos.
+- **Devolução:** Registro de devoluções e atualização do status dos livros.
+- **Reservas:** Realização e cancelamento de reservas.
+- **Relatórios:** Geração de relatórios sobre empréstimos, devoluções e reservas.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve ser rápido e eficiente, mesmo com um número pequeno de usuários.
+- **Usabilidade:** Interface intuitiva e fácil de usar.
+- **Segurança:** Proteção de dados dos usuários e dos livros.
+- **Escalabilidade:** Sistema deve ser capaz de suportar um aumento gradual no número de usuários e livros.
+- **Compatibilidade:** Sistema deve ser compatível com diferentes sistemas operacionais e navegadores.
+
+#### 2. Arquitetura do Sistema e Tecnologias Propostas
+
+**Arquitetura:**
+- **Front-End:** Utilização de uma tecnologia de framework front-end leve, como React ou Vue.js, para garantir uma interface de usuário amigável.
+- **Back-End:** Implementação de um servidor RESTful utilizando Node.js com Express.js, que oferece uma boa performance e facilidade de integração com o banco de dados.
+- **Banco de Dados:** Uso de um sistema de gerenciamento de banco de dados relacional (SQL) como MySQL ou PostgreSQL, que é robusto e escalável.
+- **Autenticação e Autorização:** Implementação de OAuth 2.0 com JWT (JSON Web Tokens) para garantir a segurança das sessões de usuário.
+- **APIs:** Desenvolvimento de APIs RESTful para facilitar a integração com outras possíveis aplicações.
+
+**Justificativa:**
+- **React/Vue.js:** Oferecem uma boa performance e uma interface de usuário amigável, mesmo com recursos limitados.
+- **Node.js/Express.js:** Permite a criação de APIs rápidas e eficientes.
+- **MySQL/PostgreSQL:** Oferecem uma boa escalabilidade e segurança.
+- **OAuth 2.0/JWT:** Garantem a segurança das sessões de usuário sem sobrecarregar o servidor.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Usuários:** ID, Nome, Email, Senha, Tipo (Aluno, Professor, etc.)
+- **Livros:** ID, Título, Autor, Editora, Ano de Publicação, Status (Disponível, Empréstimo, Reservado)
+- **Empréstimos:** ID, ID do Usuário, ID do Livro, Data de Empréstimo, Data de Devolução, Data de Prorrogação
+- **Reservas:** ID, ID do Usuário, ID do Livro, Data de Reserva, Data de Cancelamento
+
+**Relacionamentos:**
+- **Usuários** → **Empréstimos** (Muitos para Um)
+- **Usuários** → **Reservas** (Muitos para Um)
+- **Livros** → **Empréstimos** (Muitos para Um)
+- **Livros** → **Reservas** (Muitos para Um)
+
+#### 4. Módulos e Responsabilidades
+
+**Módulo de Usuários:**
+- Cadastro, alteração e exclusão de usuários.
+- Autenticação e autorização.
+
+**Módulo de Livros:**
+- Cadastro, alteração e exclusão de livros.
+- Busca de livros por título, autor, editora, etc.
+
+**Módulo de Empréstimos:**
+- Realização, cancelamento e prorrogação de empréstimos.
+- Atualização do status dos livros.
+
+**Módulo de Reservas:**
+- Realização e cancelamento de reservas.
+- Atualização do status dos livros.
+
+**Módulo de Relatórios:**
+- Geração de relatórios sobre empréstimos, devoluções e reservas.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Testes:**
+- **Testes Unitários:** Para garantir que as funções individuais do sistema estejam funcionando corretamente.
+- **Testes de Integração:** Para garantir que as diferentes partes do sistema funcionem bem juntas.
+- **Testes de Aceitação:** Para garantir que o sistema atenda aos requisitos funcionais.
+
+**Segurança:**
+- Implementação de autenticação e autorização.
+- Uso de HTTPS para proteger as comunicações.
+- Armazenamento seguro de senhas utilizando hash.
+
+**Manutenção:**
+- **Documentação:** Manutenção regular de documentação do sistema.
+- **Backup:** Implementação de backups regulares do banco de dados.
+- **Atualizações:** Atualizações regulares do software e do sistema operacional.
+
+#### 6. Plano de Implementação
+
+**Etapas:**
+1. **Análise e Planejamento:** Definição dos requisitos e planejamento do projeto.
+2. **Desenvolvimento Front-End:** Implementação da interface do usuário.
+3. **Desenvolvimento Back-End:** Implementação das APIs e do servidor.
+4. **Desenvolvimento do Banco de Dados:** Criação e configuração do banco de dados.
+5. **Integração e Testes:** Integração das partes do sistema e realização de testes.
+6. **Implementação:** Lançamento do sistema.
+7. **Manutenção:** Manutenção e atualizações do sistema.
+
+**Prioridades:**
+- **Front-End:** Prioridade alta, pois é a primeira impressão do sistema.
+- **Back-End:** Prioridade média, pois é a estrutura do sistema.
+- **Banco de Dados:** Prioridade média, pois é a base do sistema.
+
+**Dificuldades Potenciais:**
+- **Recursos Financeiros Limitados:** Pode limitar a escolha de tecnologias e ferramentas.
+- **Equipe Pequena:** Pode gerar pressão no tempo e na qualidade do trabalho.
+- **Escalabilidade:** Pode ser um desafio garantir a escalabilidade com recursos limitados.
+
+### Conclusão
+
+A proposta apresentada considera as necessidades da universidade, as limitações da equipe e recursos financeiros, e a necessidade de expansão futura. A escolha das tecnologias e a estrutura do sistema foram feitas com base em critérios de performance, usabilidade, segurança e escalabilidade. O plano de implementação é detalhado e aborda as principais etapas do desenvolvimento, priorizando as áreas mais críticas.
+
+==============================
+AVALIAÇÃO INICIAL
+==============================
+### Proposta de Desenvolvimento de Software para Sistema de Gerenciamento de Biblioteca
+
+#### 1. Identificação dos Principais Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Cadastro de Usuários:** Criação, atualização e exclusão de usuários.
+- **Cadastro de Livros:** Criação, atualização e exclusão de livros.
+- **Empréstimos:** Realização, cancelamento e prorrogação de empréstimos.
+- **Devolução:** Registro de devoluções e atualização do status dos livros.
+- **Reservas:** Criação, cancelamento e atualização de reservas.
+- **Relatórios:** Geração de relatórios sobre empréstimos, devoluções, reservas e usuários.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve ser rápido e eficiente, com tempos de resposta adequados.
+- **Escalabilidade:** Sistema deve ser capaz de suportar um número crescente de usuários e livros.
+- **Segurança:** Proteção de dados confidenciais e autenticação segura.
+- **Usabilidade:** Interface simples e intuitiva para facilitar o uso.
+- **Manutenção:** Sistema deve ser fácil de manter e atualizar.
+- **Compatibilidade:** Sistema deve ser compatível com diferentes plataformas e dispositivos.
+
+#### 2. Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas
+
+**Arquitetura:**
+- **Modelo 3-Tier (Client-Server):** Interface de Usuário (UI), Aplicação de Negócios (Business Logic) e Banco de Dados (Database).
+- **Microservices:** Cada módulo do sistema será desenvolvido como um microserviço, facilitando a escalabilidade e a manutenção.
+
+**Tecnologias Propostas:**
+- **Frontend:** React.js para a interface de usuário, com o uso de bibliotecas como Material-UI para uma interface moderna e responsiva.
+- **Backend:** Node.js com Express.js para o servidor de aplicação, com o uso de frameworks como Sequelize para o gerenciamento do banco de dados.
+- **Banco de Dados:** PostgreSQL para armazenamento de dados, devido à sua robustez e escalabilidade.
+- **Autenticação:** JWT (JSON Web Tokens) para autenticação segura dos usuários.
+- **APIs:** RESTful APIs para comunicação entre os microserviços e com o frontend.
+
+**Justificativa:**
+- **React.js e Material-UI:** Facilitam a criação de interfaces de usuário modernas e responsivas, adequadas para diferentes dispositivos.
+- **Node.js e Express.js:** Fornecem uma estrutura robusta e flexível para o backend, com suporte para APIs RESTful.
+- **PostgreSQL:** Oferece uma solução robusta e escalável para o armazenamento de dados.
+- **JWT:** Proporciona autenticação segura e fácil de implementar.
+- **Microservices:** Facilitam a manutenção e escalabilidade do sistema, permitindo atualizações e expansões de forma independente.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Usuários:** ID, Nome, Email, Senha, Tipo (Aluno, Professor, etc.).
+- **Livros:** ID, Título, Autor, Editora, Ano de Publicação, Categorias, Disponibilidade.
+- **Empréstimos:** ID, ID do Usuário, ID do Livro, Data de Empréstimo, Data de Devolução, Status (Pendente, Realizado, Cancelado).
+- **Reservas:** ID, ID do Usuário, ID do Livro, Data de Reserva, Status (Pendente, Realizado, Cancelado).
+
+**Relacionamentos:**
+- **Usuários e Empréstimos:** Um usuário pode ter vários empréstimos (1:N).
+- **Usuários e Reservas:** Um usuário pode fazer várias reservas (1:N).
+- **Livros e Empréstimos:** Um livro pode ser emprestado a vários usuários (N:1).
+- **Livros e Reservas:** Um livro pode ter várias reservas (N:1).
+
+#### 4. Descrição dos Principais Módulos e Suas Responsabilidades
+
+**Módulo de Usuários:**
+- Cadastro e atualização de usuários.
+- Autenticação e autorização.
+
+**Módulo de Livros:**
+- Cadastro e atualização de livros.
+- Gerenciamento de disponibilidade.
+
+**Módulo de Empréstimos:**
+- Realização, cancelamento e prorrogação de empréstimos.
+- Gerenciamento de prazos e multas.
+
+**Módulo de Reservas:**
+- Criação, cancelamento e atualização de reservas.
+- Gerenciamento de prioridades.
+
+**Módulo de Relatórios:**
+- Geração de relatórios sobre empréstimos, devoluções, reservas e usuários.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Testes:**
+- **Unidade:** Testes unitários para garantir que cada módulo funcione corretamente.
+- **Integração:** Testes de integração para garantir que os microserviços funcionem bem entre si.
+- **Sistêmicos:** Testes de sistema para garantir que o sistema funcione como um todo.
+- **Manutenção:** Implementação de práticas de controle de versão (Git) e documentação para facilitar a manutenção.
+
+**Segurança:**
+- **Autenticação:** JWT para autenticação segura.
+- **Permissões:** Implementação de permissões de acesso baseadas em papéis.
+- **Criptografia:** Criptografia de dados sensíveis.
+- **Atualizações de Segurança:** Manutenção regular de atualizações de segurança.
+
+**Manutenção:**
+- **Documentação:** Documentação detalhada de cada módulo e processo.
+- **Controle de Versão:** Uso de Git para controle de versão.
+- **Backup:** Implementação de backups regulares do banco de dados.
+- **Monitoramento:** Monitoramento contínuo do sistema para detecção de problemas.
+
+#### 6. Plano de Implementação
+
+**Etapas:**
+1. **Análise e Planejamento:** Definição detalhada dos requisitos e planejamento do projeto.
+2. **Desenvolvimento de Protótipos:** Criação de protótipos para validação dos requisitos.
+3. **Desenvolvimento de Módulos:** Desenvolvimento e implementação de cada módulo.
+4. **Testes:** Realização de testes unitários, integração e sistemáticos.
+5. **Implementação:** Implementação do sistema na produção.
+6. **Treinamento:** Treinamento dos usuários finais.
+7. **Suporte:** Suporte contínuo e manutenção do sistema.
+
+**Prioridades:**
+- **Prioridade 1:** Desenvolvimento e implementação do módulo de usuários e login.
+- **Prioridade 2:** Desenvolvimento e implementação do módulo de livros.
+- **Prioridade 3:** Desenvolvimento e implementação do módulo de empréstimos.
+- **Prioridade 4:** Desenvolvimento e implementação do módulo de reservas.
+- **Prioridade 5:** Desenvolvimento e implementação do módulo de relatórios.
+
+**Dificuldades Potenciais:**
+- **Limitações de Recursos:** A equipe pequena e os recursos financeiros limitados podem dificultar a implementação de todas as funcionalidades desejadas.
+- **Escalabilidade:** Garantir a escalabilidade do sistema pode ser um desafio, especialmente se o número de usuários e livros aumentar rapidamente.
+- **Manutenção:** Manter o sistema atualizado e seguro pode ser um desafio, especialmente se a equipe de manutenção for limitada.
+
+### Conclusão
+
+A proposta apresentada considera os requisitos funcionais e não funcionais da tarefa, utilizando uma arquitetura 3-tier com microservices para garantir escalabilidade e manutenção. As tecnologias propostas são adequadas para a equipe pequena e os recursos limitados, e a estrutura do sistema foi projetada para ser robusta e segura. O plano de implementação prioriza as funcionalidades mais essenciais, garantindo que o sistema seja implementado de forma eficiente e eficaz.
+
+### Riscos e Limitações
+
+- **Risco de Escalabilidade:** O sistema pode enfrentar dificuldades se o número de usuários e livros aumentar rapidamente.
+- **Risco de Manutenção:** A equipe limitada pode encontrar dificuldades na manutenção e atualização do sistema.
+- **Risco de Segurança:** A implementação de autenticação e segurança pode ser um desafio, especialmente se a equipe não tiver experiência em segurança de sistemas.
+
+### Recomendações
+
+- **Treinamento da Equipe:** Realizar treinamento adequado para a equipe para garantir
+
+==============================
+PESQUISA REVISADA
+==============================
+**Revisão e Integração das Contribuições dos Outros Agentes**
+
+### 1. Definição dos Requisitos
+
+**Requisitos Funcionais:**
+- **Criação, Atualização e Exclusão de Usuários:** Cada usuário deve ser capaz de criar, atualizar e excluir suas próprias informações.
+- **Cadastro de Livros:** Cada usuário com permissão deve ser capaz de cadastrar, atualizar e excluir livros.
+- **Empréstimos:** Realização, cancelamento e prorrogação de empréstimos.
+- **Devolução:** Registro de devoluções e atualização do status dos livros.
+- **Reservas:** Criação, cancelamento e atualização de reservas.
+- **Relatórios:** Geração de relatórios sobre empréstimos, devoluções, reservas e usuários.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve ser rápido e eficiente, com tempos de resposta adequados.
+- **Escalabilidade:** Sistema deve ser capaz de suportar um número crescente de usuários e livros.
+- **Segurança:** Proteção de dados confidenciais e autenticação segura.
+- **Usabilidade:** Interface simples e intuitiva para facilitar o uso.
+- **Manutenção:** Sistema deve ser fácil de manter e atualizar.
+- **Compatibilidade:** Sistema deve ser compatível com diferentes plataformas e dispositivos.
+
+### 2. Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas
+
+**Arquitetura:**
+- **Modelo 3-Tier (Client-Server):** Interface de Usuário (UI), Aplicação de Negócios (Business Logic) e Banco de Dados (Database).
+- **Microservices:** Cada módulo do sistema será desenvolvido como um microserviço, facilitando a escalabilidade e a manutenção.
+
+**Tecnologias Propostas:**
+- **Frontend:** React.js para a interface de usuário, com o uso de bibliotecas como Material-UI para uma interface moderna e responsiva.
+- **Backend:** Node.js com Express.js para o servidor de aplicação, com o uso de frameworks como Sequelize para o gerenciamento do banco de dados.
+- **Banco de Dados:** PostgreSQL para armazenamento de dados, devido à sua robustez e escalabilidade.
+- **Autenticação:** JWT (JSON Web Tokens) para autenticação segura dos usuários.
+- **APIs:** RESTful APIs para comunicação entre os microserviços e com o frontend.
+
+**Justificativa:**
+- **React.js e Material-UI:** Facilitam a criação de interfaces de usuário modernas e responsivas, adequadas para diferentes dispositivos.
+- **Node.js e Express.js:** Fornecem uma estrutura robusta e flexível para o backend, com suporte para APIs RESTful.
+- **PostgreSQL:** Oferece uma solução robusta e escalável para o armazenamento de dados.
+- **JWT:** Proporciona autenticação segura e fácil de implementar.
+- **Microservices:** Facilitam a manutenção e escalabilidade do sistema, permitindo atualizações e expansões de forma independente.
+
+### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Usuários:** ID, Nome, Email, Senha, Tipo (Aluno, Professor, etc.).
+- **Livros:** ID, Título, Autor, Editora, Ano de Publicação, Categorias, Disponibilidade.
+- **Empréstimos:** ID, ID do Usuário, ID do Livro, Data de Empréstimo, Data de Devolução, Status (Pendente, Realizado, Cancelado).
+- **Reservas:** ID, ID do Usuário, ID do Livro, Data de Reserva, Status (Pendente, Realizado, Cancelado).
+
+**Relacionamentos:**
+- **Usuários e Empréstimos:** Um usuário pode ter vários empréstimos (1:N).
+- **Usuários e Reservas:** Um usuário pode fazer várias reservas (1:N).
+- **Livros e Empréstimos:** Um livro pode ser emprestado a vários usuários (N:1).
+- **Livros e Reservas:** Um livro pode ter várias reservas (N:1).
+
+### 4. Descrição dos Principais Módulos e Suas Responsabilidades
+
+**Módulo de Usuários:**
+- Cadastro e atualização de usuários.
+- Autenticação e autorização.
+
+**Módulo de Livros:**
+- Cadastro e atualização de livros.
+- Gerenciamento de disponibilidade.
+
+**Módulo de Empréstimos:**
+- Realização, cancelamento e prorrogação de empréstimos.
+- Gerenciamento de prazos e multas.
+
+**Módulo de Reservas:**
+- Criação, cancelamento e atualização de reservas.
+- Gerenciamento de prioridades.
+
+**Módulo de Relatórios:**
+- Geração de relatórios sobre empréstimos, devoluções, reservas e usuários.
+
+### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Testes:**
+- **Unidade:** Testes unitários para garantir que cada módulo funcione corretamente.
+- **Integração:** Testes de integração para garantir que os microserviços funcionem bem entre si.
+- **Sistêmicos:** Testes de sistema para garantir que o sistema funcione como um todo.
+- **Manutenção:** Implementação de práticas de controle de versão (Git) e documentação para facilitar a manutenção.
+
+**Segurança:**
+- **Autenticação:** JWT para autenticação segura.
+- **Permissões:** Implementação de permissões de acesso baseadas em papéis.
+- **Criptografia:** Criptografia de dados sensíveis.
+- **Atualizações de Segurança:** Manutenção regular de atualizações de segurança.
+
+**Manutenção:**
+- **Documentação:** Documentação detalhada de cada módulo e processo.
+- **Controle de Versão:** Uso de Git para controle de versão.
+- **Backup:** Implementação de backups regulares do banco de dados.
+- **Monitoramento:** Monitoramento contínuo do sistema para detecção de problemas.
+
+### 6. Plano de Implementação
+
+**Etapas:**
+1. **Análise e Planejamento:** Definição detalhada dos requisitos e planejamento do projeto.
+2. **Desenvolvimento de Protótipos:** Criação de protótipos para validação dos requisitos.
+3. **Desenvolvimento de Módulos:** Desenvolvimento e implementação de cada módulo.
+4. **Testes:** Realização de testes unitários, integração e sistemáticos.
+5. **Implementação:** Implementação do sistema na produção.
+6. **Treinamento:** Treinamento dos usuários finais.
+7. **Suporte:** Suporte contínuo e manutenção do sistema.
+
+**Prioridades:**
+- **Prioridade 1:** Desenvolvimento e implementação do módulo de usuários e login.
+- **Prioridade 2:** Desenvolvimento e implementação do módulo de livros.
+- **Prioridade 3:** Desenvolvimento e implementação do módulo de empréstimos.
+- **Prioridade 4:** Desenvolvimento e implementação do módulo de reservas.
+- **Prioridade 5:** Desenvolvimento e implementação do módulo de relatórios.
+
+**Dificuldades Potenciais:**
+- **Limitações de Recursos:** A equipe pequena e os recursos financeiros limitados podem dificultar a implementação de todas as funcionalidades desejadas.
+- **Escalabilidade:** Garantir a escalabilidade do sistema pode ser um desafio, especialmente se o número de usuários e livros aumentar rapidamente.
+- **Manutenção:** Manter o sistema atualizado e seguro pode ser um desafio, especialmente se a equipe de manutenção for limitada.
+
+### Conclusão
+
+A proposta revisada considera os requisitos funcionais e não funcionais da tarefa, utilizando uma arquitetura 3-tier com microservices para garantir escalabilidade e manutenção. As tecnologias propostas são adequadas para a equipe pequena e os recursos limitados, e a estrutura do sistema foi projetada para ser robusta e segura. O plano de implementação prioriza as funcionalidades mais essenciais, garantindo que o sistema seja implementado de forma eficiente e eficaz.
+
+### Riscos e Limitações
+
+- **Risco de Escalabilidade:** O sistema pode enfrentar dificuldades se o número de usuários e livros aumentar rapidamente.
+- **Risco de Manutenção:** A equipe limitada pode encontrar dificuldades na manutenção e atualização do sistema.
+- **Risco de Segurança:** A implementação de autenticação e segurança pode ser um desafio, especialmente se a equipe não tiver experiência em segurança de sistemas.
+
+### Recomendações
+
+- **Treinamento da Equipe:**
+
+==============================
+ANÁLISE REVISADA
+==============================
+### Revisão e Integração das Contribuições
+
+#### 1. Definição dos Requisitos
+
+**Requisitos Funcionais:**
+- **Cadastro de Usuários:** Criação, atualização e exclusão de usuários.
+- **Cadastro de Livros:** Criação, atualização e exclusão de livros.
+- **Empréstimos:** Realização, cancelamento e prorrogação de empréstimos.
+- **Devolução:** Registro de devoluções e atualização do status dos livros.
+- **Reservas:** Criação, cancelamento e atualização de reservas.
+- **Relatórios:** Geração de relatórios sobre empréstimos, devoluções, reservas e usuários.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve ser rápido e eficiente, com tempos de resposta adequados.
+- **Escalabilidade:** Sistema deve ser capaz de suportar um número crescente de usuários e livros.
+- **Segurança:** Proteção de dados confidenciais e autenticação segura.
+- **Usabilidade:** Interface simples e intuitiva para facilitar o uso.
+- **Manutenção:** Sistema deve ser fácil de manter e atualizar.
+- **Compatibilidade:** Sistema deve ser compatível com diferentes plataformas e dispositivos.
+
+#### 2. Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas
+
+**Arquitetura:**
+- **Modelo 3-Tier (Client-Server):** Interface de Usuário (UI), Aplicação de Negócios (Business Logic) e Banco de Dados (Database).
+- **Microservices:** Cada módulo do sistema será desenvolvido como um microserviço, facilitando a escalabilidade e a manutenção.
+
+**Tecnologias Propostas:**
+- **Frontend:** React.js para a interface de usuário, com o uso de bibliotecas como Material-UI para uma interface moderna e responsiva.
+- **Backend:** Node.js com Express.js para o servidor de aplicação, com o uso de frameworks como Sequelize para o gerenciamento do banco de dados.
+- **Banco de Dados:** PostgreSQL para armazenamento de dados, devido à sua robustez e escalabilidade.
+- **Autenticação:** JWT (JSON Web Tokens) para autenticação segura dos usuários.
+- **APIs:** RESTful APIs para comunicação entre os microserviços e com o frontend.
+
+**Justificativa:**
+- **React.js e Material-UI:** Facilitam a criação de interfaces de usuário modernas e responsivas, adequadas para diferentes dispositivos.
+- **Node.js e Express.js:** Fornecem uma estrutura robusta e flexível para o backend, com suporte para APIs RESTful.
+- **PostgreSQL:** Oferece uma solução robusta e escalável para o armazenamento de dados.
+- **JWT:** Proporciona autenticação segura e fácil de implementar.
+- **Microservices:** Facilitam a manutenção e escalabilidade do sistema, permitindo atualizações e expansões de forma independente.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Usuários:** ID, Nome, Email, Senha, Tipo (Aluno, Professor, etc.).
+- **Livros:** ID, Título, Autor, Editora, Ano de Publicação, Categorias, Disponibilidade.
+- **Empréstimos:** ID, ID do Usuário, ID do Livro, Data de Empréstimo, Data de Devolução, Status (Pendente, Realizado, Cancelado).
+- **Reservas:** ID, ID do Usuário, ID do Livro, Data de Reserva, Status (Pendente, Realizado, Cancelado).
+
+**Relacionamentos:**
+- **Usuários e Empréstimos:** Um usuário pode ter vários empréstimos (1:N).
+- **Usuários e Reservas:** Um usuário pode fazer várias reservas (1:N).
+- **Livros e Empréstimos:** Um livro pode ser emprestado a vários usuários (N:1).
+- **Livros e Reservas:** Um livro pode ter várias reservas (N:1).
+
+#### 4. Descrição dos Principais Módulos e Suas Responsabilidades
+
+**Módulo de Usuários:**
+- Cadastro e atualização de usuários.
+- Autenticação e autorização.
+
+**Módulo de Livros:**
+- Cadastro e atualização de livros.
+- Gerenciamento de disponibilidade.
+
+**Módulo de Empréstimos:**
+- Realização, cancelamento e prorrogação de empréstimos.
+- Gerenciamento de prazos e multas.
+
+**Módulo de Reservas:**
+- Criação, cancelamento e atualização de reservas.
+- Gerenciamento de prioridades.
+
+**Módulo de Relatórios:**
+- Geração de relatórios sobre empréstimos, devoluções, reservas e usuários.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Testes:**
+- **Unidade:** Testes unitários para garantir que cada módulo funcione corretamente.
+- **Integração:** Testes de integração para garantir que os microserviços funcionem bem entre si.
+- **Sistêmicos:** Testes de sistema para garantir que o sistema funcione como um todo.
+- **Manutenção:** Implementação de práticas de controle de versão (Git) e documentação para facilitar a manutenção.
+
+**Segurança:**
+- **Autenticação:** JWT para autenticação segura.
+- **Permissões:** Implementação de permissões de acesso baseadas em papéis.
+- **Criptografia:** Criptografia de dados sensíveis.
+- **Atualizações de Segurança:** Manutenção regular de atualizações de segurança.
+
+**Manutenção:**
+- **Documentação:** Documentação detalhada de cada módulo e processo.
+- **Controle de Versão:** Uso de Git para controle de versão.
+- **Backup:** Implementação de backups regulares do banco de dados.
+- **Monitoramento:** Monitoramento contínuo do sistema para detecção de problemas.
+
+#### 6. Plano de Implementação
+
+**Etapas:**
+1. **Análise e Planejamento:** Definição detalhada dos requisitos e planejamento do projeto.
+2. **Desenvolvimento de Protótipos:** Criação de protótipos para validação dos requisitos.
+3. **Desenvolvimento de Módulos:** Desenvolvimento e implementação de cada módulo.
+4. **Testes:** Realização de testes unitários, integração e sistemáticos.
+5. **Implementação:** Implementação do sistema na produção.
+6. **Treinamento:** Treinamento dos usuários finais.
+7. **Suporte:** Suporte contínuo e manutenção do sistema.
+
+**Prioridades:**
+- **Prioridade 1:** Desenvolvimento e implementação do módulo de usuários e login.
+- **Prioridade 2:** Desenvolvimento e implementação do módulo de livros.
+- **Prioridade 3:** Desenvolvimento e implementação do módulo de empréstimos.
+- **Prioridade 4:** Desenvolvimento e implementação do módulo de reservas.
+- **Prioridade 5:** Desenvolvimento e implementação do módulo de relatórios.
+
+**Dificuldades Potenciais:**
+- **Limitações de Recursos:** A equipe pequena e os recursos financeiros limitados podem dificultar a implementação de todas as funcionalidades desejadas.
+- **Escalabilidade:** Garantir a escalabilidade do sistema pode ser um desafio, especialmente se o número de usuários e livros aumentar rapidamente.
+- **Manutenção:** Manter o sistema atualizado e seguro pode ser um desafio, especialmente se a equipe de manutenção for limitada.
+
+### Conclusão
+
+A proposta apresentada considera os requisitos funcionais e não funcionais da tarefa, utilizando uma arquitetura 3-tier com microservices para garantir escalabilidade e manutenção. As tecnologias propostas são adequadas para a equipe pequena e os recursos limitados, e a estrutura do sistema foi projetada para ser robusta e segura. O plano de implementação prioriza as funcionalidades mais essenciais, garantindo que o sistema seja implementado de forma eficiente e eficaz.
+
+### Riscos e Limitações
+
+- **Risco de Escalabilidade:** O sistema pode enfrentar dificuldades se o número de usuários e livros aumentar rapidamente.
+- **Risco de Manutenção:** A equipe limitada pode encontrar dificuldades na manutenção e atualização do sistema.
+- **Risco de Segurança:** A implementação de autenticação e segurança pode ser um desafio, especialmente se a equipe não tiver experiência em segurança de sistemas.
+
+### Recomendações
+
+- **Treinamento da Equipe:** Realizar treinamento adequado para a equipe para garantir a eficiência na implementação e manutenção do sistema.
+- **Document
+
+==============================
+AVALIAÇÃO REVISADA
+==============================
+### Proposta Consolidada para o Sistema de Gerenciamento de Biblioteca
+
+#### 1. Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Cadastro de Usuários:** Inclusão, alteração e exclusão de usuários.
+- **Cadastro de Livros:** Inclusão, alteração, exclusão e busca de livros.
+- **Empréstimos:** Realização, cancelamento e prorrogação de empréstimos.
+- **Devolução:** Registro de devoluções e atualização do status dos livros.
+- **Reservas:** Realização e cancelamento de reservas.
+- **Relatórios:** Geração de relatórios sobre empréstimos, devoluções e reservas.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve ser rápido e eficiente, mesmo com um número pequeno de usuários.
+- **Usabilidade:** Interface intuitiva e fácil de usar.
+- **Segurança:** Proteção de dados dos usuários e dos livros.
+- **Escalabilidade:** Sistema deve ser capaz de suportar um aumento gradual no número de usuários e livros.
+- **Compatibilidade:** Sistema deve ser compatível com diferentes sistemas operacionais e navegadores.
+
+#### 2. Arquitetura do Sistema e Tecnologias Propostas
+
+**Arquitetura:**
+- **Front-End:** Utilização de Vue.js para garantir uma interface de usuário amigável.
+- **Back-End:** Implementação de um servidor RESTful utilizando Node.js com Express.js, que oferece uma boa performance e facilidade de integração com o banco de dados.
+- **Banco de Dados:** Uso de MySQL ou PostgreSQL para garantir robustez e escalabilidade.
+- **Autenticação e Autorização:** Implementação de OAuth 2.0 com JWT (JSON Web Tokens) para garantir a segurança das sessões de usuário.
+- **APIs:** Desenvolvimento de APIs RESTful para facilitar a integração com outras possíveis aplicações.
+
+**Justificativa:**
+- **Vue.js:** Oferece uma boa performance e uma interface de usuário amigável, mesmo com recursos limitados.
+- **Node.js/Express.js:** Permite a criação de APIs rápidas e eficientes.
+- **MySQL/PostgreSQL:** Oferecem uma boa escalabilidade e segurança.
+- **OAuth 2.0/JWT:** Garantem a segurança das sessões de usuário sem sobrecarregar o servidor.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Usuários:** ID, Nome, Email, Senha, Tipo (Aluno, Professor, etc.)
+- **Livros:** ID, Título, Autor, Editora, Ano de Publicação, Status (Disponível, Empréstimo, Reservado)
+- **Empréstimos:** ID, ID do Usuário, ID do Livro, Data de Empréstimo, Data de Devolução, Data de Prorrogação
+- **Reservas:** ID, ID do Usuário, ID do Livro, Data de Reserva, Data de Cancelamento
+
+**Relacionamentos:**
+- **Usuários** → **Empréstimos** (Muitos para Um)
+- **Usuários** → **Reservas** (Muitos para Um)
+- **Livros** → **Empréstimos** (Muitos para Um)
+- **Livros** → **Reservas** (Muitos para Um)
+
+#### 4. Módulos e Responsabilidades
+
+**Módulo de Usuários:**
+- Cadastro, alteração e exclusão de usuários.
+- Autenticação e autorização.
+
+**Módulo de Livros:**
+- Cadastro, alteração e exclusão de livros.
+- Busca de livros por título, autor, editora, etc.
+
+**Módulo de Empréstimos:**
+- Realização, cancelamento e prorrogação de empréstimos.
+- Atualização do status dos livros.
+
+**Módulo de Reservas:**
+- Realização e cancelamento de reservas.
+- Atualização do status dos livros.
+
+**Módulo de Relatórios:**
+- Geração de relatórios sobre empréstimos, devoluções e reservas.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Testes:**
+- **Testes Unitários:** Para garantir que as funções individuais do sistema estejam funcionando corretamente.
+- **Testes de Integração:** Para garantir que as diferentes partes do sistema funcionem bem juntas.
+- **Testes de Aceitação:** Para garantir que o sistema atenda aos requisitos funcionais.
+
+**Segurança:**
+- Implementação de autenticação e autorização.
+- Uso de HTTPS para proteger as comunicações.
+- Armazenamento seguro de senhas utilizando hash.
+
+**Manutenção:**
+- **Documentação:** Manutenção regular de documentação do sistema.
+- **Backup:** Implementação de backups regulares do banco de dados.
+- **Atualizações:** Atualizações regulares do software e do sistema operacional.
+
+#### 6. Plano de Implementação
+
+**Etapas:**
+1. **Análise e Planejamento:** Definição dos requisitos e planejamento do projeto.
+2. **Desenvolvimento Front-End:** Implementação da interface do usuário.
+3. **Desenvolvimento Back-End:** Implementação das APIs e do servidor.
+4. **Desenvolvimento do Banco de Dados:** Criação e configuração do banco de dados.
+5. **Integração e Testes:** Integração das partes do sistema e realização de testes.
+6. **Implementação:** Lançamento do sistema.
+7. **Manutenção:** Manutenção e atualizações do sistema.
+
+**Prioridades:**
+- **Front-End:** Prioridade alta, pois é a primeira impressão do sistema.
+- **Back-End:** Prioridade média, pois é a estrutura do sistema.
+- **Banco de Dados:** Prioridade média, pois é a base do sistema.
+
+**Dificuldades Potenciais:**
+- **Recursos Financeiros Limitados:** Pode limitar a escolha de tecnologias e ferramentas.
+- **Equipe Pequena:** Pode gerar pressão no tempo e na qualidade do trabalho.
+- **Escalabilidade:** Pode ser um desafio garantir a escalabilidade com recursos limitados.
+
+### Conclusão
+
+A proposta consolidada considera as necessidades da universidade, as limitações da equipe e dos recursos financeiros, e a necessidade de expansão futura. A escolha das tecnologias e a estrutura do sistema foram feitas com base em critérios de performance, usabilidade, segurança e escalabilidade. O plano de implementação é detalhado e aborda as principais etapas do desenvolvimento, priorizando as áreas mais críticas.
+
+A proposta final visa criar um sistema robusto, seguro e escalável, adaptado às necessidades da universidade, mesmo com recursos limitados.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Proposta Consolidada para o Sistema de Gerenciamento de Biblioteca
+
+#### 1. Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Cadastro de Usuários:** Inclusão, alteração e exclusão de usuários.
+- **Cadastro de Livros:** Inclusão, alteração, exclusão e busca de livros.
+- **Empréstimos:** Realização, cancelamento e prorrogação de empréstimos.
+- **Devolução:** Registro de devoluções e atualização do status dos livros.
+- **Reservas:** Realização e cancelamento de reservas.
+- **Relatórios:** Geração de relatórios sobre empréstimos, devoluções e reservas.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve ser rápido e eficiente, mesmo com um número pequeno de usuários.
+- **Usabilidade:** Interface intuitiva e fácil de usar.
+- **Segurança:** Proteção de dados dos usuários e dos livros.
+- **Escalabilidade:** Sistema deve ser capaz de suportar um aumento gradual no número de usuários e livros.
+- **Compatibilidade:** Sistema deve ser compatível com diferentes sistemas operacionais e navegadores.
+
+#### 2. Arquitetura do Sistema e Tecnologias Propostas
+
+**Arquitetura:**
+- **Front-End:** Utilização de Vue.js para garantir uma interface de usuário amigável.
+- **Back-End:** Implementação de um servidor RESTful utilizando Node.js com Express.js, que oferece uma boa performance e facilidade de integração com o banco de dados.
+- **Banco de Dados:** Uso de MySQL ou PostgreSQL para garantir robustez e escalabilidade.
+- **Autenticação e Autorização:** Implementação de OAuth 2.0 com JWT (JSON Web Tokens) para garantir a segurança das sessões de usuário.
+- **APIs:** Desenvolvimento de APIs RESTful para facilitar a integração com outras possíveis aplicações.
+
+**Justificativa:**
+- **Vue.js:** Oferece uma boa performance e uma interface de usuário amigável, mesmo com recursos limitados.
+- **Node.js/Express.js:** Permite a criação de APIs rápidas e eficientes.
+- **MySQL/PostgreSQL:** Oferecem uma boa escalabilidade e segurança.
+- **OAuth 2.0/JWT:** Garantem a segurança das sessões de usuário sem sobrecarregar o servidor.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Usuários:** ID, Nome, Email, Senha, Tipo (Aluno, Professor, etc.)
+- **Livros:** ID, Título, Autor, Editora, Ano de Publicação, Status (Disponível, Empréstimo, Reservado)
+- **Empréstimos:** ID, ID do Usuário, ID do Livro, Data de Empréstimo, Data de Devolução, Data de Prorrogação
+- **Reservas:** ID, ID do Usuário, ID do Livro, Data de Reserva, Data de Cancelamento
+
+**Relacionamentos:**
+- **Usuários** → **Empréstimos** (Muitos para Um)
+- **Usuários** → **Reservas** (Muitos para Um)
+- **Livros** → **Empréstimos** (Muitos para Um)
+- **Livros** → **Reservas** (Muitos para Um)
+
+#### 4. Módulos e Responsabilidades
+
+**Módulo de Usuários:**
+- Cadastro, alteração e exclusão de usuários.
+- Autenticação e autorização.
+
+**Módulo de Livros:**
+- Cadastro, alteração e exclusão de livros.
+- Busca de livros por título, autor, editora, etc.
+
+**Módulo de Empréstimos:**
+- Realização, cancelamento e prorrogação de empréstimos.
+- Atualização do status dos livros.
+
+**Módulo de Reservas:**
+- Realização e cancelamento de reservas.
+- Atualização do status dos livros.
+
+**Módulo de Relatórios:**
+- Geração de relatórios sobre empréstimos, devoluções e reservas.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Testes:**
+- **Testes Unitários:** Para garantir que as funções individuais do sistema estejam funcionando corretamente.
+- **Testes de Integração:** Para garantir que as diferentes partes do sistema funcionem bem juntas.
+- **Testes de Aceitação:** Para garantir que o sistema atenda aos requisitos funcionais.
+
+**Segurança:**
+- Implementação de autenticação e autorização.
+- Uso de HTTPS para proteger as comunicações.
+- Armazenamento seguro de senhas utilizando hash.
+
+**Manutenção:**
+- **Documentação:** Manutenção regular de documentação do sistema.
+- **Backup:** Implementação de backups regulares do banco de dados.
+- **Atualizações:** Atualizações regulares do software e do sistema operacional.
+
+#### 6. Plano de Implementação
+
+**Etapas:**
+1. **Análise e Planejamento:** Definição dos requisitos e planejamento do projeto.
+2. **Desenvolvimento Front-End:** Implementação da interface do usuário.
+3. **Desenvolvimento Back-End:** Implementação das APIs e do servidor.
+4. **Desenvolvimento do Banco de Dados:** Criação e configuração do banco de dados.
+5. **Integração e Testes:** Integração das partes do sistema e realização de testes.
+6. **Implementação:** Lançamento do sistema.
+7. **Manutenção:** Manutenção e atualizações do sistema.
+
+**Prioridades:**
+- **Front-End:** Prioridade alta, pois é a primeira impressão do sistema.
+- **Back-End:** Prioridade média, pois é a estrutura do sistema.
+- **Banco de Dados:** Prioridade média, pois é a base do sistema.
+
+**Dificuldades Potenciais:**
+- **Recursos Financeiros Limitados:** Pode limitar a escolha de tecnologias e ferramentas.
+- **Equipe Pequena:** Pode gerar pressão no tempo e na qualidade do trabalho.
+- **Escalabilidade:** Pode ser um desafio garantir a escalabilidade com recursos limitados.
+
+### Conclusão
+
+A proposta consolidada considera as necessidades da universidade, as limitações da equipe e dos recursos financeiros, e a necessidade de expansão futura. A escolha das tecnologias e a estrutura do sistema foram feitas com base em critérios de performance, usabilidade, segurança e escalabilidade. O plano de implementação é detalhado e aborda as principais etapas do desenvolvimento, priorizando as áreas mais críticas.
+
+A proposta final visa criar um sistema robusto, seguro e escalável, adaptado às necessidades da universidade, mesmo com recursos limitados.
