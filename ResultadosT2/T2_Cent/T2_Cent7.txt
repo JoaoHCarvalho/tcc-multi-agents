@@ -1,0 +1,523 @@
+==============================
+PLANEJAMENTO DO COORDENADOR
+==============================
+### Planejamento da Tarefa
+
+Para organizar e distribuir o trabalho de forma eficiente, vamos dividir as tarefas entre os membros da equipe de acordo com suas especializações e responsabilidades. Vamos definir as atividades específicas para cada profissional:
+
+### 1. Pesquisador
+**Responsabilidades:**
+- Realizar pesquisa sobre tecnologias e frameworks adequados para o sistema.
+- Analisar requisitos funcionais e não funcionais.
+- Pesquisar sobre segurança de sistemas e estratégias de manutenção.
+- Estudar casos de uso similares e suas soluções.
+
+**Etapas:**
+1. **Pesquisa de Tecnologias:** Identificar e avaliar tecnologias e frameworks que atendam aos requisitos do projeto.
+2. **Requisitos Funcionais e Não Funcionais:** Realizar uma pesquisa detalhada sobre os requisitos do cliente.
+3. **Segurança e Manutenção:** Pesquisar sobre estratégias de segurança e manutenção de sistemas.
+4. **Casos de Uso:** Analisar e documentar casos de uso similares.
+
+### 2. Analista
+**Responsabilidades:**
+- Especificar os requisitos funcionais e não funcionais.
+- Desenvolver o modelo conceitual do banco de dados.
+- Definir a arquitetura do sistema.
+- Esboçar os principais módulos e suas responsabilidades.
+
+**Etapas:**
+1. **Requisitos Funcionais e Não Funcionais:** Especificar detalhadamente os requisitos do cliente.
+2. **Modelagem Conceitual do Banco de Dados:** Desenvolver um modelo conceitual do banco de dados.
+3. **Arquitetura do Sistema:** Definir a arquitetura do sistema e justificar as tecnologias propostas.
+4. **Módulos e Responsabilidades:** Esboçar os principais módulos e suas responsabilidades.
+
+### 3. Avaliador
+**Responsabilidades:**
+- Avaliar a consistência e a adequação das propostas.
+- Verificar a viabilidade técnica e financeira.
+- Identificar possíveis conflitos e redundâncias.
+- Propor melhorias e ajustes necessários.
+
+**Etapas:**
+1. **Consistência das Propostas:** Avaliar a consistência das propostas apresentadas.
+2. **Viabilidade Técnica e Financeira:** Verificar a viabilidade técnica e financeira do projeto.
+3. **Identificação de Conflitos e Redundâncias:** Identificar possíveis conflitos e redundâncias.
+4. **Melhorias e Ajustes:** Propor melhorias e ajustes necessários.
+
+### Estrutura do Trabalho
+
+1. **Pesquisador:**
+   - **Etapas:** Pesquisa de tecnologias, requisitos, segurança e manutenção, casos de uso.
+   - **Tempo Estimado:** 10 dias.
+
+2. **Analista:**
+   - **Etapas:** Especificação de requisitos, modelagem do banco de dados, arquitetura do sistema, módulos e responsabilidades.
+   - **Tempo Estimado:** 15 dias.
+
+3. **Avaliador:**
+   - **Etapas:** Avaliação de consistência, viabilidade, conflitos e melhorias.
+   - **Tempo Estimado:** 7 dias.
+
+### Prioridades e Dificuldades
+
+- **Prioridades:** 
+  - **Pesquisador:** Priorizar a pesquisa de tecnologias e segurança.
+  - **Analista:** Priorizar a especificação dos requisitos e a modelagem do banco de dados.
+  - **Avaliador:** Priorizar a avaliação de consistência e viabilidade.
+
+- **Dificuldades:**
+  - **Pesquisador:** Limitação de tempo e recursos para pesquisa extensa.
+  - **Analista:** Definição precisa dos requisitos funcionais e não funcionais.
+  - **Avaliador:** Identificação de conflitos e redundâncias em um projeto com múltiplas partes.
+
+### Estratégia de Implementação
+
+1. **Etapas:**
+   - **Etapa 1:** Pesquisa e especificação de requisitos.
+   - **Etapa 2:** Desenvolvimento do modelo conceitual do banco de dados.
+   - **Etapa 3:** Definição da arquitetura do sistema.
+   - **Etapa 4:** Desenvolvimento dos módulos e testes.
+   - **Etapa 5:** Avaliação final e ajustes.
+
+2. **Prioridades:**
+   - **Etapa 1:** Pesquisa e especificação de requisitos.
+   - **Etapa 2:** Desenvolvimento do modelo conceitual do banco de dados.
+   - **Etapa 3:** Definição da arquitetura do sistema.
+   - **Etapa 4:** Desenvolvimento dos módulos e testes.
+   - **Etapa 5:** Avaliação final e ajustes.
+
+3. **Dificuldades:**
+   - **Etapa 1:** Limitação de tempo para pesquisa.
+   - **Etapa 2:** Complexidade na modelagem do banco de dados.
+   - **Etapa 3:** Definição de arquitetura adequada.
+   - **Etapa 4:** Testes e implementação dos módulos.
+   - **Etapa 5:** Avaliação final e ajustes.
+
+### Conclusão
+
+Esta estrutura permite que cada membro da equipe trabalhe de forma independente, mas alinhada aos objetivos do projeto. A comunicação regular entre os membros será crucial para garantir a consistência e a qualidade final do sistema.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Contribuição do Pesquisador
+
+#### 1. Pesquisa de Tecnologias e Frameworks
+
+**Tecnologias e Frameworks Propostos:**
+- **Linguagem de Programação:** Python, devido à sua facilidade de uso e a existência de bibliotecas robustas para desenvolvimento web e manipulação de bancos de dados.
+- **Framework:** Django, que oferece uma estrutura robusta para o desenvolvimento de aplicações web, incluindo segurança, autenticação e gerenciamento de usuários.
+- **Banco de Dados:** PostgreSQL, conhecido por sua robustez e capacidade de gerenciar grandes volumes de dados.
+- **Front-End:** HTML, CSS e JavaScript, com a utilização de bibliotecas como Bootstrap para design responsivo e jQuery para manipulação de elementos do DOM.
+- **Autenticação e Autorização:** Django Authentication System, que fornece uma solução robusta para gerenciar usuários e permissões.
+
+**Justificativa:**
+- **Python e Django:** Oferecem uma boa combinação de produtividade e robustez, permitindo a construção de um sistema funcional em um curto período de tempo.
+- **PostgreSQL:** É uma escolha adequada devido à sua escalabilidade e capacidade de gerenciar grandes volumes de dados, o que é crucial para uma biblioteca.
+- **Autenticação e Autorização:** O sistema Django já vem com um mecanismo robusto de autenticação e autorização, facilitando a implementação de segurança.
+
+#### 2. Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Cadastro de Usuários:** Inclusão, edição e exclusão de usuários.
+- **Cadastro de Livros:** Inclusão, edição e exclusão de livros.
+- **Empréstimos:** Registro, cancelamento e prorrogação de empréstimos.
+- **Devolução:** Registro e atualização do status de livros após devolução.
+- **Reservas:** Registro, cancelamento e notificação de disponibilidade.
+
+**Requisitos Não Funcionais:**
+- **Performance:** O sistema deve ser capaz de lidar com um número significativo de usuários simultâneos sem comprometer a performance.
+- **Segurança:** Implementação de autenticação e autorização robusta, com proteção contra ataques de injeção SQL e XSS.
+- **Usabilidade:** Interface simples e intuitiva, com suporte para dispositivos móveis.
+- **Escalabilidade:** O sistema deve ser projetado para ser facilmente escalável, permitindo a adição de novos recursos e funcionalidades no futuro.
+
+#### 3. Segurança e Manutenção
+
+**Estratégias de Segurança:**
+- **Autenticação e Autorização:** Implementação do Django Authentication System com suporte para múltiplos tipos de usuários (alunos, professores, funcionários).
+- **Prevenção de Injeção SQL:** Uso de consultas parametrizadas e validação de entrada.
+- **Prevenção de XSS:** Sanitização de entrada e uso de frameworks de segurança como Django Security Middleware.
+- **Criação de Logs:** Registro de atividades para monitoramento e auditoria.
+
+**Estratégias de Manutenção:**
+- **Documentação:** Criação de documentação detalhada para a equipe de desenvolvimento e operação.
+- **Backup:** Implementação de rotinas de backup diário e semanal.
+- **Atualizações:** Manutenção regular das bibliotecas e frameworks utilizados.
+- **Testes:** Implementação de um pipeline de CI/CD para garantir a integridade do sistema.
+
+#### 4. Casos de Uso
+
+**Casos de Uso:**
+- **Usuário Cadastra Livro:**
+  - **Atores:** Usuário, Sistema.
+  - **Fluxo Principal:** Usuário preenche formulário, sistema valida e salva o livro no banco de dados.
+  - **Fluxo Alternativo:** Usuário insere dados inválidos, sistema exibe mensagem de erro e solicita correção.
+
+- **Usuário Realiza Empréstimo:**
+  - **Atores:** Usuário, Sistema.
+  - **Fluxo Principal:** Usuário seleciona livro, sistema verifica disponibilidade e registra empréstimo.
+  - **Fluxo Alternativo:** Livro indisponível, sistema notifica usuário e solicita outra opção.
+
+- **Usuário Devolve Livro:**
+  - **Atores:** Usuário, Sistema.
+  - **Fluxo Principal:** Usuário devolve livro, sistema atualiza status e registra devolução.
+  - **Fluxo Alternativo:** Livro danificado, sistema notifica usuário e solicita reparo.
+
+### Conclusão
+
+Esta proposta técnica aborda os principais aspectos do desenvolvimento do sistema de gerenciamento de biblioteca, considerando os recursos limitados e a necessidade de expansão futura. As tecnologias e frameworks propostos são adequados para atender aos requisitos do projeto, proporcionando uma solução robusta, segura e escalável.
+
+---
+
+**Justificativa das Principais Decisões de Projeto:**
+- **Tecnologias:** Python e Django foram escolhidos devido à sua produtividade e robustez, enquanto PostgreSQL oferece escalabilidade e capacidade de gerenciamento de grandes volumes de dados.
+- **Segurança:** Implementação de autenticação e autorização robusta, com prevenção de injeção SQL e XSS, garante a proteção do sistema.
+- **Casos de Uso:** Documentação detalhada dos casos de uso facilita a compreensão e implementação das funcionalidades do sistema.
+
+Este trabalho será entregue ao Coordenador Central para integração com as etapas subsequentes do projeto.
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Contribuição do Analista
+
+#### 1. Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Cadastro de Usuários:** Criação e gerenciamento de contas de usuários, incluindo informações pessoais e permissões.
+- **Cadastro de Livros:** Criação e gerenciamento de registros de livros, incluindo título, autor, editora, ano de publicação, categoria, e status (disponível, emprestado, reservado).
+- **Emprestimos:** Sistema de empréstimos, incluindo prazo, data de devolução, e notificações para prazo de devolução.
+- **Devolução:** Sistema de devolução, incluindo confirmação de devolução, atualização do status do livro e notificações para usuários.
+- **Reservas:** Sistema de reservas, incluindo priorização de reservas, notificações de disponibilidade e atualização do status do livro.
+- **Relatórios:** Geração de relatórios sobre empréstimos, devoluções, reservas, e estatísticas gerais.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve ser capaz de lidar com uma média de 500 empréstimos/dia, com tempos de resposta abaixo de 2 segundos.
+- **Segurança:** Implementação de medidas de segurança, incluindo autenticação de usuários, criptografia de dados, e controle de acesso.
+- **Usabilidade:** Interface intuitiva e fácil de usar, com suporte a múltiplos idiomas.
+- **Escalabilidade:** Sistema deve ser capaz de suportar um aumento gradual no número de usuários e livros.
+- **Manutenção:** Sistema deve ser fácil de manter e atualizar, com documentação clara e suporte técnico.
+
+#### 2. Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas
+
+**Arquitetura do Sistema:**
+- **Front-End:** Utilização de tecnologias como React.js para a interface do usuário, oferecendo uma experiência de usuário moderna e responsiva.
+- **Back-End:** Implementação de um servidor RESTful utilizando Node.js e Express.js, proporcionando uma estrutura robusta e escalável.
+- **Banco de Dados:** Uso de uma solução de banco de dados relacional como MySQL ou PostgreSQL, com suporte a transações e consultas complexas.
+- **Autenticação e Autorização:** Implementação do OAuth 2.0 para autenticação de usuários, com suporte a múltiplos provedores de identidade.
+- **Segurança:** Implementação de medidas de segurança, incluindo HTTPS, autenticação de dois fatores, e criptografia de dados em repouso e em trânsito.
+
+**Justificativa das Tecnologias Propostas:**
+- **React.js:** Permite a criação de interfaces de usuário dinâmicas e responsivas, facilitando a interação do usuário com o sistema.
+- **Node.js e Express.js:** Oferecem uma estrutura robusta e escalável para o back-end, facilitando a implementação de APIs RESTful.
+- **MySQL ou PostgreSQL:** Fornece um banco de dados robusto e escalável, com suporte a consultas complexas e transações.
+- **OAuth 2.0:** Implementa um padrão de autenticação seguro e flexível, permitindo a integração com múltiplos provedores de identidade.
+- **HTTPS e Criptografia:** Garantem a segurança dos dados em trânsito e em repouso, protegendo contra acessos não autorizados.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades e Atributos:**
+- **Usuários (User):**
+  - `id` (INT, PK)
+  - `nome` (VARCHAR)
+  - `email` (VARCHAR)
+  - `senha` (VARCHAR)
+  - `tipo` (VARCHAR) - aluno, professor, administrador
+  - `data_criacao` (DATETIME)
+
+- **Livros (Book):**
+  - `id` (INT, PK)
+  - `titulo` (VARCHAR)
+  - `autor` (VARCHAR)
+  - `editora` (VARCHAR)
+  - `ano_publicacao` (INT)
+  - `categoria` (VARCHAR)
+  - `status` (VARCHAR) - disponivel, emprestado, reservado
+  - `data_criacao` (DATETIME)
+
+- **Emprestimos (Loan):**
+  - `id` (INT, PK)
+  - `id_usuario` (INT, FK)
+  - `id_livro` (INT, FK)
+  - `data_emprestimo` (DATETIME)
+  - `data_devolucao` (DATETIME)
+  - `status` (VARCHAR) - pendente, em andamento, concluido
+
+- **Reservas (Reservation):**
+  - `id` (INT, PK)
+  - `id_usuario` (INT, FK)
+  - `id_livro` (INT, FK)
+  - `data_reserva` (DATETIME)
+  - `status` (VARCHAR) - pendente, confirmada, cancelada
+
+**Relacionamentos:**
+- **Usuários e Emprestimos:** Um usuário pode ter vários empréstimos.
+- **Usuários e Reservas:** Um usuário pode ter várias reservas.
+- **Livros e Emprestimos:** Um livro pode ter vários empréstimos.
+- **Livros e Reservas:** Um livro pode ter várias reservas.
+
+#### 4. Descrição dos Principais Módulos e Suas Responsabilidades
+
+**Módulo de Autenticação:**
+- Responsável pela autenticação de usuários, incluindo login, registro, e autenticação de dois fatores.
+
+**Módulo de Cadastro de Usuários:**
+- Responsável pelo cadastro e gerenciamento de contas de usuários, incluindo alteração de informações pessoais e permissões.
+
+**Módulo de Cadastro de Livros:**
+- Responsável pelo cadastro e gerenciamento de registros de livros, incluindo informações como título, autor, editora, ano de publicação, categoria, e status.
+
+**Módulo de Emprestimos:**
+- Responsável pelo sistema de empréstimos, incluindo prazo, data de devolução, e notificações para prazo de devolução.
+
+**Módulo de Devoluções:**
+- Responsável pelo sistema de devoluções, incluindo confirmação de devolução, atualização do status do livro e notificações para usuários.
+
+**Módulo de Reservas:**
+- Responsável pelo sistema de reservas, incluindo priorização de reservas, notificações de disponibilidade e atualização do status do livro.
+
+**Módulo de Relatórios:**
+- Responsável pela geração de relatórios sobre empréstimos, devoluções, reservas, e estatísticas gerais.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Estratégias de Testes:**
+- **Testes Unitários:** Testes de unidade para garantir que as funções individuais do sistema estejam funcionando corretamente.
+- **Testes de Integração:** Testes de integração para garantir que diferentes componentes do sistema estejam funcionando corretamente em conjunto.
+- **Testes de Aceitação:** Testes de aceitação para garantir que o sistema atenda aos requisitos funcionais e não funcionais.
+- **Testes de Performance:** Testes de performance para garantir que o sistema atenda aos requisitos de desempenho.
+
+**Segurança:**
+- **Autenticação de Usuários:** Implementação do OAuth 2.0 para autenticação de usuários, com suporte a múltiplos provedores de identidade.
+- **Criptografia de Dados:** Implementação de criptografia de dados em repouso e em trânsito.
+- **Controle de Acesso:** Implementação de controle de acesso baseado em permissões, garantindo que usuários só tenham acesso aos recursos que são relevantes para suas funções.
+
+**Manutenção:**
+- **Documentação:** Documentação clara e detalhada do sistema, incluindo instruções de instalação, configuração e uso.
+- **Atualizações:** Implementação de um processo de atualização regular, com suporte a atualizações de segurança e funcionalidades.
+- **Backup:** Implementação de um processo de backup regular, garantindo a preservação dos dados do sistema.
+
+#### 6. Plano de Implementação, Incluindo Etapas, Prioridades e Possíveis Dificuldades
+
+**Etapas:**
+1. **Etapa 1:** Pesquisa e especificação de requisitos.
+2. **Etapa 2:** Desenvolvimento do modelo conceitual do banco de dados.
+3. **Etapa 3:** Definição da arquitetura do sistema.
+4. **Etapa 4:** Desenvolvimento dos módulos e testes.
+5. **Etapa 5:** Avaliação final e ajustes.
+
+**
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Contribuição do Avaliador
+
+#### Análise de Limitações e Riscos
+
+1. **Limitações de Recursos Financeiros:**
+   - **Risco:** O projeto pode enfrentar dificuldades em adquirir as tecnologias necessárias ou em contratar profissionais especializados devido ao orçamento limitado.
+   - **Mitigação:** Priorizar tecnologias gratuitas ou de baixo custo e buscar parcerias com instituições ou empresas que possam contribuir com recursos.
+
+2. **Tempo Restrito:**
+   - **Risco:** O prazo curto pode levar a uma implementação rápida, mas potencialmente ineficiente ou com erros.
+   - **Mitigação:** Implementar um cronograma rigoroso com checkpoints regulares para monitorar o progresso e garantir a qualidade.
+
+3. **Equipe Pequena:**
+   - **Risco:** A falta de especialistas em certas áreas pode resultar em soluções subótimas ou deficiências no projeto.
+   - **Mitigação:** Realizar treinamentos internos ou contratar freelancers especializados em momentos cruciais do projeto.
+
+4. **Necessidade de Expansão Futura:**
+   - **Risco:** O sistema pode não ser escalável ou flexível o suficiente para atender a demandas futuras.
+   - **Mitigação:** Desenvolver o sistema com arquitetura modular e componentes reutilizáveis, garantindo que ele possa ser facilmente expandido.
+
+#### Identificação de Inconsistências e Omissões
+
+1. **Inconsistências na Definição de Requisitos:**
+   - O documento não especifica claramente os requisitos não funcionais, como a segurança do sistema, a usabilidade ou a disponibilidade.
+   - **Recomendação:** Definir claramente os requisitos não funcionais e justificá-los para garantir que todos os membros da equipe estejam alinhados.
+
+2. **Omissão na Estratégia de Testes:**
+   - O documento não detalha a estratégia de testes, incluindo os tipos de testes a serem realizados e a metodologia.
+   - **Recomendação:** Incluir uma seção dedicada a testes, especificando os tipos de testes (funcionais, de desempenho, de segurança, etc.) e a metodologia de teste.
+
+3. **Omissão na Estrutura do Trabalho:**
+   - O documento não detalha as atividades específicas a serem realizadas por cada membro da equipe.
+   - **Recomendação:** Especificar as atividades detalhadas para cada membro da equipe, incluindo as responsabilidades e os prazos.
+
+#### Critérios Importantes
+
+1. **Consistência Técnica:**
+   - Verificar se as tecnologias propostas são compatíveis entre si e se atendem aos requisitos funcionais e não funcionais.
+   - **Recomendação:** Realizar uma avaliação técnica detalhada das tecnologias propostas.
+
+2. **Viabilidade Financeira:**
+   - Avaliar se o orçamento disponível é suficiente para o projeto, considerando custos adicionais como treinamentos, licenças de software, etc.
+   - **Recomendação:** Desenvolver um orçamento detalhado e identificar possíveis fontes de financiamento.
+
+3. **Segurança do Sistema:**
+   - Garantir que o sistema seja seguro contra ataques e que os dados sejam protegidos.
+   - **Recomendação:** Incluir uma seção dedicada à segurança do sistema, incluindo medidas de autenticação, autorização, criptografia, etc.
+
+4. **Manutenção e Escalabilidade:**
+   - Verificar se o sistema pode ser facilmente manutenido e escalado conforme necessário.
+   - **Recomendação:** Desenvolver um plano de manutenção e escalabilidade, incluindo procedimentos de backup, atualizações e expansão.
+
+5. **Comunicação e Alinhamento:**
+   - Garantir que todos os membros da equipe estejam alinhados e comuniquem regularmente.
+   - **Recomendação:** Estabelecer canais de comunicação claros e regulares, como reuniões semanais e ferramentas de gerenciamento de projetos.
+
+### Conclusão
+
+A proposta apresentada é consistente tecnicamente, mas apresenta algumas limitações e omissões que precisam ser corrigidas. É crucial garantir a consistência técnica, a viabilidade financeira, a segurança do sistema, a escalabilidade e a comunicação eficaz entre os membros da equipe. Recomendo que sejam incluídas as seções de testes, segurança e manutenção, e que sejam definidos os detalhes das atividades específicas para cada membro da equipe.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Proposta de Sistema de Gestão de Biblioteca
+
+#### 1. Introdução
+
+O objetivo deste projeto é desenvolver um sistema de gestão de biblioteca que permita a gestão eficiente de livros, empréstimos, reservas e relatórios. O sistema será implementado utilizando tecnologias web e será acessível via navegador, facilitando o uso por usuários comuns.
+
+#### 2. Objetivo
+
+O sistema visa proporcionar uma experiência de uso melhorada para os usuários da biblioteca, facilitando o processo de empréstimos, reservas e devoluções, além de gerar relatórios e estatísticas importantes.
+
+#### 3. Descrição do Sistema
+
+O sistema será composto por três módulos principais: Autenticação, Gestão de Usuários e Gestão de Livros, cada um com suas respectivas funcionalidades.
+
+**Módulo de Autenticação:**
+- **Responsabilidades:** Autenticação de usuários, registro, e autenticação de dois fatores.
+
+**Módulo de Gestão de Usuários:**
+- **Responsabilidades:** Cadastro e gerenciamento de contas de usuários, incluindo alteração de informações pessoais e permissões.
+
+**Módulo de Gestão de Livros:**
+- **Responsabilidades:** Cadastro e gerenciamento de registros de livros, incluindo informações como título, autor, editora, ano de publicação, categoria, e status.
+
+**Módulo de Emprestimos:**
+- **Responsabilidades:** Sistema de empréstimos, incluindo prazo, data de devolução, e notificações para prazo de devolução.
+
+**Módulo de Devoluções:**
+- **Responsabilidades:** Sistema de devoluções, incluindo confirmação de devolução, atualização do status do livro e notificações para usuários.
+
+**Módulo de Reservas:**
+- **Responsabilidades:** Sistema de reservas, incluindo priorização de reservas, notificações de disponibilidade e atualização do status do livro.
+
+**Módulo de Relatórios:**
+- **Responsabilidades:** Geração de relatórios sobre empréstimos, devoluções, reservas, e estatísticas gerais.
+
+#### 4. Estrutura do Banco de Dados
+
+**Tabelas:**
+
+- **Tabela de Usuários (users):**
+  - `id` (INT, PK)
+  - `nome` (VARCHAR)
+  - `email` (VARCHAR, UNIQUE)
+  - `senha` (VARCHAR)
+  - `permissao` (VARCHAR) - administrador, usuário comum
+
+- **Tabela de Livros (books):**
+  - `id` (INT, PK)
+  - `titulo` (VARCHAR)
+  - `autor` (VARCHAR)
+  - `editora` (VARCHAR)
+  - `ano_publicacao` (YEAR)
+  - `categoria` (VARCHAR)
+  - `status` (VARCHAR) - disponível, emprestado, reservado
+
+- **Tabela de Empréstimos (loans):**
+  - `id` (INT, PK)
+  - `id_usuario` (INT, FK)
+  - `id_livro` (INT, FK)
+  - `data_emprestimo` (DATETIME)
+  - `data_devolucao` (DATETIME)
+  - `status` (VARCHAR) - pendente, confirmada, cancelada
+
+- **Tabela de Reservas (reservations):**
+  - `id` (INT, PK)
+  - `id_usuario` (INT, FK)
+  - `id_livro` (INT, FK)
+  - `data_reserva` (DATETIME)
+  - `status` (VARCHAR) - pendente, confirmada, cancelada
+
+**Relacionamentos:**
+- **Usuários e Emprestimos:** Um usuário pode ter vários empréstimos.
+- **Usuários e Reservas:** Um usuário pode ter várias reservas.
+- **Livros e Emprestimos:** Um livro pode ter vários empréstimos.
+- **Livros e Reservas:** Um livro pode ter várias reservas.
+
+#### 5. Descrição dos Principais Módulos e Suas Responsabilidades
+
+**Módulo de Autenticação:**
+- Responsável pela autenticação de usuários, incluindo login, registro, e autenticação de dois fatores.
+
+**Módulo de Cadastro de Usuários:**
+- Responsável pelo cadastro e gerenciamento de contas de usuários, incluindo alteração de informações pessoais e permissões.
+
+**Módulo de Cadastro de Livros:**
+- Responsável pelo cadastro e gerenciamento de registros de livros, incluindo informações como título, autor, editora, ano de publicação, categoria, e status.
+
+**Módulo de Emprestimos:**
+- Responsável pelo sistema de empréstimos, incluindo prazo, data de devolução, e notificações para prazo de devolução.
+
+**Módulo de Devoluções:**
+- Responsável pelo sistema de devoluções, incluindo confirmação de devolução, atualização do status do livro e notificações para usuários.
+
+**Módulo de Reservas:**
+- Responsável pelo sistema de reservas, incluindo priorização de reservas, notificações de disponibilidade e atualização do status do livro.
+
+**Módulo de Relatórios:**
+- Responsável pela geração de relatórios sobre empréstimos, devoluções, reservas, e estatísticas gerais.
+
+#### 6. Estratégias de Testes, Segurança e Manutenção
+
+**Estratégias de Testes:**
+- **Testes Unitários:** Testes de unidade para garantir que as funções individuais do sistema estejam funcionando corretamente.
+- **Testes de Integração:** Testes de integração para garantir que diferentes componentes do sistema estejam funcionando corretamente em conjunto.
+- **Testes de Aceitação:** Testes de aceitação para garantir que o sistema atenda aos requisitos funcionais e não funcionais.
+- **Testes de Performance:** Testes de performance para garantir que o sistema atenda aos requisitos de desempenho.
+
+**Segurança:**
+- **Autenticação de Usuários:** Implementação do OAuth 2.0 para autenticação de usuários, com suporte a múltiplos provedores de identidade.
+- **Criptografia de Dados:** Implementação de criptografia de dados em repouso e em trânsito.
+- **Controle de Acesso:** Implementação de controle de acesso baseado em permissões, garantindo que usuários só tenham acesso aos recursos que são relevantes para suas funções.
+
+**Manutenção:**
+- **Documentação:** Documentação clara e detalhada do sistema, incluindo instruções de instalação, configuração e uso.
+- **Atualizações:** Implementação de um processo de atualização regular, com suporte a atualizações de segurança e funcionalidades.
+- **Backup:** Implementação de um processo de backup regular, garantindo a preservação dos dados do sistema.
+
+#### 7. Plano de Implementação, Incluindo Etapas, Prioridades e Possíveis Dificuldades
+
+**Etapas:**
+1. **Etapa 1:** Pesquisa e especificação de requisitos.
+2. **Etapa 2:** Desenvolvimento do modelo conceitual do banco de dados.
+3. **Etapa 3:** Definição da arquitetura do sistema.
+4. **Etapa 4:** Desenvolvimento dos módulos e testes.
+5. **Etapa 5:** Avaliação final e ajustes.
+
+**Prioridades:**
+- **Prioridade 1:** Autenticação e segurança do sistema.
+- **Prioridade 2:** Gestão de usuários e livros.
+- **Prioridade 3:** Sistema de empréstimos e devoluções.
+- **Prioridade 4:** Sistema de reservas.
+- **Prioridade 5:** Geração de relatórios.
+
+**Possíveis Dificuldades:**
+- **Dificuldade 1:** Limitações de recursos financeiros.
+  - **Mitigação:** Priorizar tecnologias gratuitas ou de baixo custo e buscar parcerias com instituições ou empresas que possam contribuir com recursos.
+- **Dificuldade 2:** Tempo curto.
+  - **Mitigação:** Implementar um cronograma rigoroso com checkpoints regulares para monitorar o progresso e garantir a qualidade.
+- **Dificuldade 3:** Equipe pequena.
+  - **Mitigação:** Realizar treinamentos internos ou contratar freelancers especializados em momentos cruciais do projeto.
+- **Dificuldade 4:** Necessidade de expansão futura.
+  - **Mitigação:** Desenvolver o sistema com arquitetura modular e componentes reutilizáveis, garantindo que ele possa ser facilmente expandido.
+
+#### 8. Análise de Limitações e Riscos
+
+1. **Limitações de Recursos Financeiros:**
+   - **Risco:** O projeto pode enfrentar dificuldades

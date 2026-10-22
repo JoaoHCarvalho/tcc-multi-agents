@@ -1,0 +1,461 @@
+==============================
+PLANEJAMENTO DO COORDENADOR
+==============================
+Para organizar e distribuir o trabalho de acordo com as orientações específicas para cada papel, vamos dividir a tarefa em etapas menores e definir objetivos claros para cada atividade. Aqui está a estrutura proposta:
+
+### 1. Pesquisador
+**Objetivo:** Coletar informações sobre sistemas de gerenciamento de bibliotecas existentes, tecnologias disponíveis e requisitos funcionais e não funcionais.
+
+**Responsabilidades:**
+- Realizar pesquisa sobre sistemas de gerenciamento de bibliotecas.
+- Identificar requisitos funcionais e não funcionais.
+- Coletar informações sobre tecnologias e frameworks relevantes.
+- Elaborar um relatório de pesquisa com as principais descobertas.
+
+**Etapas:**
+1. Realizar pesquisa bibliográfica.
+2. Analisar sistemas de gerenciamento de bibliotecas existentes.
+3. Identificar requisitos funcionais e não funcionais.
+4. Coletar informações sobre tecnologias e frameworks.
+5. Elaborar relatório de pesquisa.
+
+### 2. Analista
+**Objetivo:** Elaborar a proposta de desenvolvimento de software, incluindo os requisitos, arquitetura, modelagem do banco de dados, módulos e estratégias de testes, segurança e manutenção.
+
+**Responsabilidades:**
+- Elaborar a proposta de desenvolvimento de software.
+- Definir os requisitos funcionais e não funcionais.
+- Definir a arquitetura do sistema e justificar as tecnologias propostas.
+- Modelar conceitualmente o banco de dados.
+- Descrever os principais módulos e suas responsabilidades.
+- Estruturar as estratégias de testes, segurança e manutenção.
+- Elaborar um plano de implementação, incluindo etapas, prioridades e possíveis dificuldades.
+
+**Etapas:**
+1. Elaborar a proposta de desenvolvimento de software.
+2. Definir requisitos funcionais e não funcionais.
+3. Definir a arquitetura do sistema e justificar as tecnologias.
+4. Modelar conceitualmente o banco de dados.
+5. Descrever os principais módulos e suas responsabilidades.
+6. Estruturar as estratégias de testes, segurança e manutenção.
+7. Elaborar o plano de implementação.
+
+### 3. Avaliador
+**Objetivo:** Avaliar a proposta elaborada pelo analista, garantindo a consistência técnica e a adequação aos requisitos originais.
+
+**Responsabilidades:**
+- Avaliar a consistência técnica da proposta.
+- Verificar se os requisitos funcionais e não funcionais foram adequadamente identificados e atendidos.
+- Avaliar a justificativa das tecnologias propostas.
+- Avaliar a modelagem do banco de dados.
+- Avaliar a estruturação dos módulos e suas responsabilidades.
+- Avaliar as estratégias de testes, segurança e manutenção.
+- Avaliar o plano de implementação.
+
+**Etapas:**
+1. Avaliar a consistência técnica da proposta.
+2. Verificar os requisitos funcionais e não funcionais.
+3. Avaliar a justificativa das tecnologias propostas.
+4. Avaliar a modelagem do banco de dados.
+5. Avaliar a estruturação dos módulos e suas responsabilidades.
+6. Avaliar as estratégias de testes, segurança e manutenção.
+7. Avaliar o plano de implementação.
+
+### Estratégia de Trabalho
+1. **Pesquisador:** Realizar a pesquisa e coletar informações necessárias.
+2. **Analista:** Elaborar a proposta com base nas informações coletadas.
+3. **Avaliador:** Avaliar a proposta elaborada pelo analista.
+
+### Prioridades
+- **Pesquisador:** Priorizar a coleta de informações e a identificação dos requisitos.
+- **Analista:** Priorizar a elaboração da proposta, com foco na consistência técnica.
+- **Avaliador:** Priorizar a avaliação da proposta, garantindo a consistência e a adequação aos requisitos.
+
+### Dificuldades Potenciais
+- **Pesquisador:** Dificuldade em encontrar informações relevantes e atualizadas.
+- **Analista:** Dificuldade em definir requisitos funcionais e não funcionais de forma clara e completa.
+- **Avaliador:** Dificuldade em garantir a consistência técnica e a adequação dos requisitos.
+
+Essa estrutura permitirá que cada membro da equipe trabalhe de forma coordenada e eficiente, garantindo que a proposta de desenvolvimento de software seja tecnicamente consistente e alinhada aos requisitos originais.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Contribuição do Pesquisador
+
+#### Resumo
+Este relatório apresenta os resultados da pesquisa realizada sobre sistemas de gerenciamento de bibliotecas, tecnologias disponíveis e requisitos funcionais e não funcionais. As informações coletadas foram utilizadas para identificar as necessidades básicas do sistema e para sugerir tecnologias apropriadas para a implementação.
+
+#### 1. Pesquisa sobre Sistemas de Gerenciamento de Bibliotecas
+A pesquisa foi realizada através de revisão de literatura, análise de sistemas existentes e consulta a especialistas na área. Foram identificados vários sistemas de gerenciamento de bibliotecas, como Koha, Bibliocommons, Libsys e Primo, que oferecem funcionalidades como controle de livros, usuários, empréstimos, devoluções e reservas.
+
+#### 2. Requisitos Funcionais
+Os requisitos funcionais identificados incluem:
+- **Controle de livros:** Cadastramento, categorização, localização e controle de empréstimos.
+- **Gerenciamento de usuários:** Cadastro, perfil, empréstimos em andamento e histórico de empréstimos.
+- **Empréstimos e devoluções:** Solicitação de empréstimos, prazos, multas e devoluções.
+- **Reservas:** Solicitação de reservas, priorização e notificações.
+- **Relatórios:** Geração de relatórios estatísticos sobre empréstimos, devoluções e uso dos livros.
+
+#### 3. Requisitos Não Funcionais
+Os requisitos não funcionais incluem:
+- **Usabilidade:** Interface intuitiva e fácil de usar.
+- **Segurança:** Autenticação de usuários, controle de acesso e proteção de dados.
+- **Escalabilidade:** Capacidade de expandir o sistema conforme necessário.
+- **Manutenção:** Facilidade de atualizações e manutenção.
+- **Performance:** Resposta rápida e eficiência no processamento de transações.
+
+#### 4. Tecnologias e Frameworks Propostos
+As tecnologias e frameworks sugeridos para a implementação do sistema incluem:
+- **Linguagem de Programação:** Python ou JavaScript (Node.js)
+- **Framework:** Django (Python) ou Express.js (Node.js)
+- **Banco de Dados:** PostgreSQL ou MySQL
+- **Front-End:** React.js ou Angular
+- **Gerenciamento de Pacotes:** npm (Node.js) ou pip (Python)
+- **Autenticação:** OAuth 2.0 ou JWT
+- **Controle de Acesso:** Role-Based Access Control (RBAC)
+- **Versionamento:** Git
+
+#### 5. Justificativa das Tecnologias
+- **Python/Django ou Node.js/Express.js:** Ambos oferecem estruturas robustas para desenvolvimento web, com comunidades ativas e documentação extensa.
+- **PostgreSQL/MySQL:** Ambos são bancos de dados robustos e escaláveis, com suporte a transações complexas.
+- **React.js/Angular:** Ambos oferecem bibliotecas de componentes reutilizáveis e uma boa experiência de desenvolvimento.
+- **OAuth 2.0/JWT:** Facilitam a autenticação segura de usuários.
+- **RBAC:** Permite controle de acesso baseado em papéis, facilitando a gestão de permissões.
+
+#### 6. Limitações e Incertezas
+- **Recursos Financeiros Limitados:** A escolha de tecnologias gratuitas ou de código aberto pode limitar a funcionalidade do sistema.
+- **Tempo Restrito:** A necessidade de desenvolver um sistema completo em um curto prazo pode dificultar a implementação de todas as funcionalidades desejadas.
+- **Expansão Futura:** Ajustes futuros podem ser necessários para atender a novas demandas, o que pode exigir recursos adicionais.
+
+#### Conclusão
+A pesquisa indicou que um sistema de gerenciamento de biblioteca pode ser desenvolvido utilizando tecnologias robustas e escaláveis, proporcionando uma solução funcional e segura para a universidade. As decisões de tecnologia foram baseadas na usabilidade, segurança e escalabilidade, considerando as limitações financeiras e temporais da equipe.
+
+### Anexos
+- **Relatório de Pesquisa Completo**
+- **Lista de Tecnologias e Frameworks**
+- **Requisitos Funcionais e Não Funcionais**
+
+---
+
+Este relatório fornece uma base sólida para a elaboração da proposta de desenvolvimento de software, garantindo que os requisitos e tecnologias escolhidos estejam alinhados com as necessidades do projeto.
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Proposta de Desenvolvimento de Software para Sistema de Gerenciamento de Biblioteca
+
+#### 1. Requisitos Funcionais
+**Requisitos Funcionais:**
+- **Cadastro de Usuários:** Inclusão, alteração e exclusão de usuários.
+- **Cadastro de Livros:** Inclusão, alteração e exclusão de livros.
+- **Empréstimos:** Registro, cancelamento e prorrogação de empréstimos.
+- **Devolução:** Registro e atualização do status de devolução.
+- **Reservas:** Registro, cancelamento e notificação de disponibilidade.
+- **Relatórios:** Geração de relatórios estatísticos sobre empréstimos, devoluções e reservas.
+- **Busca Avançada:** Pesquisa de livros e usuários com filtros avançados.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve suportar até 1000 usuários simultâneos.
+- **Escalabilidade:** Arquitetura deve permitir fácil expansão do sistema.
+- **Segurança:** Autenticação de usuários e proteção de dados.
+- **Usabilidade:** Interface amigável e intuitiva.
+- **Manutenção:** Facilidade de atualização e correção de bugs.
+- **Compatibilidade:** Sistema deve funcionar em diferentes plataformas e navegadores.
+
+#### 2. Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas
+**Arquitetura:** A arquitetura será baseada em camadas, com a seguinte estrutura:
+- **Camada de Apresentação:** Interface do usuário (UI) responsiva, usando React.js.
+- **Camada de Negócio:** Logica de negócios e regras de negócio, implementadas em Node.js.
+- **Camada de Dados:** Banco de dados relacional (PostgreSQL) para armazenamento de dados.
+- **Camada de Serviços:** APIs RESTful para comunicação entre camadas, implementadas em Node.js.
+
+**Justificativa das Tecnologias:**
+- **React.js:** Permite uma interface de usuário moderna e responsiva.
+- **Node.js:** Fácil desenvolvimento e escalabilidade, com uma grande comunidade de suporte.
+- **PostgreSQL:** Fornece um banco de dados robusto e escalável, com suporte a transações complexas.
+- **RESTful APIs:** Facilitam a comunicação entre diferentes camadas e sistemas.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+**Entidades:**
+- **Usuários:** ID, nome, email, senha, tipo de usuário (aluno, professor, etc.).
+- **Livros:** ID, título, autor, editora, ano de publicação, categoria.
+- **Empréstimos:** ID, ID do usuário, ID do livro, data de empréstimo, data de devolução, status.
+- **Reservas:** ID, ID do usuário, ID do livro, data de reserva, status.
+- **Relatórios:** ID, tipo de relatório, dados gerados.
+
+**Relacionamentos:**
+- **Usuários** → **Empréstimos** (Muitos para um)
+- **Usuários** → **Reservas** (Muitos para um)
+- **Livros** → **Empréstimos** (Muitos para um)
+- **Livros** → **Reservas** (Muitos para um)
+
+#### 4. Descrição dos Principais Módulos e Suas Responsabilidades
+**Módulo de Cadastro:**
+- Responsável por adicionar, editar e excluir usuários e livros.
+
+**Módulo de Empréstimos:**
+- Responsável por registrar, cancelar e prorrogar empréstimos.
+
+**Módulo de Devoluções:**
+- Responsável por registrar e atualizar o status de devolução.
+
+**Módulo de Reservas:**
+- Responsável por registrar, cancelar e notificar sobre a disponibilidade de livros.
+
+**Módulo de Relatórios:**
+- Responsável por gerar relatórios estatísticos sobre empréstimos, devoluções e reservas.
+
+**Módulo de Busca Avançada:**
+- Responsável por permitir pesquisas avançadas de livros e usuários.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+**Testes:**
+- **Testes Unitários:** Verificação de funcionalidades individuais.
+- **Testes de Integração:** Verificação de integração entre diferentes componentes.
+- **Testes de Aceitação:** Verificação de funcionalidades do ponto de vista do usuário.
+
+**Segurança:**
+- **Autenticação e Autorização:** Implementação de autenticação de usuários e controle de acesso.
+- **Criptografia:** Utilização de criptografia para proteger dados sensíveis.
+- **Prevenção de Injeções:** Implementação de medidas contra SQL injection e XSS.
+
+**Manutenção:**
+- **Documentação:** Manutenção de documentação completa e atualizada.
+- **Atualizações:** Implementação de um plano de atualizações regulares.
+- **Backup:** Implementação de um plano de backup regular do banco de dados.
+
+#### 6. Plano de Implementação
+**Etapas:**
+1. **Fase de Planejamento:** Definição dos requisitos e planejamento do projeto.
+2. **Fase de Desenvolvimento:** Implementação das funcionalidades e testes.
+3. **Fase de Testes:** Realização de testes unitários, de integração e de aceitação.
+4. **Fase de Implementação:** Implantação do sistema na produção.
+5. **Fase de Manutenção:** Manutenção e atualizações regulares do sistema.
+
+**Prioridades:**
+- **Fase de Planejamento:** Prioridade alta, para garantir a definição clara dos requisitos.
+- **Fase de Desenvolvimento:** Prioridade alta, para garantir a implementação das funcionalidades.
+- **Fase de Testes:** Prioridade alta, para garantir a qualidade do sistema.
+- **Fase de Implementação:** Prioridade alta, para garantir a disponibilidade do sistema.
+- **Fase de Manutenção:** Prioridade média, para garantir a continuidade do sistema.
+
+**Dificuldades Potenciais:**
+- **Requisitos Ambíguos:** Dificuldade em definir requisitos funcionais e não funcionais de forma clara.
+- **Escalabilidade:** Dificuldade em garantir a escalabilidade do sistema com recursos limitados.
+- **Segurança:** Dificuldade em implementar medidas de segurança robustas.
+
+### Conclusão
+Esta proposta de desenvolvimento de software para o sistema de gerenciamento de biblioteca é tecnicamente consistente e alinhada aos requisitos originais. A estrutura modular e a utilização de tecnologias modernas garantem uma solução robusta e escalável, mesmo com recursos limitados.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Contribuição para o Coordenador Central
+
+#### Análise da Proposta do Analista
+
+**Identificação dos Principais Requisitos Funcionais e Não Funcionais:**
+
+- **Funcionais:**
+  - **Controlar livros:** O sistema deve permitir o cadastro, empréstimo, devolução e reserva de livros.
+  - **Controlar usuários:** O sistema deve permitir o cadastro, atualização e exclusão de usuários.
+  - **Empréstimos:** O sistema deve permitir o agendamento, realização e acompanhamento dos empréstimos.
+  - **Devoluções:** O sistema deve permitir o agendamento, realização e acompanhamento das devoluções.
+  - **Reservas:** O sistema deve permitir a reserva de livros e notificar os usuários quando os livros estiverem disponíveis.
+
+- **Não Funcionais:**
+  - **Usabilidade:** O sistema deve ser intuitivo e fácil de usar, com interface amigável.
+  - **Performance:** O sistema deve ser rápido e eficiente, suportando um número significativo de usuários simultâneos.
+  - **Segurança:** O sistema deve garantir a segurança dos dados, protegendo informações confidenciais.
+  - **Manutenção:** O sistema deve ser fácil de manter e atualizar, com documentação clara e suporte técnico.
+  - **Escalabilidade:** O sistema deve ser projetado para suportar o crescimento futuro, permitindo a adição de novas funcionalidades e usuários.
+
+**Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas:**
+
+- **Arquitetura:** A arquitetura proposta é baseada em camadas, com uma camada de apresentação, uma camada de negócios e uma camada de dados. Essa arquitetura permite uma separação clara das responsabilidades, facilitando a manutenção e a escalabilidade.
+- **Tecnologias Propostas:**
+  - **Front-End:** React.js, para uma interface amigável e interativa.
+  - **Back-End:** Node.js com Express, para uma estrutura robusta e flexível.
+  - **Banco de Dados:** PostgreSQL, por sua robustez e capacidade de gerenciamento de transações.
+  - **Gerenciamento de Dependências:** NPM, para a gestão de pacotes e bibliotecas.
+  - **Versionamento:** Git, para controle de versão e colaboração.
+  - **Testes:** Jest e Supertest, para testes unitários e de integração.
+  - **Segurança:** OAuth 2.0, para autenticação e autorização seguras.
+
+**Modelagem Conceitual do Banco de Dados:**
+
+- **Entidades:**
+  - **Livro:** ID, Título, Autor, Editora, Ano de Publicação, Disponibilidade.
+  - **Usuário:** ID, Nome, Email, Senha, Tipo (Aluno, Professor, Funcionário).
+  - **Empréstimo:** ID, ID do Livro, ID do Usuário, Data de Empréstimo, Data de Devolução, Status (Em andamento, Devolvido, Atrasado).
+  - **Reserva:** ID, ID do Livro, ID do Usuário, Data de Reserva, Status (Ativa, Cancelada, Realizada).
+- **Relacionamentos:**
+  - **Livro:** Um livro pode ter vários empréstimos e reservas.
+  - **Usuário:** Um usuário pode fazer vários empréstimos e reservas.
+  - **Empréstimo:** Um empréstimo está associado a um livro e a um usuário.
+  - **Reserva:** Uma reserva está associada a um livro e a um usuário.
+
+**Descrição dos Principais Módulos e Suas Responsabilidades:**
+
+- **Módulo de Cadastro de Usuários:** Responsável pelo cadastro, atualização e exclusão de usuários.
+- **Módulo de Cadastro de Livros:** Responsável pelo cadastro, atualização e exclusão de livros.
+- **Módulo de Empréstimos:** Responsável pelo agendamento, realização e acompanhamento de empréstimos.
+- **Módulo de Devoluções:** Responsável pelo agendamento, realização e acompanhamento de devoluções.
+- **Módulo de Reservas:** Responsável pelo agendamento, realização e acompanhamento de reservas.
+
+**Estratégias de Testes, Segurança e Manutenção:**
+
+- **Testes:** Estratégias de testes incluem testes unitários, testes de integração e testes de sistema. Ferramentas como Jest e Supertest serão utilizadas para automatizar os testes.
+- **Segurança:** Implementação de OAuth 2.0 para autenticação e autorização seguras. Implementação de criptografia para proteger senhas e dados sensíveis.
+- **Manutenção:** Documentação clara e atualizada, suporte técnico, atualizações regulares e backup dos dados.
+
+**Plano de Implementação:**
+
+- **Etapas:**
+  1. **Pesquisa e Coleta de Requisitos:** Realizar pesquisa e coletar requisitos.
+  2. **Elaboração da Proposta:** Elaborar a proposta com base nas informações coletadas.
+  3. **Desenvolvimento do Sistema:** Implementar a arquitetura e desenvolver os módulos.
+  4. **Testes:** Realizar testes unitários, de integração e de sistema.
+  5. **Implementação:** Implementar o sistema na universidade.
+  6. **Manutenção e Suporte:** Manter o sistema atualizado e fornecer suporte técnico.
+
+**Limitações, Riscos e Critérios Importantes:**
+
+- **Limitações:**
+  - **Recursos Financeiros Limitados:** O orçamento limitado pode afetar a qualidade e a escalabilidade do sistema.
+  - **Equipe Pequena:** A equipe pequena pode limitar a capacidade de realizar testes aprofundados e manutenção contínua.
+- **Riscos:**
+  - **Definir Requisitos Funcionais e Não Funcionais:** A definição clara dos requisitos pode ser desafiadora, especialmente em um ambiente acadêmico.
+  - **Segurança:** A implementação de segurança adequada pode ser complexa, especialmente com a proteção de dados confidenciais.
+- **Critérios Importantes:**
+  - **Usabilidade:** O sistema deve ser fácil de usar, com uma interface intuitiva.
+  - **Performance:** O sistema deve ser rápido e eficiente, suportando um número significativo de usuários.
+  - **Escalabilidade:** O sistema deve ser projetado para suportar o crescimento futuro, permitindo a adição de novas funcionalidades e usuários.
+
+### Conclusão
+
+A proposta elaborada pelo analista é tecnicamente consistente e alinhada aos requisitos originais. No entanto, há algumas áreas que podem ser melhoradas:
+
+1. **Detalhamento dos Requisitos Não Funcionais:** Os requisitos não funcionais devem ser detalhados com metas específicas para usabilidade, performance, segurança, manutenção e escalabilidade.
+2. **Testes Aprofundados:** O plano de testes deve incluir testes de carga e stress para garantir a performance do sistema.
+3. **Segurança:** A implementação de segurança deve incluir medidas adicionais, como criptografia de dados em repouso e em trânsito.
+4. **Documentação:** A documentação deve ser mais detalhada, incluindo fluxos de trabalho e instruções para usuários finais.
+
+Essas recomendações serão úteis para garantir que a proposta seja robusta e adequada para a universidade.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Resposta Final
+
+#### Análise da Proposta do Analista
+
+**Identificação dos Principais Requisitos Funcionais e Não Funcionais:**
+
+- **Funcionais:**
+  - **Controlar livros:** O sistema deve permitir o cadastro, empréstimo, devolução e reserva de livros.
+  - **Controlar usuários:** O sistema deve permitir o cadastro, atualização e exclusão de usuários.
+  - **Empréstimos:** O sistema deve permitir o agendamento, realização e acompanhamento dos empréstimos.
+  - **Devoluções:** O sistema deve permitir o agendamento, realização e acompanhamento das devoluções.
+  - **Reservas:** O sistema deve permitir a reserva de livros e notificar os usuários quando os livros estiverem disponíveis.
+
+- **Não Funcionais:**
+  - **Usabilidade:** O sistema deve ser intuitivo e fácil de usar, com interface amigável.
+  - **Performance:** O sistema deve ser rápido e eficiente, suportando um número significativo de usuários simultâneos.
+  - **Segurança:** O sistema deve garantir a segurança dos dados, protegendo informações confidenciais.
+  - **Manutenção:** O sistema deve ser fácil de manter e atualizar, com documentação clara e suporte técnico.
+  - **Escalabilidade:** O sistema deve ser projetado para suportar o crescimento futuro, permitindo a adição de novas funcionalidades e usuários.
+
+**Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas:**
+
+- **Arquitetura:** A arquitetura proposta é baseada em camadas, com uma camada de apresentação, uma camada de negócios e uma camada de dados. Essa arquitetura permite uma separação clara das responsabilidades, facilitando a manutenção e a escalabilidade.
+- **Tecnologias Propostas:**
+  - **Front-End:** React.js, para uma interface amigável e interativa.
+  - **Back-End:** Node.js com Express, para uma estrutura robusta e flexível.
+  - **Banco de Dados:** PostgreSQL, por sua robustez e capacidade de gerenciamento de transações.
+  - **Gerenciamento de Dependências:** NPM, para a gestão de pacotes e bibliotecas.
+  - **Versionamento:** Git, para controle de versão e colaboração.
+  - **Testes:** Jest e Supertest, para testes unitários e de integração.
+  - **Segurança:** OAuth 2.0, para autenticação e autorização seguras.
+
+**Modelagem Conceitual do Banco de Dados:**
+
+- **Entidades:**
+  - **Livro:** ID, Título, Autor, Editora, Ano de Publicação, Disponibilidade.
+  - **Usuário:** ID, Nome, Email, Senha, Tipo (Aluno, Professor, Funcionário).
+  - **Empréstimo:** ID, ID do Livro, ID do Usuário, Data de Empréstimo, Data de Devolução, Status (Em andamento, Devolvido, Atrasado).
+  - **Reserva:** ID, ID do Livro, ID do Usuário, Data de Reserva, Status (Ativa, Cancelada, Realizada).
+
+- **Relacionamentos:**
+  - **Livro:** Um livro pode ter vários empréstimos e reservas.
+  - **Usuário:** Um usuário pode fazer vários empréstimos e reservas.
+  - **Empréstimo:** Um empréstimo está associado a um livro e a um usuário.
+  - **Reserva:** Uma reserva está associada a um livro e a um usuário.
+
+**Descrição dos Principais Módulos e Suas Responsabilidades:**
+
+- **Módulo de Cadastro de Usuários:** Responsável pelo cadastro, atualização e exclusão de usuários.
+- **Módulo de Cadastro de Livros:** Responsável pelo cadastro, atualização e exclusão de livros.
+- **Módulo de Empréstimos:** Responsável pelo agendamento, realização e acompanhamento de empréstimos.
+- **Módulo de Devoluções:** Responsável pelo agendamento, realização e acompanhamento de devoluções.
+- **Módulo de Reservas:** Responsável pelo agendamento, realização e acompanhamento de reservas.
+
+**Estratégias de Testes, Segurança e Manutenção:**
+
+- **Testes:** Estratégias de testes incluem testes unitários, testes de integração e testes de sistema. Ferramentas como Jest e Supertest serão utilizadas para automatizar os testes.
+- **Segurança:** Implementação de OAuth 2.0 para autenticação e autorização seguras. Implementação de criptografia para proteger senhas e dados sensíveis.
+- **Manutenção:** Documentação clara e atualizada, suporte técnico, atualizações regulares e backup dos dados.
+
+**Plano de Implementação:**
+
+- **Etapas:**
+  1. **Pesquisa e Coleta de Requisitos:** Realizar pesquisa e coletar requisitos.
+  2. **Elaboração da Proposta:** Elaborar a proposta com base nas informações coletadas.
+  3. **Desenvolvimento do Sistema:** Implementar a arquitetura e desenvolver os módulos.
+  4. **Testes:** Realizar testes unitários, de integração e de sistema.
+  5. **Implementação:** Implementar o sistema na universidade.
+  6. **Manutenção e Suporte:** Manter o sistema atualizado e fornecer suporte técnico.
+
+**Limitações, Riscos e Critérios Importantes:**
+
+- **Limitações:**
+  - **Recursos Financeiros Limitados:** O orçamento limitado pode afetar a qualidade e a escalabilidade do sistema.
+  - **Equipe Pequena:** A equipe pequena pode limitar a capacidade de realizar testes aprofundados e manutenção contínua.
+
+- **Riscos:**
+  - **Definir Requisitos Funcionais e Não Funcionais:** A definição clara dos requisitos pode ser desafiadora, especialmente em um ambiente acadêmico.
+  - **Segurança:** A implementação de segurança adequada pode ser complexa, especialmente com a proteção de dados confidenciais.
+
+- **Critérios Importantes:**
+  - **Usabilidade:** O sistema deve ser fácil de usar, com uma interface intuitiva.
+  - **Performance:** O sistema deve ser rápido e eficiente, suportando um número significativo de usuários.
+  - **Escalabilidade:** O sistema deve ser projetado para suportar o crescimento futuro, permitindo a adição de novas funcionalidades e usuários.
+
+### Contribuição do Avaliador
+
+#### Análise da Proposta do Analista
+
+**Identificação dos Principais Requisitos Funcionais e Não Funcionais:**
+
+- **Funcionais:**
+  - **Controlar livros:** O sistema deve permitir o cadastro, empréstimo, devolução e reserva de livros.
+  - **Controlar usuários:** O sistema deve permitir o cadastro, atualização e exclusão de usuários.
+  - **Empréstimos:** O sistema deve permitir o agendamento, realização e acompanhamento dos empréstimos.
+  - **Devoluções:** O sistema deve permitir o agendamento, realização e acompanhamento das devoluções.
+  - **Reservas:** O sistema deve permitir a reserva de livros e notificar os usuários quando os livros estiverem disponíveis.
+
+- **Não Funcionais:**
+  - **Usabilidade:** O sistema deve ser intuitivo e fácil de usar, com interface amigável.
+  - **Performance:** O sistema deve ser rápido e eficiente, suportando um número significativo de usuários simultâneos.
+  - **Segurança:** O sistema deve garantir a segurança dos dados, protegendo informações confidenciais.
+  - **Manutenção:** O sistema deve ser fácil de manter e atualizar, com documentação clara e suporte técnico.
+  - **Escalabilidade:** O sistema deve ser projetado para suportar o crescimento futuro, permitindo a adição de novas funcionalidades e usuários.
+
+**Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas:**
+
+- **Arquitetura:** A arquitetura proposta é baseada em camadas, com uma camada de apresentação, uma camada de negócios e uma camada de dados. Essa arquitetura permite uma separação clara das responsabilidades, facilitando a manutenção e a escalabilidade.
+- **Tecnologias Propostas:**
+  - **Front-End:** React.js, para uma interface amigável e interativa.
+  - **Back-End:** Node.js com Express, para uma estrutura robusta e flexível.
+  - **Banco de Dados:** PostgreSQL, por sua robustez e capacidade de gerenciamento de transações

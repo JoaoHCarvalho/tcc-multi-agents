@@ -1,0 +1,542 @@
+==============================
+PLANEJAMENTO DO COORDENADOR
+==============================
+### Planejamento da Tarefa
+
+Para organizar e distribuir o trabalho de forma eficiente, vamos dividir a tarefa em etapas menores, definindo objetivos claros para cada atividade. Vamos considerar as seguintes etapas:
+
+1. **Reunião Inicial com a Equipe e Stakeholders**
+2. **Pesquisa e Análise de Requisitos**
+3. **Elaboração do Plano de Desenvolvimento**
+4. **Elaboração da Proposta de Desenvolvimento de Software**
+5. **Revisão e Ajustes da Proposta**
+6. **Entrega da Proposta Final**
+
+### Distribuição de Tarefas
+
+#### 1. Reunião Inicial com a Equipe e Stakeholders
+**Responsável:** Analista
+**Objetivo:** Definir os objetivos da reunião, identificar os stakeholders e estabelecer a agenda.
+**Etapas:**
+- Agendar a reunião.
+- Enviar convite com a agenda.
+- Realizar a reunião e documentar os resultados.
+
+#### 2. Pesquisa e Análise de Requisitos
+**Responsável:** Pesquisador
+**Objetivo:** Coletar e analisar os requisitos funcionais e não funcionais.
+**Etapas:**
+- Realizar entrevistas com stakeholders.
+- Coletar documentos existentes (se houver).
+- Elaborar um documento de requisitos.
+
+#### 3. Elaboração do Plano de Desenvolvimento
+**Responsável:** Analista
+**Objetivo:** Criar um plano detalhado de desenvolvimento, incluindo etapas, prioridades e possíveis dificuldades.
+**Etapas:**
+- Definir as etapas do projeto.
+- Estabelecer prioridades.
+- Identificar possíveis dificuldades e riscos.
+
+#### 4. Elaboração da Proposta de Desenvolvimento de Software
+**Responsável:** Analista
+**Objetivo:** Elaborar a proposta de desenvolvimento de software, incluindo os tópicos solicitados.
+**Etapas:**
+- Identificar os principais requisitos funcionais e não funcionais.
+- Definir a arquitetura do sistema.
+- Modelar conceitualmente o banco de dados.
+- Descrever os principais módulos e suas responsabilidades.
+- Estrategizar testes, segurança e manutenção.
+- Planejar a implementação.
+
+#### 5. Revisão e Ajustes da Proposta
+**Responsável:** Avaliador
+**Objetivo:** Revisar e ajustar a proposta para garantir consistência e qualidade.
+**Etapas:**
+- Revisar a proposta.
+- Solicitar feedback aos stakeholders.
+- Ajustar a proposta com base no feedback.
+- Documentar as alterações.
+
+#### 6. Entrega da Proposta Final
+**Responsável:** Analista
+**Objetivo:** Entregar a proposta final para aprovação.
+**Etapas:**
+- Preparar a apresentação da proposta.
+- Agendar a reunião de apresentação.
+- Apresentar a proposta.
+- Receber feedback final.
+- Entregar a proposta final.
+
+### Orientações Específicas
+
+#### 1. Pesquisador
+- **Tarefa:** Coletar e analisar requisitos.
+- **Métodos:** Entrevistas, análise de documentos existentes.
+- **Resultados Esperados:** Documento de requisitos detalhado.
+
+#### 2. Analista
+- **Tarefa:** Elaborar o plano de desenvolvimento e a proposta.
+- **Métodos:** Documentação, modelagem, planejamento.
+- **Resultados Esperados:** Plano de desenvolvimento detalhado e proposta de desenvolvimento de software.
+
+#### 3. Avaliador
+- **Tarefa:** Revisar e ajustar a proposta.
+- **Métodos:** Revisão, feedback, ajustes.
+- **Resultados Esperados:** Proposta final aprovada.
+
+### Conclusão
+Esta estrutura organizada permitirá que cada membro da equipe trabalhe de forma coordenada e eficiente, garantindo que todos os aspectos da proposta sejam abordados adequadamente.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Contribuição do Pesquisador
+
+#### 1. Identificação dos Principais Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+1. **Cadastro de Livros:** Registro de informações básicas sobre os livros, como título, autor, editora, ano de publicação, categoria, ISBN, etc.
+2. **Cadastro de Usuários:** Registro de informações dos usuários, como nome, matrícula, curso, e-mail, etc.
+3. **Empréstimos:** Sistema para realizar empréstimos de livros, incluindo prazo de devolução, renovação, e gerenciamento de multas.
+4. **Devolução:** Sistema para registrar a devolução de livros, incluindo prorrogação de prazo e atualização do status do livro.
+5. **Reservas:** Sistema para reservar livros que estão emprestados, garantindo que o usuário tenha acesso ao livro assim que ele for devolvido.
+6. **Relatórios:** Geração de relatórios sobre empréstimos, devoluções, multas, etc.
+
+**Requisitos Não Funcionais:**
+1. **Performance:** O sistema deve ser capaz de lidar com uma grande quantidade de usuários simultaneamente sem comprometer a velocidade de resposta.
+2. **Usabilidade:** Interface amigável e intuitiva para facilitar o uso dos usuários.
+3. **Segurança:** Proteção dos dados dos usuários e dos livros, com autenticação de usuários e controle de acesso.
+4. **Escalabilidade:** O sistema deve ser projetado para expansão futura, permitindo a adição de novos usuários, livros e funcionalidades sem grandes impactos.
+5. **Manutenção:** O sistema deve ser fácil de manter e atualizar, com documentação clara e suporte técnico.
+
+#### 2. Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas
+
+**Arquitetura do Sistema:**
+- **Front-End:** Usar uma tecnologia web como React.js para criar uma interface amigável e responsiva.
+- **Back-End:** Utilizar Node.js com Express.js para o servidor, proporcionando flexibilidade e facilidade de desenvolvimento.
+- **Banco de Dados:** Implementar o uso do PostgreSQL, conhecido por sua robustez e escalabilidade, adequado para gerenciar grandes volumes de dados.
+- **Autenticação e Autorização:** Implementar OAuth 2.0 com JWT (JSON Web Tokens) para garantir a segurança das sessões de usuário.
+- **APIs:** Desenvolver APIs RESTful para facilitar a integração com outros sistemas, se necessário.
+
+**Justificativa:**
+- **React.js:** Facilita a criação de interfaces dinâmicas e responsivas, melhorando a experiência do usuário.
+- **Node.js com Express.js:** Permite a criação de um servidor robusto e escalável, com suporte a múltiplos métodos HTTP e rotas.
+- **PostgreSQL:** Oferece um alto nível de segurança, consistência e desempenho, adequado para a complexidade do sistema.
+- **OAuth 2.0 com JWT:** Garante a segurança das sessões de usuário, protegendo contra ataques de falsificação de sessão.
+- **APIs RESTful:** Facilitam a integração com outros sistemas e a manutenção do sistema, permitindo a evolução gradual do software.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+1. **Livro**
+   - ID (PK)
+   - Título
+   - Autor
+   - Editora
+   - Ano de Publicação
+   - Categoria
+   - ISBN
+   - Status (Disponível, Empréstimo, Reservado)
+
+2. **Usuário**
+   - ID (PK)
+   - Nome
+   - Matrícula
+   - Curso
+   - E-mail
+   - Senha
+
+3. **Empréstimo**
+   - ID (PK)
+   - ID do Livro (FK)
+   - ID do Usuário (FK)
+   - Data de Empréstimo
+   - Data de Devolução
+   - Data de Renovação
+   - Multa
+
+4. **Reserva**
+   - ID (PK)
+   - ID do Livro (FK)
+   - ID do Usuário (FK)
+   - Data de Reserva
+   - Data de Devolução
+
+**Relacionamentos:**
+- **Livro** (1) -> **Empréstimo** (M)
+- **Livro** (1) -> **Reserva** (M)
+- **Usuário** (1) -> **Empréstimo** (M)
+- **Usuário** (1) -> **Reserva** (M)
+
+#### 4. Descrição dos Principais Módulos e Suas Responsabilidades
+
+1. **Módulo de Cadastro:**
+   - **Livros:** Registro e atualização de informações sobre os livros.
+   - **Usuários:** Registro e atualização de informações sobre os usuários.
+2. **Módulo de Empréstimos:**
+   - Realização de empréstimos de livros.
+   - Gerenciamento de prazos e renovações.
+   - Cálculo e cobrança de multas.
+3. **Módulo de Devoluções:**
+   - Registro de devoluções de livros.
+   - Atualização do status do livro.
+4. **Módulo de Reservas:**
+   - Registro de reservas de livros.
+   - Gerenciamento de reservas.
+5. **Módulo de Relatórios:**
+   - Geração de relatórios sobre empréstimos, devoluções, multas, etc.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Estratégias de Testes:**
+- **Testes Unitários:** Testes individuais de cada função do sistema.
+- **Testes de Integração:** Testes que verificam a integração entre diferentes componentes do sistema.
+- **Testes de Aceitação:** Testes realizados pelo cliente para garantir que o sistema atenda aos requisitos funcionais.
+- **Testes de Desempenho:** Testes que verificam a capacidade do sistema de lidar com uma grande quantidade de usuários simultaneamente.
+
+**Segurança:**
+- Implementar autenticação e autorização utilizando OAuth 2.0 com JWT.
+- Criptografar senhas dos usuários.
+- Implementar medidas de segurança para proteger contra ataques de injeção SQL e XSS.
+- Manter as atualizações do software e das bibliotecas utilizadas.
+
+**Manutenção:**
+- Documentação clara e detalhada do sistema.
+- Suporte técnico para a equipe de desenvolvimento.
+- Atualizações regulares do sistema para garantir a segurança e a funcionalidade.
+
+#### 6. Plano de Implementação, Incluindo Etapas, Prioridades e Possíveis Dificuldades
+
+**Etapas:**
+1. **Reunião Inicial:** Definir objetivos e estabelecer a agenda.
+2. **Pesquisa e Análise de Requisitos:** Coletar e analisar os requisitos.
+3. **Elaboração do Plano de Desenvolvimento:** Criar um plano detalhado de desenvolvimento.
+4. **Elaboração da Proposta de Desenvolvimento de Software:** Elaborar a proposta de desenvolvimento de software.
+5. **Revisão e Ajustes da Proposta:** Revisar e ajustar a proposta.
+6. **Entrega da Proposta Final:** Entregar a proposta final para aprovação.
+
+**Prioridades:**
+1. **Cadastro de Livros e Usuários:** Prioridade alta, pois são fundamentais para o funcionamento do sistema.
+2. **Empréstimos e Devoluções:** Prioridade alta, pois são as principais funcionalidades do sistema.
+3. **Reservas:** Prioridade média, pois é uma funcionalidade adicional.
+4. **Relatórios:** Prioridade média, pois é uma funcionalidade auxiliar.
+
+**Possíveis Dificuldades:**
+- **Limitação de Recursos:** Pode ser desafiador desenvolver um sistema completo com recursos financeiros limitados.
+- **Escalabilidade:** O sistema deve ser projetado para expandir gradualmente, o que pode exigir planejamento cuidadoso.
+- **Manutenção:** Manter o sistema atualizado e seguro pode ser um desafio, especialmente com recursos limitados.
+
+### Conclusão
+Esta proposta aborda os aspectos principais do desenvolvimento do sistema de gerenciamento de biblioteca, considerando as limitações da equipe pequena e dos recursos financeiros limitados. As decisões de projeto foram justificadas com base em requisitos funcionais e não funcionais, arquitetura do sistema, modelagem de banco de dados, módulos principais, estratégias de testes, segurança e manutenção, e plano de implementação.
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Contribuição do Analista
+
+#### 1. Identificação dos Principais Requisitos Funcionais e Não Funcionais
+
+**Requisitos Funcionais:**
+- **Cadastro de Usuários:** Criação e gerenciamento de perfis de usuários (alunos, professores, funcionários, etc.).
+- **Cadastro de Livros:** Registro, categorização e localização de livros na biblioteca.
+- **Empréstimos e Devoluções:** Sistema de empréstimos e devoluções, com prazos e multas.
+- **Reservas:** Sistema de reservas de livros.
+- **Relatórios:** Geração de relatórios estatísticos sobre empréstimos, devoluções, reservas, etc.
+
+**Requisitos Não Funcionais:**
+- **Performance:** Sistema deve ser capaz de lidar com um grande número de usuários simultâneos.
+- **Usabilidade:** Interface intuitiva e fácil de usar.
+- **Segurança:** Proteção de dados pessoais e confidencialidade dos registros.
+- **Escalabilidade:** Sistema deve ser capaz de ser expandido facilmente para atender a crescentes necessidades.
+- **Compatibilidade:** Sistema deve ser compatível com diferentes dispositivos e sistemas operacionais.
+- **Manutenção:** Facilidade de manutenção e atualizações.
+
+#### 2. Definição da Arquitetura do Sistema e Justificativa das Tecnologias Propostas
+
+**Arquitetura do Sistema:**
+- **Front-End:** Usuários interagem com a interface gráfica, que pode ser desenvolvida em React ou Angular para uma experiência moderna e responsiva.
+- **Back-End:** Serviços RESTful ou GraphQL para comunicação entre o front-end e o banco de dados, desenvolvidos em Node.js ou Python.
+- **Banco de Dados:** Sistema de gerenciamento de banco de dados relacional (SQL) como PostgreSQL ou MySQL para armazenamento de dados estruturados.
+- **APIs:** Integração com APIs externas, se necessário, para serviços como autenticação (OAuth, JWT) e notificações (SMS, email).
+
+**Justificativa das Tecnologias Propostas:**
+- **React/Angular:** Facilitam o desenvolvimento de interfaces de usuário modernas e responsivas.
+- **Node.js/Python:** Permitem a construção de servidores robustos e escaláveis.
+- **PostgreSQL/MySQL:** Oferecem funcionalidades de banco de dados robustas e escaláveis.
+- **RESTful/GraphQL:** Facilitam a comunicação entre o front-end e o back-end, permitindo uma arquitetura limpa e modular.
+- **JWT/OAuth:** Garantem a segurança das autenticações e autorizações.
+- **Postman/Insomnia:** Ferramentas de teste de APIs, facilitando a validação do sistema.
+
+#### 3. Modelagem Conceitual do Banco de Dados
+
+**Entidades:**
+- **Usuários:** ID, nome, email, tipo (aluno, professor, funcionário), senha (criptografada), perfil (aluno, professor, funcionário).
+- **Livros:** ID, título, autor, editora, ano de publicação, categoria, ISBN, localização.
+- **Empréstimos:** ID, usuário (ID do usuário), livro (ID do livro), data de empréstimo, data de devolução, status (em andamento, devolvido, multa).
+- **Reservas:** ID, usuário (ID do usuário), livro (ID do livro), data de reserva, status (aceita, rejeitada, cancelada).
+- **Relatórios:** ID, tipo de relatório (empréstimos, devoluções, reservas), data, conteúdo.
+
+**Relacionamentos:**
+- **Usuários** (1) - (M) **Empréstimos** e **Reservas**.
+- **Livros** (1) - (M) **Empréstimos** e **Reservas**.
+
+#### 4. Descrição dos Principais Módulos e Suas Responsabilidades
+
+**Módulo de Cadastro de Usuários:**
+- Criação e atualização de perfis de usuários.
+- Autenticação e autorização.
+
+**Módulo de Cadastro de Livros:**
+- Criação, atualização e exclusão de livros.
+- Categorização e localização de livros.
+
+**Módulo de Empréstimos e Devoluções:**
+- Solicitação de empréstimos.
+- Gestão de prazos e multas.
+- Registos de devoluções.
+
+**Módulo de Reservas:**
+- Solicitação e gerenciamento de reservas.
+- Notificações de disponibilidade.
+
+**Módulo de Relatórios:**
+- Geração de relatórios estatísticos.
+- Visualização e download de relatórios.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Testes:**
+- **Testes Unitários:** Testes de unidade para cada função do sistema.
+- **Testes de Integração:** Testes para garantir a integração correta entre diferentes componentes.
+- **Testes de Aceitação:** Testes realizados pelos stakeholders para garantir que o sistema atenda às necessidades.
+
+**Segurança:**
+- **Autenticação:** Implementação de autenticação JWT para proteger as APIs.
+- **Autorização:** Implementação de permissões baseadas em papéis para garantir que os usuários só tenham acesso aos recursos apropriados.
+- **Criptografia:** Criptografia de senhas e dados sensíveis.
+- **Backup:** Implementação de backups regulares para garantir a segurança dos dados.
+
+**Manutenção:**
+- **Documentação:** Manutenção constante de documentação técnica e de uso.
+- **Atualizações:** Atualizações regulares do software e do sistema operacional.
+- **Suporte:** Implementação de um sistema de suporte para resolver problemas e fornecer assistência.
+
+#### 6. Plano de Implementação, Incluindo Etapas, Prioridades e Possíveis Dificuldades
+
+**Etapas:**
+1. **Reunião Inicial com a Equipe e Stakeholders:** Definir objetivos e estabelecer a agenda.
+2. **Pesquisa e Análise de Requisitos:** Coletar e analisar requisitos funcionais e não funcionais.
+3. **Elaboração do Plano de Desenvolvimento:** Criar um plano detalhado de desenvolvimento.
+4. **Elaboração da Proposta de Desenvolvimento de Software:** Elaborar a proposta de desenvolvimento de software.
+5. **Revisão e Ajustes da Proposta:** Revisar e ajustar a proposta para garantir consistência e qualidade.
+6. **Entrega da Proposta Final:** Entregar a proposta final para aprovação.
+
+**Prioridades:**
+- **Prioridade 1:** Implementação do módulo de cadastro de usuários e livros.
+- **Prioridade 2:** Implementação do módulo de empréstimos e devoluções.
+- **Prioridade 3:** Implementação do módulo de reservas.
+- **Prioridade 4:** Implementação do módulo de relatórios.
+
+**Possíveis Dificuldades:**
+- **Limitação de Recursos:** Restrições orçamentárias podem limitar a escalabilidade do sistema.
+- **Compatibilidade:** Garantir a compatibilidade com diferentes dispositivos e sistemas operacionais pode ser desafiador.
+- **Manutenção:** Manutenção contínua do sistema pode ser um desafio, especialmente se a equipe for pequena.
+
+### Conclusão
+
+Esta proposta de desenvolvimento de software para o sistema de gerenciamento de biblioteca atende aos requisitos funcionais e não funcionais estabelecidos, considerando a equipe pequena, recursos financeiros limitados e a necessidade de expansão futura do sistema. As decisões de projeto foram justificadas com base em uma análise criteriosa dos requisitos e das tecnologias disponíveis.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Contribuição do Avaliador
+
+#### Análise dos Pontos Fortes
+
+1. **Estrutura Organizada**: O planejamento do coordenador apresenta uma estrutura clara e organizada, dividindo a tarefa em etapas menores, o que facilita a gestão do projeto.
+2. **Responsabilidades Claras**: Cada membro da equipe tem uma tarefa bem definida, o que ajuda a evitar sobrecarga de trabalho e garantir a cobertura de todos os aspectos.
+3. **Documentação**: A proposta inclui etapas detalhadas e resultados esperados para cada tarefa, o que é uma boa prática para garantir a transparência e a responsabilidade.
+
+#### Identificação de Limitações e Riscos
+
+1. **Equipe Pequena e Recursos Limitados**:
+   - **Limitação**: Uma equipe pequena pode enfrentar dificuldades em lidar com a complexidade do projeto, especialmente se houver muitas tarefas que requerem especialização.
+   - **Risco**: Pode haver um risco de atrasos ou de qualidade insatisfatória se a equipe não tiver a capacidade de realizar todas as tarefas de forma eficiente.
+   
+2. **Requisitos Não Especificados**:
+   - **Limitação**: O documento de requisitos não foi elaborado ainda, o que pode levar a um entendimento inadequado dos requisitos funcionais e não funcionais.
+   - **Risco**: Isso pode resultar em um sistema que não atenda às necessidades reais dos usuários, levando a ajustes significativos no futuro.
+   
+3. **Falta de Detalhes na Arquitetura**:
+   - **Limitação**: A definição da arquitetura do sistema é apenas mencionada como uma tarefa, mas não há detalhes sobre as tecnologias propostas ou justificativas.
+   - **Risco**: Sem uma arquitetura bem definida, pode ser difícil implementar o sistema de forma eficiente e escalável.
+   
+4. **Módulos Não Desenvolvidos**:
+   - **Limitação**: Os módulos e suas responsabilidades não foram detalhados.
+   - **Risco**: Isso pode levar a um sistema desorganizado e difícil de manter, especialmente se os módulos não forem bem definidos.
+   
+5. **Testes e Segurança Não Especificados**:
+   - **Limitação**: Estratégias de testes e segurança não foram detalhadas.
+   - **Risco**: Isso pode resultar em um sistema com vulnerabilidades de segurança e problemas de qualidade durante o desenvolvimento.
+
+#### Recomendações
+
+1. **Elaboração do Documento de Requisitos**:
+   - **Recomendação**: É crucial elaborar um documento de requisitos detalhado antes de avançar com o projeto. Isso deve incluir requisitos funcionais e não funcionais, bem como critérios de aceitação.
+   - **Justificativa**: Um documento de requisitos bem elaborado fornece uma base sólida para o desenvolvimento do sistema, garantindo que todos estejam alinhados com as necessidades do cliente.
+
+2. **Detalhamento da Arquitetura**:
+   - **Recomendação**: Definir a arquitetura do sistema com tecnologias propostas e justificativas. Isso deve incluir uma visão geral da arquitetura, as tecnologias escolhidas e por quê, bem como a justificativa para a escolha de cada módulo.
+   - **Justificativa**: Uma arquitetura bem definida facilita a implementação e manutenção do sistema, além de garantir a escalabilidade e a segurança.
+
+3. **Desenvolvimento dos Módulos**:
+   - **Recomendação**: Elaborar um diagrama de responsabilidades para cada módulo e detalhar suas funções. Isso deve incluir uma descrição das entidades, atributos e relacionamentos do banco de dados.
+   - **Justificativa**: Isso ajuda a garantir que cada módulo tenha uma função clara e que o sistema como um todo seja coeso e fácil de gerenciar.
+
+4. **Estratégias de Testes e Segurança**:
+   - **Recomendação**: Definir estratégias de testes e segurança detalhadas. Isso deve incluir planos de teste, testes de unidade, testes de integração, testes de sistema e testes de aceitação.
+   - **Justificativa**: Estratégias de testes e segurança robustas garantem que o sistema seja de alta qualidade e seguro, minimizando riscos futuros.
+
+5. **Plano de Implementação**:
+   - **Recomendação**: Desenvolver um plano de implementação detalhado, incluindo etapas, prioridades e possíveis dificuldades. Isso deve incluir uma análise de riscos e uma estratégia para mitigação.
+   - **Justificativa**: Um plano de implementação bem elaborado ajuda a garantir que o projeto seja executado de forma eficiente e que os prazos sejam cumpridos.
+
+### Conclusão
+
+A estrutura proposta pelo coordenador é sólida, mas requer alguns ajustes e detalhamentos adicionais para garantir a qualidade e a eficiência do projeto. A elaboração de um documento de requisitos, a definição da arquitetura do sistema, o desenvolvimento dos módulos, a definição de estratégias de testes e segurança, e o planejamento da implementação são essenciais para o sucesso do projeto.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Proposta de Desenvolvimento de Software para Sistema de Gerenciamento de Biblioteca
+
+#### Introdução
+
+Este documento apresenta a proposta de desenvolvimento de software para o sistema de gerenciamento de biblioteca, considerando as necessidades e restrições específicas do projeto. A proposta foi elaborada com base nas contribuições dos coordenador e dos avaliadores, garantindo uma estrutura sólida e detalhada.
+
+#### 1. Objetivo do Projeto
+
+O objetivo principal é desenvolver um sistema de gerenciamento de biblioteca que permita o controle eficiente de empréstimos, devoluções, reservas e relatórios, atendendo às necessidades dos usuários e administradores da biblioteca.
+
+#### 2. Equipe e Recursos
+
+- **Equipe**: 4 membros.
+- **Recursos**: Orçamento limitado, tempo limitado, recursos humanos limitados.
+
+#### 3. Requisitos do Sistema
+
+**Requisitos Funcionais:**
+- Cadastro de usuários e livros.
+- Empréstimos e devoluções.
+- Reservas.
+- Notificações de disponibilidade.
+- Geração de relatórios estatísticos.
+
+**Requisitos Não Funcionais:**
+- Interface amigável.
+- Segurança e autenticação.
+- Escalabilidade.
+- Manutenção contínua.
+
+#### 4. Estrutura do Sistema
+
+**Módulos:**
+1. **Módulo de Cadastro de Usuários e Livros:**
+   - **Responsabilidades:** Cadastro, edição e exclusão de usuários e livros.
+   - **Entidades:** Usuários, livros, categorias.
+   - **Relacionamentos:** Usuários podem ter múltiplos livros em empréstimo, livros podem estar em várias categorias.
+
+2. **Módulo de Empréstimos e Devoluções:**
+   - **Responsabilidades:** Criação de empréstimos, devoluções, prorrogação.
+   - **Entidades:** Empréstimos, devoluções, prazos.
+   - **Relacionamentos:** Empréstimos são feitos por usuários, livros são emprestados.
+
+3. **Módulo de Reservas:**
+   - **Responsabilidades:** Criação, cancelamento e gerenciamento de reservas.
+   - **Entidades:** Reservas, livros, usuários.
+   - **Relacionamentos:** Usuários podem reservar livros, livros podem ter múltiplas reservas.
+
+4. **Módulo de Relatórios:**
+   - **Responsabilidades:** Geração de relatórios estatísticos.
+   - **Entidades:** Relatórios, usuários, livros.
+   - **Relacionamentos:** Relatórios podem incluir informações sobre empréstimos, devoluções, reservas, etc.
+
+#### 5. Estratégias de Testes, Segurança e Manutenção
+
+**Testes:**
+- **Testes Unitários:** Testes de unidade para cada função do sistema.
+- **Testes de Integração:** Testes para garantir a integração correta entre diferentes componentes.
+- **Testes de Aceitação:** Testes realizados pelos stakeholders para garantir que o sistema atenda às necessidades.
+
+**Segurança:**
+- **Autenticação:** Implementação de autenticação JWT para proteger as APIs.
+- **Autorização:** Implementação de permissões baseadas em papéis para garantir que os usuários só tenham acesso aos recursos apropriados.
+- **Criptografia:** Criptografia de senhas e dados sensíveis.
+- **Backup:** Implementação de backups regulares para garantir a segurança dos dados.
+
+**Manutenção:**
+- **Documentação:** Manutenção constante de documentação técnica e de uso.
+- **Atualizações:** Atualizações regulares do software e do sistema operacional.
+- **Suporte:** Implementação de um sistema de suporte para resolver problemas e fornecer assistência.
+
+#### 6. Plano de Implementação, Incluindo Etapas, Prioridades e Possíveis Dificuldades
+
+**Etapas:**
+1. **Reunião Inicial com a Equipe e Stakeholders:** Definir objetivos e estabelecer a agenda.
+2. **Pesquisa e Análise de Requisitos:** Coletar e analisar requisitos funcionais e não funcionais.
+3. **Elaboração do Plano de Desenvolvimento:** Criar um plano detalhado de desenvolvimento.
+4. **Elaboração da Proposta de Desenvolvimento de Software:** Elaborar a proposta de desenvolvimento de software.
+5. **Revisão e Ajustes da Proposta:** Revisar e ajustar a proposta para garantir consistência e qualidade.
+6. **Entrega da Proposta Final:** Entregar a proposta final para aprovação.
+
+**Prioridades:**
+- **Prioridade 1:** Implementação do módulo de cadastro de usuários e livros.
+- **Prioridade 2:** Implementação do módulo de empréstimos e devoluções.
+- **Prioridade 3:** Implementação do módulo de reservas.
+- **Prioridade 4:** Implementação do módulo de relatórios.
+
+**Possíveis Dificuldades:**
+- **Limitação de Recursos:** Restrições orçamentárias podem limitar a escalabilidade do sistema.
+- **Compatibilidade:** Garantir a compatibilidade com diferentes dispositivos e sistemas operacionais pode ser desafiador.
+- **Manutenção:** Manutenção contínua do sistema pode ser um desafio, especialmente se a equipe for pequena.
+
+#### 7. Conclusão
+
+Esta proposta de desenvolvimento de software para o sistema de gerenciamento de biblioteca atende aos requisitos funcionais e não funcionais estabelecidos, considerando a equipe pequena, recursos financeiros limitados e a necessidade de expansão futura do sistema. As decisões de projeto foram justificadas com base em uma análise criteriosa dos requisitos e das tecnologias disponíveis.
+
+#### Contribuição do Avaliador
+
+#### Análise dos Pontos Fortes
+
+1. **Estrutura Organizada**: O planejamento do coordenador apresenta uma estrutura clara e organizada, dividindo a tarefa em etapas menores, o que facilita a gestão do projeto.
+2. **Responsabilidades Claras**: Cada membro da equipe tem uma tarefa bem definida, o que ajuda a evitar sobrecarga de trabalho e garantir a cobertura de todos os aspectos.
+3. **Documentação**: A proposta inclui etapas detalhadas e resultados esperados para cada tarefa, o que é uma boa prática para garantir a transparência e a responsabilidade.
+
+#### Identificação de Limitações e Riscos
+
+1. **Equipe Pequena e Recursos Limitados**:
+   - **Limitação**: Uma equipe pequena pode enfrentar dificuldades em lidar com a complexidade do projeto, especialmente se houver muitas tarefas que requerem especialização.
+   - **Risco**: Pode haver um risco de atrasos ou de qualidade insatisfatória se a equipe não tiver a capacidade de realizar todas as tarefas de forma eficiente.
+   
+2. **Requisitos Não Especificados**:
+   - **Limitação**: O documento de requisitos não foi elaborado ainda, o que pode levar a um entendimento inadequado dos requisitos funcionais e não funcionais.
+   - **Risco**: Isso pode resultar em um sistema que não atenda às necessidades reais dos usuários, levando a ajustes significativos no futuro.
+   
+3. **Falta de Detalhes na Arquitetura**:
+   - **Limitação**: A definição da arquitetura do sistema é apenas mencionada como uma tarefa, mas não há detalhes sobre as tecnologias propostas ou justificativas.
+   - **Risco**: Sem uma arquitetura bem definida, pode ser difícil implementar o sistema de forma eficiente e escalável.
+   
+4. **Módulos Não Desenvolvidos**:
+   - **Limitação**: Os módulos e suas responsabilidades não foram detalhados.
+   - **Risco**: Isso pode levar a um sistema desorganizado e difícil de manter, especialmente se os módulos não forem bem definidos.
+   
+5. **Testes e Segurança Não Especificados**:
+   - **Limitação**: Estratégias de testes e segurança não foram detalhadas.
+   - **Risco**: Isso pode resultar em um sistema com vulnerabilidades de segurança e problemas de qualidade durante o desenvolvimento.
+
+#### Recomendações
+
+1. **Elaboração do Documento de Requisitos**:
+   - **Recomendação**: É crucial elaborar um documento de requisitos detalhado antes de avançar com o projeto. Isso deve incluir requisitos funcionais e não funcionais, bem como critérios de aceitação.
+   - **Justificativa**: Um documento de requisitos bem elaborado fornece uma base sólida para o desenvolvimento do sistema, garantindo que todas as
