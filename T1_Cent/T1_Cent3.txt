@@ -1,0 +1,350 @@
+==============================
+PLANEJAMENTO DO COORDENADOR
+==============================
+### Planejamento da Tarefa
+
+Para organizar e distribuir o trabalho de forma eficiente, vamos decompor a tarefa em etapas menores e definir objetivos claros para cada atividade. Vamos considerar os papéis do pesquisador, analista e avaliador.
+
+### Etapas e Objetivos
+
+1. **Definição do Problema e Justificativa (Pesquisador)**
+   - **Objetivo:** Identificar e definir o problema de pesquisa e justificar sua relevância.
+   - **Tarefa:** Pesquisar e compilar literatura sobre o uso de IA generativa na aprendizagem de programação, identificar gaps e oportunidades.
+   - **Tempo estimado:** 1 semana
+
+2. **Definição dos Objetivos Gerais e Específicos (Pesquisador)**
+   - **Objetivo:** Estabelecer os objetivos gerais e específicos da pesquisa.
+   - **Tarefa:** Esboçar os objetivos gerais e específicos com base na justificativa.
+   - **Tempo estimado:** 1 semana
+
+3. **Elaboração da Metodologia (Pesquisador)**
+   - **Objetivo:** Desenvolver a metodologia para a pesquisa.
+   - **Tarefa:** Especificar a abordagem, identificar os participantes e detalhar os procedimentos.
+   - **Tempo estimado:** 1 semana
+
+4. **Estratégias de Coleta e Análise de Dados (Analista)**
+   - **Objetivo:** Desenvolver as estratégias para coleta e análise de dados.
+   - **Tarefa:** Especificar os métodos de coleta (por exemplo, questionários, entrevistas, observação) e os métodos de análise (por exemplo, análise quantitativa, qualitativa).
+   - **Tempo estimado:** 1 semana
+
+5. **Identificação de Riscos, Limitações e Questões Éticas (Pesquisador)**
+   - **Objetivo:** Identificar e discutir os riscos, limitações e questões éticas.
+   - **Tarefa:** Elaborar um plano para mitigar riscos e garantir a ética na pesquisa.
+   - **Tempo estimado:** 1 semana
+
+6. **Elaboração dos Resultados Esperados e Contribuições da Pesquisa (Pesquisador)**
+   - **Objetivo:** Definir os resultados esperados e as contribuições da pesquisa.
+   - **Tarefa:** Esboçar os resultados esperados e discutir as potenciais contribuições para a comunidade acadêmica e prática.
+   - **Tempo estimado:** 1 semana
+
+7. **Revisão e Ajustes (Avaliador)**
+   - **Objetivo:** Revisar e ajustar a proposta.
+   - **Tarefa:** Avaliar a proposta em termos de coerência, viabilidade e adequação aos requisitos.
+   - **Tempo estimado:** 1 semana
+
+### Distribuição do Trabalho
+
+1. **Pesquisador:**
+   - **Responsabilidades:** Definir o problema de pesquisa, justificativa, objetivos, metodologia, identificação de riscos, limitações e questões éticas, e resultados esperados e contribuições.
+   - **Tempo estimado:** 6 semanas
+
+2. **Analista:**
+   - **Responsabilidades:** Desenvolver estratégias de coleta e análise de dados.
+   - **Tempo estimado:** 1 semana
+
+3. **Avaliador:**
+   - **Responsabilidades:** Revisar e ajustar a proposta.
+   - **Tempo estimado:** 1 semana
+
+### Considerações Finais
+
+- **Coerência:** A proposta deve manter uma coerência entre os objetivos, metodologia e resultados esperados.
+- **Viabilidade:** A proposta deve ser viável em um período de seis meses, considerando recursos limitados.
+- **Revisão:** As etapas devem ser revisadas e ajustadas conforme necessário para garantir a qualidade e a consistência do trabalho.
+
+Este planejamento visa garantir que cada etapa seja bem definida e que as responsabilidades sejam claramente atribuídas para um trabalho eficiente e eficaz.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Proposta de Pesquisa Científica
+
+#### 1. Problema de Pesquisa e Justificativa
+
+**Problema de Pesquisa:**
+O uso de ferramentas de inteligência artificial (IA) generativa na aprendizagem de programação por estudantes de graduação ainda não foi amplamente explorado. Embora a IA generativa tenha potencial para personalizar e automatizar a experiência de aprendizagem, há poucos estudos que avaliem seu impacto na eficácia e na motivação dos estudantes.
+
+**Justificativa:**
+É crucial entender como a IA generativa pode ser integrada de forma eficaz no ensino de programação, pois isso pode não apenas melhorar a eficiência do processo de aprendizagem, mas também preparar os estudantes para um futuro onde a automação e a inteligência artificial desempenham papéis cada vez mais importantes.
+
+#### 2. Objetivo Geral e Objetivos Específicos
+
+**Objetivo Geral:**
+Investigar o impacto do uso de ferramentas de IA generativa na aprendizagem de programação por estudantes de graduação.
+
+**Objetivos Específicos:**
+1. Avaliar a eficácia das ferramentas de IA generativa em melhorar a compreensão dos conceitos de programação.
+2. Analisar a motivação dos estudantes em relação ao uso de ferramentas de IA generativa.
+3. Identificar os desafios e oportunidades associados à integração de IA generativa no ensino de programação.
+
+#### 3. Metodologia
+
+**Abordagem:**
+A pesquisa será realizada utilizando uma abordagem mista, combinando métodos quantitativos e qualitativos.
+
+**Participantes:**
+- **Estudantes de graduação em ciência da computação ou engenharia de software.**
+- **Professores de programação.**
+
+**Procedimentos:**
+1. **Seleção de Participantes:** Recrutamento de estudantes e professores através de anúncios na universidade e redes sociais.
+2. **Desenvolvimento de Ferramentas:** Criação de uma plataforma de IA generativa para aprendizagem de programação.
+3. **Implementação:** Implementação da ferramenta em uma turma de programação.
+4. **Coleta de Dados:** Coleta de dados através de questionários, entrevistas e observações.
+5. **Análise dos Dados:** Análise dos dados coletados para avaliar a eficácia e a motivação dos estudantes.
+
+#### 4. Estratégias de Coleta e Análise de Dados
+
+**Estratégias de Coleta de Dados:**
+- **Questionários:** Desenvolvimento de questionários para avaliar a compreensão dos conceitos de programação e a motivação dos estudantes.
+- **Entrevistas:** Realização de entrevistas com professores para obter perspectivas sobre a integração da IA generativa.
+- **Observação:** Observação das interações dos estudantes com a ferramenta de IA generativa.
+
+**Estratégias de Análise de Dados:**
+- **Análise Quantitativa:** Utilização de estatísticas descritivas e inferenciais para analisar os dados coletados.
+- **Análise Qualitativa:** Análise das respostas das entrevistas e observações para identificar padrões e insights.
+
+#### 5. Riscos, Limitações e Questões Éticas
+
+**Riscos:**
+- **Adoção Inicial:** Os estudantes podem ter resistência inicial ao uso de ferramentas de IA generativa.
+- **Tecnologia Instável:** A ferramenta de IA generativa pode apresentar problemas técnicos que afetem a experiência de aprendizagem.
+
+**Limitações:**
+- **Recursos Limitados:** O uso de recursos limitados pode limitar a escala da pesquisa.
+- **Tempo Restrito:** O período de seis meses pode ser curto para coletar e analisar dados de uma amostra significativa.
+
+**Questões Éticas:**
+- **Confidencialidade:** Garantir a confidencialidade dos dados coletados, especialmente os dados pessoais dos estudantes.
+- **Consentimento:** Obtendo o consentimento informado dos participantes antes de coletar os dados.
+
+#### 6. Resultados Esperados e Contribuições da Pesquisa
+
+**Resultados Esperados:**
+- **Eficácia:** Prova de que as ferramentas de IA generativa podem melhorar a compreensão dos conceitos de programação.
+- **Motivação:** Identificação de fatores que aumentam a motivação dos estudantes em relação ao uso de ferramentas de IA generativa.
+- **Desafios e Oportunidades:** Identificação de desafios e oportunidades associados à integração de IA generativa no ensino de programação.
+
+**Contribuições da Pesquisa:**
+- **Avanço Científico:** Adicionar conhecimento sobre o impacto da IA generativa na aprendizagem de programação.
+- **Prática Educacional:** Propor sugestões para a integração de IA generativa no ensino de programação.
+- **Políticas:** Informar políticas educacionais e práticas de ensino sobre o uso de tecnologias de IA.
+
+---
+
+Esta proposta de pesquisa é viável em um período de seis meses, considerando os recursos limitados e a abordagem mista adotada. A metodologia e os objetivos são coerentes, e os resultados esperados e contribuições da pesquisa são claros e fundamentados.
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Estratégias de Coleta e Análise de Dados
+
+#### Introdução
+Para garantir a coleta e análise eficazes de dados na pesquisa sobre o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação, é necessário elaborar estratégias detalhadas. Esta proposta detalhará os métodos de coleta e análise de dados, considerando a viabilidade do projeto em um período de seis meses.
+
+#### Estratégias de Coleta de Dados
+
+1. **Questionários**
+   - **Objetivo:** Coletar informações sobre a experiência dos estudantes com ferramentas de IA generativa.
+   - **Método:** Desenvolver um questionário online com questões abertas e fechadas, incluindo perguntas sobre a frequência de uso, benefícios percebidos e desafios enfrentados.
+   - **Tempo estimado:** 2 semanas
+   - **Participantes:** Estudantes de graduação em cursos de programação.
+
+2. **Entrevistas**
+   - **Objetivo:** Obter detalhes mais profundos sobre a experiência e opiniões dos estudantes.
+   - **Método:** Realizar entrevistas semi-estruturadas com um subconjunto de estudantes selecionados.
+   - **Tempo estimado:** 1 semana
+   - **Participantes:** 20-30 estudantes de graduação em cursos de programação.
+
+3. **Observação**
+   - **Objetivo:** Observar a interação dos estudantes com as ferramentas de IA generativa em aulas práticas.
+   - **Método:** Observar e registrar as interações dos estudantes durante sessões de programação.
+   - **Tempo estimado:** 1 semana
+   - **Participantes:** Estudantes de graduação em cursos de programação.
+
+#### Estratégias de Análise de Dados
+
+1. **Análise Quantitativa**
+   - **Método:** Utilizar softwares de análise estatística (por exemplo, SPSS, R) para analisar os dados coletados através dos questionários.
+   - **Objetivo:** Identificar padrões e correlações entre a frequência de uso, benefícios percebidos e desafios enfrentados.
+   - **Tempo estimado:** 2 semanas
+
+2. **Análise Qualitativa**
+   - **Método:** Codificar e categorizar as respostas das entrevistas e observações.
+   - **Objetivo:** Extrair insights sobre as experiências e opiniões dos estudantes.
+   - **Tempo estimado:** 2 semanas
+
+3. **Análise de Conteúdo**
+   - **Método:** Utilizar técnicas de análise de conteúdo para codificar e categorizar os dados qualitativos.
+   - **Objetivo:** Identificar temas recorrentes e insights valiosos.
+   - **Tempo estimado:** 2 semanas
+
+#### Considerações Finais
+As estratégias de coleta e análise de dados propostas visam garantir uma abordagem abrangente e robusta, permitindo uma compreensão detalhada do impacto das ferramentas de IA generativa na aprendizagem de programação. Essas estratégias foram projetadas para serem viáveis em um período de seis meses, considerando os recursos limitados disponíveis.
+
+---
+
+Este documento foi elaborado para atender às necessidades do projeto e será devolvido ao Coordenador Central para revisão e integração na proposta geral.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Avaliação da Proposta de Pesquisa
+
+#### 1. Problema de Pesquisa e Justificativa
+**Coerência:** O problema de pesquisa está bem definido e a justificativa apresenta uma relevância clara para a comunidade acadêmica e prática. Ajuste sugerido: Incluir um breve resumo dos principais gaps identificados na literatura, para fortalecer a justificativa.
+
+**Limitações:** A proposta não detalha quais gaps específicos foram identificados. Recomendação: Incluir uma seção que enumere e discuta esses gaps.
+
+**Riscos:** Não há uma discussão explícita sobre riscos potenciais. Recomendação: Identificar possíveis riscos, como resistência à adoção de tecnologia, desafios éticos ou limitações de recursos.
+
+**Inconsistências:** Ajuste sugerido: Correlacionar a justificativa com os objetivos específicos, garantindo que ambos estejam alinhados.
+
+#### 2. Objetivos Gerais e Específicos
+**Coerência:** Os objetivos são claros e direcionados. Ajuste sugerido: Especificar mais detalhadamente os objetivos específicos, incluindo metas quantitativas ou qualitativas.
+
+**Limitações:** Não há uma definição clara de como os objetivos serão medidos ou avaliados. Recomendação: Incluir métricas ou indicadores para cada objetivo específico.
+
+**Riscos:** Não há uma discussão sobre possíveis riscos relacionados aos objetivos. Recomendação: Identificar riscos potenciais e estratégias de mitigação.
+
+**Inconsistências:** Ajuste sugerido: Correlacionar os objetivos gerais com os específicos, garantindo que ambos estejam alinhados.
+
+#### 3. Metodologia
+**Coerência:** A metodologia é bem definida, mas pode ser mais detalhada. Ajuste sugerido: Especificar os critérios de seleção dos participantes, a amostra a ser usada e os procedimentos de coleta de dados.
+
+**Limitações:** Não há uma discussão sobre a representatividade da amostra. Recomendação: Especificar como a amostra será selecionada para garantir a representatividade.
+
+**Riscos:** Não há uma discussão sobre possíveis riscos relacionados à metodologia. Recomendação: Identificar riscos potenciais, como problemas de confiabilidade ou validade dos dados.
+
+**Inconsistências:** Ajuste sugerido: Correlacionar a metodologia com os objetivos específicos, garantindo que ambos estejam alinhados.
+
+#### 4. Estratégias de Coleta e Análise de Dados
+**Coerência:** As estratégias são bem definidas, mas podem ser mais detalhadas. Ajuste sugerido: Especificar os métodos de coleta e análise de dados, incluindo ferramentas ou softwares a serem utilizados.
+
+**Limitações:** Não há uma discussão sobre a validade e confiabilidade dos métodos de análise. Recomendação: Especificar os métodos de análise e garantir a validade dos resultados.
+
+**Riscos:** Não há uma discussão sobre possíveis riscos relacionados à coleta e análise de dados. Recomendação: Identificar riscos potenciais, como problemas de confidencialidade dos dados.
+
+**Inconsistências:** Ajuste sugerido: Correlacionar as estratégias de coleta e análise com os objetivos específicos, garantindo que ambos estejam alinhados.
+
+#### 5. Riscos, Limitações e Questões Éticas
+**Coerência:** A seção está bem estruturada, mas pode ser mais detalhada. Ajuste sugerido: Explicar cada risco, limitação e questão ética de forma mais detalhada, incluindo estratégias de mitigação.
+
+**Limitações:** Não há uma discussão sobre possíveis limitações de recursos. Recomendação: Identificar limitações de recursos e estratégias para superá-las.
+
+**Riscos:** Não há uma discussão sobre possíveis riscos relacionados à ética. Recomendação: Identificar riscos potenciais, como questões de privacidade, e discutir estratégias de mitigação.
+
+**Inconsistências:** Ajuste sugerido: Correlacionar os riscos, limitações e questões éticas com os objetivos e metodologia, garantindo que todos estejam alinhados.
+
+#### 6. Resultados Esperados e Contribuições da Pesquisa
+**Coerência:** Os resultados esperados e as contribuições são bem definidos, mas podem ser mais detalhados. Ajuste sugerido: Especificar os resultados esperados em termos quantitativos ou qualitativos e discutir as contribuições para a comunidade acadêmica e prática.
+
+**Limitações:** Não há uma discussão sobre a aplicabilidade prática dos resultados. Recomendação: Discutir como os resultados podem ser aplicados na prática.
+
+**Riscos:** Não há uma discussão sobre possíveis riscos relacionados aos resultados. Recomendação: Identificar riscos potenciais, como resistência à implementação dos resultados.
+
+**Inconsistências:** Ajuste sugerido: Correlacionar os resultados esperados e as contribuições com os objetivos e metodologia, garantindo que todos estejam alinhados.
+
+### Conclusão
+A proposta de pesquisa apresenta um bom esboço, mas requer ajustes para garantir maior coerência, detalhamento e alinhamento entre os diferentes componentes. Recomenda-se que os objetivos sejam mais específicos, as metodologias mais detalhadas, e que sejam identificados e mitigados riscos, limitações e questões éticas. A proposta deve ser revisada e ajustada para garantir sua viabilidade em um período de seis meses, considerando recursos limitados.
+
+### Recomendações
+1. **Definir Objetivos Mais Específicos:** Especificar métricas e indicadores para cada objetivo.
+2. **Detalhar a Metodologia:** Especificar critérios de seleção de participantes, amostra, e procedimentos de coleta e análise de dados.
+3. **Identificar e Mitigar Riscos:** Discutir possíveis riscos, limitações e questões éticas.
+4. **Correlacionar Componentes:** Garantir que os objetivos, metodologia e resultados esperados estejam alinhados.
+5. **Aplicabilidade Prática:** Discutir como os resultados podem ser aplicados na prática.
+
+Essas correções e ajustes garantirão que a proposta seja mais robusta e viável para a realização da pesquisa.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Proposta de Pesquisa
+
+#### Introdução
+A proposta de pesquisa tem como objetivo analisar o impacto das ferramentas de IA generativa na aprendizagem de programação em estudantes de graduação. Este documento detalha a metodologia e estratégias de coleta e análise de dados, bem como discute os riscos, limitações e questões éticas.
+
+#### Problema de Pesquisa e Justificativa
+O problema de pesquisa está bem definido, mas pode ser fortalecido com a identificação de gaps específicos na literatura. Ajuste sugerido: Incluir um breve resumo dos principais gaps identificados na literatura, para fortalecer a justificativa.
+
+**Objetivos Gerais e Específicos**
+- **Objetivo Geral:** Analisar o impacto das ferramentas de IA generativa na aprendizagem de programação em estudantes de graduação.
+- **Objetivos Específicos:**
+  1. Identificar a frequência de uso das ferramentas de IA generativa.
+  2. Analisar os benefícios percebidos pelos estudantes.
+  3. Identificar os desafios enfrentados pelos estudantes ao usar essas ferramentas.
+  4. Avaliar a eficácia das ferramentas em auxiliar no aprendizado de programação.
+
+**Metodologia**
+- **Coerência:** A metodologia é bem definida, mas pode ser mais detalhada. Ajuste sugerido: Especificar os critérios de seleção dos participantes, a amostra a ser usada e os procedimentos de coleta de dados.
+
+**Estratégias de Coleta e Análise de Dados**
+- **Coerência:** As estratégias são bem definidas, mas podem ser mais detalhadas. Ajuste sugerido: Especificar os métodos de coleta e análise de dados, incluindo ferramentas ou softwares a serem utilizados.
+
+**Riscos, Limitações e Questões Éticas**
+- **Coerência:** A seção está bem estruturada, mas pode ser mais detalhada. Ajuste sugerido: Explicar cada risco, limitação e questão ética de forma mais detalhada, incluindo estratégias de mitigação.
+
+**Resultados Esperados e Contribuições da Pesquisa**
+- **Coerência:** Os resultados esperados e as contribuições são bem definidos, mas podem ser mais detalhados. Ajuste sugerido: Especificar os resultados esperados em termos quantitativos ou qualitativos e discutir as contribuições para a comunidade acadêmica e prática.
+
+#### Detalhamento da Metodologia
+
+1. **Seleção de Participantes**
+   - **Critérios de Seleção:** Estudantes de graduação em cursos de programação, com uma média de 2 anos de experiência em programação.
+   - **Amostra:** 20-30 estudantes de graduação em cursos de programação.
+
+2. **Coleta de Dados**
+   - **Questionários:** 20-30 estudantes participarão de sessões de coleta de dados, respondendo a questionários online.
+   - **Entrevistas:** 10-15 estudantes participarão de entrevistas individuais.
+   - **Aulas Práticas:** Observação de sessões de programação em aulas práticas.
+
+3. **Análise de Dados**
+   - **Análise Quantitativa:** Utilizar softwares de análise estatística (por exemplo, SPSS, R) para analisar os dados coletados através dos questionários.
+   - **Análise Qualitativa:** Codificar e categorizar as respostas das entrevistas e observações.
+   - **Análise de Conteúdo:** Utilizar técnicas de análise de conteúdo para codificar e categorizar os dados qualitativos.
+
+#### Estratégias de Análise de Dados
+
+1. **Análise Quantitativa**
+   - **Método:** Utilizar softwares de análise estatística (por exemplo, SPSS, R) para analisar os dados coletados através dos questionários.
+   - **Objetivo:** Identificar padrões e correlações entre a frequência de uso, benefícios percebidos e desafios enfrentados.
+   - **Tempo estimado:** 2 semanas
+   - **Participantes:** Estudantes de graduação em cursos de programação.
+
+2. **Análise Qualitativa**
+   - **Método:** Codificar e categorizar as respostas das entrevistas e observações.
+   - **Objetivo:** Extrair insights sobre as experiências e opiniões dos estudantes.
+   - **Tempo estimado:** 2 semanas
+   - **Participantes:** Estudantes de graduação em cursos de programação.
+
+3. **Análise de Conteúdo**
+   - **Método:** Utilizar técnicas de análise de conteúdo para codificar e categorizar os dados qualitativos.
+   - **Objetivo:** Identificar temas recorrentes e insights valiosos.
+   - **Tempo estimado:** 2 semanas
+   - **Participantes:** Estudantes de graduação em cursos de programação.
+
+#### Considerações Finais
+As estratégias de coleta e análise de dados propostas visam garantir uma abordagem abrangente e robusta, permitindo uma compreensão detalhada do impacto das ferramentas de IA generativa na aprendizagem de programação. Essas estratégias foram projetadas para serem viáveis em um período de seis meses, considerando os recursos limitados disponíveis.
+
+### Conclusão
+A proposta de pesquisa apresenta um bom esboço, mas requer ajustes para garantir maior coerência, detalhamento e alinhamento entre os diferentes componentes. Recomenda-se que os objetivos sejam mais específicos, as metodologias mais detalhadas, e que sejam identificados e mitigados riscos, limitações e questões éticas. A proposta deve ser revisada e ajustada para garantir sua viabilidade em um período de seis meses, considerando recursos limitados.
+
+### Recomendações
+1. **Definir Objetivos Mais Específicos:** Especificar métricas e indicadores para cada objetivo.
+2. **Detalhar a Metodologia:** Especificar critérios de seleção de participantes, amostra, e procedimentos de coleta e análise de dados.
+3. **Identificar e Mitigar Riscos:** Discutir possíveis riscos, limitações e questões éticas.
+4. **Correlacionar Componentes:** Garantir que os objetivos, metodologia e resultados esperados estejam alinhados.
+5. **Aplicabilidade Prática:** Discutir como os resultados podem ser aplicados na prática.
+
+Essas correções e ajustes garantirão que a proposta seja mais robusta e viável para a realização da pesquisa.

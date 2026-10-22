@@ -21,6 +21,7 @@ class AgentePesquisador:
             "e incertezas identificadas. "
             "Sua contribuição deve auxiliar os demais agentes na construção "
             "de uma solução fundamentada."
+            "A reposta deve ser em português brasileiro."
         )
 
     def invoke(self, mensagem):

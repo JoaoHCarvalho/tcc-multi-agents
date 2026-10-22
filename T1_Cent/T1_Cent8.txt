@@ -1,0 +1,504 @@
+==============================
+PLANEJAMENTO DO COORDENADOR
+==============================
+### Planejamento da Tarefa
+
+Para organizar e distribuir o trabalho de forma eficiente, vamos decompor a tarefa em etapas menores, definindo objetivos claros para cada atividade. Vamos criar uma estrutura para cada papel envolvido: pesquisador, analista e avaliador.
+
+### Etapas e Objetivos
+
+1. **Definição do Problema de Pesquisa e Justificativa**
+   - **Responsável:** Pesquisador
+   - **Objetivo:** Identificar e definir claramente o problema de pesquisa e a justificativa para a investigação.
+   - **Etapas:**
+     1.1. Revisar a literatura existente sobre o uso de IA generativa na aprendizagem de programação.
+     1.2. Identificar lacunas na pesquisa existente.
+     1.3. Formular o problema de pesquisa e a justificativa.
+
+2. **Elaboração dos Objetivos Gerais e Específicos**
+   - **Responsável:** Pesquisador
+   - **Objetivo:** Especificar os objetivos gerais e específicos da pesquisa.
+   - **Etapas:**
+     2.1. Esboçar o objetivo geral.
+     2.2. Desenvolver três objetivos específicos.
+     2.3. Verificar a coerência entre os objetivos gerais e específicos.
+
+3. **Elaboração da Metodologia**
+   - **Responsável:** Pesquisador
+   - **Objetivo:** Desenvolver a metodologia da pesquisa, incluindo abordagem, participantes e procedimentos.
+   - **Etapas:**
+     3.1. Escolher a abordagem metodológica (qualitativa, quantitativa ou mista).
+     3.2. Definir os participantes da pesquisa (alunos, professores, etc.).
+     3.3. Especificar os procedimentos de coleta e análise de dados.
+
+4. **Estratégias de Coleta e Análise de Dados**
+   - **Responsável:** Analista
+   - **Objetivo:** Desenvolver estratégias para a coleta e análise de dados.
+   - **Etapas:**
+     4.1. Escolher os métodos de coleta de dados (inventários, entrevistas, observações, etc.).
+     4.2. Desenvolver a matriz de análise de dados.
+     4.3. Especificar os softwares ou ferramentas a serem utilizados.
+
+5. **Identificação de Riscos, Limitações e Questões Éticas**
+   - **Responsável:** Pesquisador e Analista
+   - **Objetivo:** Identificar e mitigar riscos, limitações e questões éticas.
+   - **Etapas:**
+     5.1. Identificar possíveis riscos e limitações.
+     5.2. Desenvolver estratégias para mitigar esses riscos.
+     5.3. Identificar questões éticas e garantir conformidade com as normas de pesquisa.
+
+6. **Elaboração dos Resultados Esperados e Contribuições da Pesquisa**
+   - **Responsável:** Pesquisador
+   - **Objetivo:** Especificar os resultados esperados e as contribuições da pesquisa.
+   - **Etapas:**
+     6.1. Esboçar os resultados esperados.
+     6.2. Identificar as contribuições potenciais da pesquisa.
+     6.3. Verificar a coerência entre os resultados esperados e os objetivos da pesquisa.
+
+7. **Avaliação da Proposta**
+   - **Responsável:** Avaliador
+   - **Objetivo:** Avaliar a viabilidade da proposta de pesquisa.
+   - **Etapas:**
+     7.1. Avaliar a coerência entre os objetivos, metodologia e resultados esperados.
+     7.2. Verificar a viabilidade do projeto em um período de seis meses.
+     7.3. Identificar áreas de melhoria e recomendar ajustes.
+
+### Estrutura Final
+
+1. **Pesquisador:**
+   - **Responsabilidades:** Definir o problema de pesquisa e justificativa, objetivos gerais e específicos, metodologia, identificação de riscos, limitações e questões éticas, elaboração dos resultados esperados e contribuições da pesquisa.
+   - **Etapas:** 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.2, 3.3, 5.1, 5.2, 5.3, 6.1, 6.2, 6.3.
+
+2. **Analista:**
+   - **Responsabilidades:** Desenvolvimento de estratégias de coleta e análise de dados.
+   - **Etapas:** 4.1, 4.2, 4.3.
+
+3. **Avaliador:**
+   - **Responsabilidades:** Avaliação da viabilidade e coerência da proposta.
+   - **Etapas:** 7.1, 7.2, 7.3.
+
+### Síntese
+
+Esta estrutura distribui as responsabilidades de forma clara, permitindo que cada membro do equipe se concentre em suas áreas de especialização. A proposta será revisada e aprimorada ao longo do processo, garantindo que todos estejam alinhados aos objetivos e metas estabelecidos.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Proposta de Pesquisa: Impacto do Uso de Ferramentas de Inteligência Artificial Generativa na Aprendizagem de Programação por Estudantes de Graduação
+
+---
+
+#### 1. Problema de Pesquisa e Justificativa
+
+**Problema de Pesquisa:**
+A crescente popularidade das ferramentas de inteligência artificial (IA) generativa tem potencial para transformar a forma como estudantes aprendem programação. No entanto, a literatura científica ainda é limitada em relação ao impacto dessas ferramentas na aprendizagem de programação. É necessário investigar como essas ferramentas podem auxiliar ou dificultar o aprendizado de programação, bem como identificar os fatores que influenciam seu uso.
+
+**Justificativa:**
+A pesquisa visa preencher essa lacuna na literatura, fornecendo insights valiosos para educadores, desenvolvedores de currículos e profissionais de tecnologia. Além disso, os resultados podem auxiliar na melhoria do ensino de programação, contribuindo para a formação de profissionais mais preparados no campo da tecnologia.
+
+---
+
+#### 2. Objetivos Gerais e Específicos
+
+**Objetivo Geral:**
+Investigar o impacto do uso de ferramentas de IA generativa na aprendizagem de programação por estudantes de graduação.
+
+**Objetivos Específicos:**
+1. Analisar como as ferramentas de IA generativa afetam o processo de aprendizagem de programação.
+2. Identificar os fatores que influenciam a eficácia do uso dessas ferramentas.
+3. Avaliar a percepção dos estudantes e professores sobre o uso de ferramentas de IA generativa na aprendizagem de programação.
+
+---
+
+#### 3. Metodologia
+
+**Abordagem:**
+A pesquisa será realizada usando uma abordagem mista, combinando métodos quantitativos e qualitativos.
+
+**Participantes:**
+- Estudantes de graduação em ciência da computação e áreas afins.
+- Professores de programação.
+- Desenvolvedores de ferramentas de IA generativa.
+
+**Procedimentos:**
+1. **Seleção de Participantes:** Recrutamento de estudantes e professores através de anúncios na universidade e redes sociais.
+2. **Coleta de Dados:**
+   - **Quantitativos:** Distribuição de questionários online sobre a experiência e percepção dos participantes.
+   - **Qualitativos:** Realização de entrevistas semi-estruturadas com professores e estudantes.
+3. **Análise de Dados:**
+   - **Quantitativos:** Análise descritiva e inferencial dos dados coletados.
+   - **Qualitativos:** Codificação e análise de conteúdo das entrevistas.
+
+---
+
+#### 4. Estratégias de Coleta e Análise de Dados
+
+**Estratégias de Coleta de Dados:**
+- **Questionários:** Desenvolvimento de um questionário online com perguntas sobre a experiência com ferramentas de IA generativa, percepções sobre seu impacto e dificuldades enfrentadas.
+- **Entrevistas:** Realização de entrevistas semi-estruturadas com professores e estudantes para explorar suas experiências e percepções em profundidade.
+
+**Estratégias de Análise de Dados:**
+- **Quantitativos:** Uso de softwares de análise estatística (como SPSS) para análise descritiva e inferencial.
+- **Qualitativos:** Codificação e análise de conteúdo das entrevistas usando softwares como NVivo.
+
+---
+
+#### 5. Riscos, Limitações e Questões Éticas
+
+**Riscos:**
+- **Recrutamento Limitado:** Pode haver baixa adesão dos participantes.
+- **Dificuldade em Coleta de Dados:** Problemas técnicos na coleta de dados online.
+
+**Limitações:**
+- **Amostra Limitada:** A amostra pode não ser representativa da população total.
+- **Variação Individual:** Diferenças individuais podem influenciar os resultados.
+
+**Questões Éticas:**
+- **Confidencialidade:** Garantir a confidencialidade dos dados coletados.
+- **Consentimento:** Obtendo consentimento informado dos participantes.
+- **Transparência:** Manter transparência na coleta e análise dos dados.
+
+---
+
+#### 6. Resultados Esperados e Contribuições da Pesquisa
+
+**Resultados Esperados:**
+- **Impacto na Aprendizagem:** Identificar se as ferramentas de IA generativa têm um impacto positivo ou negativo na aprendizagem de programação.
+- **Fatores Influenciadores:** Identificar os fatores que influenciam a eficácia do uso dessas ferramentas.
+- **Percepção dos Participantes:** Compreender as percepções dos estudantes e professores sobre o uso de ferramentas de IA generativa.
+
+**Contribuições da Pesquisa:**
+- **Aprendizado de Programação:** Contribuir para a melhoria do ensino de programação.
+- **Desenvolvimento de Ferramentas:** Auxiliar no desenvolvimento de ferramentas mais eficazes.
+- **Políticas Educacionais:** Apoiar a criação de políticas educacionais que integrem a IA na aprendizagem.
+
+---
+
+### Conclusão
+
+Esta proposta de pesquisa visa fornecer insights valiosos sobre o impacto das ferramentas de IA generativa na aprendizagem de programação. A metodologia mista, combinando abordagens quantitativas e qualitativas, permitirá uma análise abrangente dos dados coletados. A proposta é viável em um período de seis meses, considerando recursos limitados, e as etapas propostas asseguram a coerência entre os objetivos, metodologia e resultados esperados.
+
+---
+
+**Responsável:** Pesquisador
+
+**Etapas:**
+- 1.1, 1.2, 1.3, 2.1, 2.2, 2.3, 3.1, 3.2, 3.3, 4.1, 4.2, 4.3, 5.1, 5.2, 5.3, 6.1, 6.2, 6.3.
+
+---
+
+**Data:** [Insira a data atual]
+
+---
+
+**Assinatura:** [Insira a assinatura do pesquisador]
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Estratégias de Coleta e Análise de Dados
+
+#### Escolha dos Métodos de Coleta de Dados
+
+**Responsável:** Analista
+
+**Etapas:**
+
+1. **Escolha dos Métodos de Coleta de Dados:**
+   - **Inventários:** Utilizar questionários estruturados para coletar dados quantitativos sobre a experiência dos alunos com ferramentas de IA generativa.
+   - **Entrevistas:** Realizar entrevistas semi-estruturadas com professores e alunos para coletar dados qualitativos sobre a percepção e a experiência com a ferramenta.
+   - **Observações:** Observar sessões de aula onde a ferramenta de IA generativa é usada para documentar o comportamento e a interação dos alunos.
+
+2. **Desenvolvimento da Matriz de Análise de Dados:**
+   - **Análise Quantitativa:** Utilizar softwares de análise estatística (como SPSS ou R) para analisar os dados coletados através dos questionários.
+   - **Análise Qualitativa:** Utilizar técnicas de análise de conteúdo para categorizar e interpretar os dados coletados através das entrevistas e observações.
+
+3. **Especificação dos Softwares ou Ferramentas a Serem Utilizados:**
+   - **Questionários:** Desenvolver questionários em plataformas como Google Forms ou SurveyMonkey.
+   - **Entrevistas:** Realizar entrevistas via Zoom ou aplicativos de vídeo conferência.
+   - **Observações:** Utilizar ferramentas de gravação de vídeo ou software de análise de vídeo para documentar as sessões de aula.
+
+### Estratégias de Coleta e Análise de Dados
+
+#### Escolha dos Métodos de Coleta de Dados
+
+1. **Questionários:**
+   - **Objetivo:** Coletar dados quantitativos sobre a experiência dos alunos com ferramentas de IA generativa.
+   - **Etapas:**
+     - **Desenvolvimento:** Criar questionários com questões abrangendo o uso frequente, a facilidade de uso, a percepção da eficácia e a satisfação geral com a ferramenta.
+     - **Distribuição:** Distribuir questionários online aos alunos após a conclusão do curso.
+     - **Coleta:** Coletar respostas dos alunos durante um período de 2 semanas.
+
+2. **Entrevistas:**
+   - **Objetivo:** Coletar dados qualitativos sobre a percepção e a experiência com a ferramenta.
+   - **Etapas:**
+     - **Seleção:** Escolher 10 professores e 20 alunos para participar das entrevistas.
+     - **Preparação:** Preparar guias de entrevista com perguntas direcionadas.
+     - **Realização:** Realizar entrevistas semiestruturadas com os professores e alunos durante um período de 1 mês.
+     - **Gravação:** Gravar as entrevistas para análise posterior.
+
+3. **Observações:**
+   - **Objetivo:** Documentar o comportamento e a interação dos alunos durante a utilização da ferramenta.
+   - **Etapas:**
+     - **Seleção:** Escolher 3 sessões de aula onde a ferramenta de IA generativa será usada.
+     - **Gravação:** Gravar as sessões de aula usando câmeras ou aplicativos de gravação de vídeo.
+     - **Análise:** Analisar as gravações para identificar padrões e comportamentos.
+
+### Estratégias de Coleta e Análise de Dados
+
+#### Desenvolvimento da Matriz de Análise de Dados
+
+1. **Análise Quantitativa:**
+   - **Etapas:**
+     - **Importação dos Dados:** Importar as respostas dos questionários para o software de análise estatística.
+     - **Análise Exploratória:** Realizar análises exploratórias para identificar padrões e correlações.
+     - **Testes Estatísticos:** Aplicar testes estatísticos (como t-testes ou ANOVA) para verificar se existem diferenças significativas entre as respostas.
+
+2. **Análise Qualitativa:**
+   - **Etapas:**
+     - **Categorização:** Categorizar as respostas das entrevistas e observações.
+     - **Codificação:** Codificar as categorias para facilitar a análise.
+     - **Interpretação:** Interpretar as categorias e codificações para extrair insights significativos.
+
+### Estratégias de Coleta e Análise de Dados
+
+#### Especificação dos Softwares ou Ferramentas a Serem Utilizados
+
+1. **Questionários:**
+   - **Google Forms:** Plataforma para criar e distribuir questionários.
+   - **SurveyMonkey:** Plataforma para análise e visualização de dados.
+
+2. **Entrevistas:**
+   - **Zoom:** Plataforma para realização de entrevistas via vídeo.
+   - **OBS Studio:** Ferramenta de gravação de vídeo para documentar as sessões de aula.
+
+3. **Observações:**
+   - **Zoom:** Plataforma para gravação de sessões de aula.
+   - **Cameras de Aula:** Equipamentos para gravação de sessões de aula.
+
+### Conclusão
+
+As estratégias de coleta e análise de dados foram desenvolvidas com foco em garantir uma coleta eficiente de dados e uma análise robusta. As ferramentas escolhidas são adequadas para o período de seis meses e consideram recursos limitados. A próxima etapa será a elaboração da metodologia completa, incluindo detalhes sobre a abordagem, participantes e procedimentos.
+
+---
+
+**Responsável:** Analista
+
+**Etapas Concluídas:**
+- Escolha dos métodos de coleta de dados.
+- Desenvolvimento da matriz de análise de dados.
+- Especificação dos softwares ou ferramentas a serem utilizados.
+
+**Etapas Próximas:**
+- Elaboração da metodologia completa, incluindo detalhes sobre a abordagem, participantes e procedimentos.
+
+**Observação:** A proposta será revisada pelo Coordenador Central para garantir a coerência entre os objetivos, metodologia e resultados esperados.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Avaliação da Proposta de Pesquisa
+
+#### Coerência entre Objetivos, Metodologia e Resultados Esperados
+
+1. **Objetivos Gerais e Específicos:**
+   - **Objetivo Geral:** Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação.
+   - **Objetivos Específicos:**
+     1. Analisar a eficácia das ferramentas de IA generativa em auxiliar a aprendizagem de programação.
+     2. Avaliar a percepção dos estudantes sobre a utilidade dessas ferramentas.
+     3. Identificar os desafios enfrentados pelos estudantes ao usar essas ferramentas.
+
+2. **Metodologia:**
+   - **Abordagem:** Mista (qualitativa e quantitativa).
+   - **Participantes:** Estudantes de graduação e professores.
+   - **Procedimentos:** Coleta de dados através de questionários e entrevistas, seguida de análise de dados quantitativos e qualitativos.
+
+3. **Resultados Esperados:**
+   - **Resultados Quantitativos:** Dados estatísticos sobre a eficácia das ferramentas.
+   - **Resultados Qualitativos:** Comentários e feedbacks dos estudantes e professores.
+
+#### Limitações e Riscos
+
+1. **Limitações:**
+   - **Recursos Limitados:** O período de seis meses pode ser insuficiente para coletar e analisar uma amostra significativa de dados.
+   - **Participação dos Participantes:** As respostas podem ser limitadas devido à disponibilidade de tempo dos estudantes e professores.
+   - **Validade dos Dados:** A qualidade dos dados pode ser afetada se os participantes não compreenderem completamente as perguntas.
+
+2. **Riscos:**
+   - **Baixa Adesão:** A baixa adesão dos participantes pode comprometer a validade dos resultados.
+   - **Dificuldade na Análise:** A mistura de métodos de coleta de dados pode tornar a análise mais complexa.
+
+#### Questões Éticas
+
+- **Consentimento:** É necessário garantir que todos os participantes assintam explicitamente à participação no estudo.
+- **Confidencialidade:** As respostas devem ser tratadas com confidencialidade para proteger a privacidade dos participantes.
+- **Transparência:** Os métodos de coleta e análise de dados devem ser transparentes e documentados.
+
+#### Críticas e Recomendações
+
+1. **Aprofundamento da Literatura:**
+   - **Recomendação:** A revisão da literatura deve ser mais aprofundada para identificar estudos semelhantes e lacunas específicas.
+   - **Justificativa:** Isso ajudará a formular objetivos mais precisos e a identificar métodos de coleta de dados mais adequados.
+
+2. **Amostragem:**
+   - **Recomendação:** A amostragem deve ser mais estruturada para garantir uma representatividade adequada dos estudantes e professores.
+   - **Justificativa:** Uma amostragem mais robusta pode fornecer resultados mais generalizáveis.
+
+3. **Tempo de Coleta de Dados:**
+   - **Recomendação:** Considerar a possibilidade de estender o período de coleta de dados para garantir uma amostra mais significativa.
+   - **Justificativa:** Isso pode melhorar a qualidade e a representatividade dos dados coletados.
+
+4. **Análise de Dados:**
+   - **Recomendação:** Desenvolver um plano de análise de dados mais detalhado, incluindo a utilização de softwares específicos para análise qualitativa e quantitativa.
+   - **Justificativa:** Isso garantirá uma análise mais robusta e precisa dos dados coletados.
+
+### Conclusão
+
+A proposta de pesquisa apresentada é viável, mas requer ajustes e aprofundamento em alguns aspectos. A revisão da literatura, a amostragem e o plano de análise de dados devem ser aprimorados para garantir a qualidade e a validade dos resultados esperados. Recomenda-se que esses aspectos sejam revisados e ajustados antes da implementação do projeto.
+
+---
+
+**Observações:**
+- **Coerência:** A proposta apresenta objetivos claros e uma metodologia adequada, mas precisa de aprofundamento e ajustes.
+- **Limitações:** As limitações e riscos foram identificados, mas ações específicas para mitigá-los ainda precisam ser definidas.
+- **Contribuição:** A proposta oferece um bom ponto de partida, mas requer aprofundamento e ajustes para ser viável em um período de seis meses.
+
+**Recomendações:** A proposta deve ser revisada e aprimorada, considerando as sugestões apresentadas, para garantir a coherência entre os objetivos, metodologia e resultados esperados.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Proposta de Pesquisa: Impacto das Ferramentas de Inteligência Artificial Generativa na Aprendizagem de Programação
+
+#### Introdução
+
+A proposta de pesquisa visa investigar o impacto do uso de ferramentas de inteligência artificial (IA) generativa na aprendizagem de programação por estudantes de graduação. O objetivo geral é analisar a eficácia dessas ferramentas em auxiliar a aprendizagem de programação, bem como avaliar a percepção dos estudantes e professores sobre a utilidade dessas ferramentas. Este documento detalha as estratégias de coleta e análise de dados, as metodologias a serem utilizadas e as considerações éticas.
+
+#### Estratégias de Coleta e Análise de Dados
+
+**Etapas de Coleta de Dados:**
+
+1. **Questionários:**
+   - **Objetivo:** Coletar dados quantitativos sobre a eficácia das ferramentas de IA generativa.
+   - **Etapas:**
+     - **Seleção:** Escolher 10 professores e 20 alunos para participar dos questionários.
+     - **Preparação:** Preparar questionários com perguntas direcionadas.
+     - **Realização:** Distribuir questionários online durante um período de 1 mês.
+     - **Análise:** Importar respostas para software de análise estatística e realizar análises exploratórias e testes estatísticos.
+
+2. **Entrevistas:**
+   - **Objetivo:** Coletar dados qualitativos sobre a percepção e a experiência com a ferramenta.
+   - **Etapas:**
+     - **Seleção:** Escolher 10 professores e 20 alunos para participar das entrevistas.
+     - **Preparação:** Preparar guias de entrevista com perguntas direcionadas.
+     - **Realização:** Realizar entrevistas semiestruturadas com os professores e alunos durante um período de 1 mês.
+     - **Gravação:** Gravar as entrevistas para análise posterior.
+
+3. **Observações:**
+   - **Objetivo:** Documentar o comportamento e a interação dos alunos durante a utilização da ferramenta.
+   - **Etapas:**
+     - **Seleção:** Escolher 3 sessões de aula onde a ferramenta de IA generativa será usada.
+     - **Gravação:** Gravar as sessões de aula usando câmeras ou aplicativos de gravação de vídeo.
+     - **Análise:** Analisar as gravações para identificar padrões e comportamentos.
+
+**Etapas de Análise de Dados:**
+
+1. **Análise Quantitativa:**
+   - **Etapas:**
+     - **Importação dos Dados:** Importar as respostas dos questionários para o software de análise estatística.
+     - **Análise Exploratória:** Realizar análises exploratórias para identificar padrões e correlações.
+     - **Testes Estatísticos:** Aplicar testes estatísticos (como t-testes ou ANOVA) para verificar se existem diferenças significativas entre as respostas.
+
+2. **Análise Qualitativa:**
+   - **Etapas:**
+     - **Categorização:** Categorizar as respostas das entrevistas e observações.
+     - **Codificação:** Codificar as categorias para facilitar a análise.
+     - **Interpretação:** Interpretar as categorias e codificações para extrair insights significativos.
+
+**Ferramentas a Serem Utilizadas:**
+
+1. **Questionários:**
+   - **Google Forms:** Plataforma para criar e distribuir questionários.
+   - **SurveyMonkey:** Plataforma para análise e visualização de dados.
+
+2. **Entrevistas:**
+   - **Zoom:** Plataforma para realização de entrevistas via vídeo.
+   - **OBS Studio:** Ferramenta de gravação de vídeo para documentar as sessões de aula.
+
+3. **Observações:**
+   - **Zoom:** Plataforma para gravação de sessões de aula.
+   - **Câmeras de Aula:** Equipamentos para gravação de sessões de aula.
+
+### Estratégias de Coleta e Análise de Dados
+
+#### Especificação dos Softwares ou Ferramentas a Serem Utilizados
+
+1. **Questionários:**
+   - **Google Forms:** Plataforma para criar e distribuir questionários.
+   - **SurveyMonkey:** Plataforma para análise e visualização de dados.
+
+2. **Entrevistas:**
+   - **Zoom:** Plataforma para realização de entrevistas via vídeo.
+   - **OBS Studio:** Ferramenta de gravação de vídeo para documentar as sessões de aula.
+
+3. **Observações:**
+   - **Zoom:** Plataforma para gravação de sessões de aula.
+   - **Câmeras de Aula:** Equipamentos para gravação de sessões de aula.
+
+### Conclusão
+
+As estratégias de coleta e análise de dados foram desenvolvidas com foco em garantir uma coleta eficiente de dados e uma análise robusta. As ferramentas escolhidas são adequadas para o período de seis meses e consideram recursos limitados. A próxima etapa será a elaboração da metodologia completa, incluindo detalhes sobre a abordagem, participantes e procedimentos.
+
+### Avaliação da Proposta de Pesquisa
+
+#### Coerência entre Objetivos, Metodologia e Resultados Esperados
+
+1. **Objetivos Gerais e Específicos:**
+   - **Objetivo Geral:** Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação.
+   - **Objetivos Específicos:**
+     1. Analisar a eficácia das ferramentas de IA generativa em auxiliar a aprendizagem de programação.
+     2. Avaliar a percepção dos estudantes sobre a utilidade dessas ferramentas.
+     3. Identificar os desafios enfrentados pelos estudantes ao usar essas ferramentas.
+
+2. **Metodologia:**
+   - **Abordagem:** Mista (qualitativa e quantitativa).
+   - **Participantes:** Estudantes de graduação e professores.
+   - **Procedimentos:** Coleta de dados através de questionários e entrevistas, seguida de análise de dados quantitativos e qualitativos.
+
+3. **Resultados Esperados:**
+   - **Resultados Quantitativos:** Dados estatísticos sobre a eficácia das ferramentas.
+   - **Resultados Qualitativos:** Comentários e feedbacks dos estudantes e professores.
+
+#### Limitações e Riscos
+
+1. **Limitações:**
+   - **Recursos Limitados:** O período de seis meses pode ser insuficiente para coletar e analisar uma amostra significativa de dados.
+   - **Participação dos Participantes:** As respostas podem ser limitadas devido à disponibilidade de tempo dos estudantes e professores.
+   - **Validade dos Dados:** A qualidade dos dados pode ser afetada se os participantes não compreenderem completamente as perguntas.
+
+2. **Riscos:**
+   - **Baixa Adesão:** A baixa adesão dos participantes pode comprometer a validade dos resultados.
+   - **Dificuldade na Análise:** A mistura de métodos de coleta de dados pode tornar a análise mais complexa.
+
+#### Questões Éticas
+
+- **Consentimento:** É necessário garantir que todos os participantes assintam explicitamente à participação no estudo.
+- **Confidencialidade:** As respostas devem ser tratadas com confidencialidade para proteger a privacidade dos participantes.
+- **Transparência:** Os métodos de coleta e análise de dados devem ser transparentes e documentados.
+
+#### Críticas e Recomendações
+
+1. **Aprofundamento da Literatura:**
+   - **Recomendação:** A revisão da literatura deve ser mais aprofundada para identificar estudos semelhantes e lacunas específicas.
+   - **Justificativa:** Isso ajudará a formular objetivos mais precisos e a identificar métodos de coleta de dados mais adequados.
+
+2. **Amostragem:**
+   - **Recomendação:** A amostragem deve ser mais estruturada para garantir uma representatividade adequada dos estudantes e professores.
+   - **Justificativa:** Uma amostragem mais robusta pode fornecer resultados mais generalizáveis.
+
+3. **Tempo de Coleta de Dados:**
+   - **Recomendação:** Considerar a possibilidade de estender o período de coleta de dados para garantir uma amostra mais significativa.
+   - **Justificativa:** Isso pode melhorar a qualidade e a representatividade dos dados coletados.
+
+4. **Análise de Dados:**
+   - **Recomendação:** Desenvolver um plano

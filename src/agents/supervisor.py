@@ -25,6 +25,7 @@ class AgenteSupervisor:
             "Consolide as contribuições em uma resposta clara e estruturada, "
             "preservando as informações relevantes e sinalizando "
             "eventuais limitações."
+            "A reposta deve ser em português brasileiro."
         )
 
     def invoke(self, mensagem):

@@ -1,0 +1,461 @@
+==============================
+PLANEJAMENTO DO COORDENADOR
+==============================
+### Planejamento da Tarefa
+
+Para organizar e distribuir o trabalho de forma eficiente, vamos decompor a tarefa em etapas menores e definir objetivos claros para cada atividade. Vamos considerar os papéis específicos de:
+
+1. **Pesquisador**
+2. **Analista**
+3. **Avaliador**
+
+### Etapas e Objetivos
+
+1. **Definição do Problema e Justificativa (Pesquisador)**
+   - **Objetivo**: Identificar e definir o problema de pesquisa e justificá-lo.
+   - **Tarefa**: O pesquisador deve identificar as principais questões relacionadas ao uso de IA generativa na aprendizagem de programação e justificar a relevância do estudo.
+   - **Tempo**: 1 semana
+
+2. **Elaboração dos Objetivos Gerais e Específicos (Pesquisador)**
+   - **Objetivo**: Definir os objetivos gerais e específicos da pesquisa.
+   - **Tarefa**: O pesquisador deve definir o objetivo geral e três objetivos específicos, alinhados com a justificativa.
+   - **Tempo**: 1 semana
+
+3. **Elaboração da Metodologia (Pesquisador)**
+   - **Objetivo**: Desenvolver a metodologia da pesquisa.
+   - **Tarefa**: O pesquisador deve definir a abordagem, identificar os participantes e detalhar os procedimentos.
+   - **Tempo**: 2 semanas
+
+4. **Estratégias de Coleta e Análise de Dados (Analista)**
+   - **Objetivo**: Desenvolver estratégias para coletar e analisar os dados.
+   - **Tarefa**: O analista deve propor métodos de coleta de dados (por exemplo, questionários, entrevistas, observações) e estratégias de análise (por exemplo, análise quantitativa, análise qualitativa).
+   - **Tempo**: 2 semanas
+
+5. **Identificação de Riscos, Limitações e Questões Éticas (Pesquisador)**
+   - **Objetivo**: Identificar e discutir os riscos, limitações e questões éticas associadas à pesquisa.
+   - **Tarefa**: O pesquisador deve listar os riscos, limitações e questões éticas, e propor estratégias para mitigá-los.
+   - **Tempo**: 1 semana
+
+6. **Elaboração dos Resultados Esperados e Contribuições da Pesquisa (Pesquisador)**
+   - **Objetivo**: Definir os resultados esperados e as contribuições da pesquisa.
+   - **Tarefa**: O pesquisador deve definir os resultados esperados e as contribuições potenciais da pesquisa.
+   - **Tempo**: 1 semana
+
+7. **Revisão e Ajustes (Avaliador)**
+   - **Objetivo**: Revisar e ajustar a proposta de pesquisa.
+   - **Tarefa**: O avaliador deve revisar a proposta, verificar a coerência entre os objetivos, metodologia e resultados esperados, e sugerir ajustes se necessário.
+   - **Tempo**: 1 semana
+
+### Síntese Final
+
+- **Tempo Total**: 8 semanas
+- **Recursos**: Considerando recursos limitados, a proposta deve ser revisada e ajustada conforme necessário, garantindo a viabilidade em um período de 6 meses.
+
+### Coerência entre Objetivos, Metodologia e Resultados Esperados
+
+- **Objetivos Gerais**: "Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação."
+- **Objetivos Específicos**:
+  1. Avaliar o impacto do uso de IA generativa no desempenho acadêmico dos estudantes.
+  2. Analisar a percepção dos estudantes sobre a utilidade das ferramentas de IA na aprendizagem de programação.
+  3. Identificar as barreiras e oportunidades no uso de IA generativa na aprendizagem de programação.
+
+- **Metodologia**: A pesquisa será conduzida por meio de questionários e entrevistas com estudantes de graduação, observações de aulas e análise de dados coletados.
+- **Resultados Esperados**: Dados quantitativos e qualitativos sobre o impacto da IA na aprendizagem de programação, percepções dos estudantes e identificação de barreiras e oportunidades.
+
+### Conclusão
+
+Esta estrutura permite uma distribuição clara das tarefas entre os envolvidos, garantindo que cada etapa seja completada dentro do prazo estabelecido e que a proposta de pesquisa seja viável e coerente.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Proposta de Pesquisa: Impacto do Uso de Ferramentas de Inteligência Artificial Generativa na Aprendizagem de Programação por Estudantes de Graduação
+
+---
+
+#### 1. Problema de Pesquisa e Justificativa
+
+**Problema de Pesquisa:**
+O uso de ferramentas de inteligência artificial (IA) generativa na aprendizagem de programação ainda é um campo em evolução. Embora a IA possa oferecer potenciais benefícios, como auxílio na resolução de problemas complexos e personalização do aprendizado, seu impacto na aprendizagem de programação por estudantes de graduação ainda não foi amplamente investigado.
+
+**Justificativa:**
+A pesquisa visa explorar como a integração de ferramentas de IA generativa pode afetar o desempenho acadêmico, a percepção dos estudantes e as barreiras enfrentadas durante o processo de aprendizagem de programação. Este estudo é crucial para entender melhor como a tecnologia pode ser utilizada de forma eficaz no ensino de programação, contribuindo para a melhoria do currículo e metodologias de ensino.
+
+---
+
+#### 2. Objetivos Geral e Específicos
+
+**Objetivo Geral:**
+Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação.
+
+**Objetivos Específicos:**
+1. Avaliar o impacto do uso de IA generativa no desempenho acadêmico dos estudantes.
+2. Analisar a percepção dos estudantes sobre a utilidade das ferramentas de IA na aprendizagem de programação.
+3. Identificar as barreiras e oportunidades no uso de IA generativa na aprendizagem de programação.
+
+---
+
+#### 3. Metodologia
+
+**Abordagem:**
+A pesquisa será conduzida por meio de uma abordagem mista, combinando métodos quantitativos e qualitativos.
+
+**Participantes:**
+- **Estudantes de Graduação em Ciência da Computação ou áreas afins.**
+- **Professores de programação.**
+- **Desenvolvedores de ferramentas de IA generativa.**
+
+**Procedimentos:**
+1. **Seleção de Participantes:**
+   - Recrutamento de estudantes e professores por meio de anúncios em plataformas acadêmicas e redes sociais.
+   - Seleção de desenvolvedores de ferramentas de IA generativa por meio de contatos profissionais.
+
+2. **Coleta de Dados:**
+   - **Questionários:**
+     - Para estudantes: Avaliar o desempenho acadêmico e percepção sobre a utilidade das ferramentas de IA.
+     - Para professores: Coletar informações sobre a utilização de ferramentas de IA no ensino de programação.
+   - **Entrevistas:**
+     - Com estudantes e professores para obter insights mais profundos sobre a experiência e percepção.
+   - **Observações:**
+     - Observar a interação dos estudantes com as ferramentas de IA durante aulas e laboratórios.
+
+3. **Análise de Dados:**
+   - **Análise Quantitativa:**
+     - Utilizar estatísticas descritivas e inferenciais para analisar os dados coletados por questionários.
+   - **Análise Qualitativa:**
+     - Codificação e categorização dos dados coletados por entrevistas e observações.
+
+---
+
+#### 4. Estratégias de Coleta e Análise de Dados
+
+**Estratégias de Coleta de Dados:**
+- **Questionários:**
+  - Desenvolver questionários estruturados com questões abertas e fechadas.
+  - Distribuir questionários online por meio de plataformas como Google Forms ou SurveyMonkey.
+- **Entrevistas:**
+  - Realizar entrevistas semi-estruturadas com perguntas direcionadas.
+  - Registrar as entrevistas e transcrever para análise.
+- **Observações:**
+  - Utilizar técnicas de observação participante e não-participante.
+  - Registrar observações em diários de campo.
+
+**Estratégias de Análise de Dados:**
+- **Análise Quantitativa:**
+  - Utilizar softwares como SPSS ou R para análise estatística.
+  - Realizar testes de hipótese e análise de correlação.
+- **Análise Qualitativa:**
+  - Utilizar técnicas de análise de conteúdo para categorização dos dados.
+  - Realizar análise temática para identificar padrões e temas emergentes.
+
+---
+
+#### 5. Riscos, Limitações e Questões Éticas
+
+**Riscos:**
+- **Recrutamento Insuficiente:** Pode haver baixa adesão dos participantes, comprometendo a representatividade dos dados.
+- **Confidencialidade:** É crucial garantir a confidencialidade dos dados coletados, especialmente de estudantes.
+
+**Limitações:**
+- **Recursos Limitados:** O uso de ferramentas de IA generativa pode ser limitado por questões orçamentárias.
+- **Tempo Restrito:** O prazo de seis meses pode ser apertado para coletar e analisar dados de alta qualidade.
+
+**Questões Éticas:**
+- **Consentimento Informativo:** Garantir que todos os participantes entendam completamente o propósito e os riscos da pesquisa.
+- **Confidencialidade:** Manter a privacidade dos dados coletados, especialmente de estudantes.
+
+---
+
+#### 6. Resultados Esperados e Contribuições da Pesquisa
+
+**Resultados Esperados:**
+- **Impacto Acadêmico:** Identificar se a utilização de IA generativa tem um impacto positivo ou negativo no desempenho acadêmico dos estudantes.
+- **Percepção dos Estudantes:** Compreender como os estudantes percebem a utilidade das ferramentas de IA na aprendizagem de programação.
+- **Barreiras e Oportunidades:** Identificar as principais barreiras e oportunidades no uso de IA generativa na aprendizagem de programação.
+
+**Contribuições da Pesquisa:**
+- **Melhoria do Ensino:** Propor melhorias no currículo e metodologias de ensino de programação.
+- **Desenvolvimento de Ferramentas:** Oferecer insights para o desenvolvimento de ferramentas de IA mais eficazes para a aprendizagem de programação.
+- **Políticas Acadêmicas:** Incentivar a adoção de políticas que promovam a integração de tecnologias avançadas no ensino de programação.
+
+---
+
+### Conclusão
+
+Esta proposta de pesquisa visa explorar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação, proporcionando insights valiosos para a melhoria do ensino e aprendizagem de programação. A metodologia mista, combinando abordagens quantitativas e qualitativas, permitirá uma análise abrangente dos dados coletados. A proposta é viável em um período de seis meses, considerando recursos limitados, e assegura a coerência entre os objetivos, metodologia e resultados esperados.
+
+---
+
+**Tempo Total:** 6 meses
+
+**Recursos:** Recursos humanos limitados, softwares de análise de dados, plataforma para distribuição de questionários.
+
+---
+
+**Coerência entre Objetivos, Metodologia e Resultados Esperados:**
+- **Objetivos Gerais e Específicos:** Alinhados com a justificativa e a abordagem mista.
+- **Metodologia:** Coletar e analisar dados de forma abrangente, garantindo a validade e a confiabilidade dos resultados.
+- **Resultados Esperados:** Direcionados para a melhoria do ensino e aprendizagem de programação, contribuindo para a literatura acadêmica e práticas educacionais.
+
+---
+
+**Avaliação:** A proposta foi revisada e ajustada para garantir a viabilidade e a coerência entre os objetivos, metodologia e resultados esperados.
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Estratégias de Coleta e Análise de Dados
+
+#### Coleta de Dados
+
+1. **Questionários**
+   - **Descrição**: Desenvolver um questionário estruturado com questões abertas e fechadas para coletar dados quantitativos e qualitativos.
+   - **Conteúdo do Questionário**:
+     - **Informações demográficas**: Idade, curso, ano de graduação, experiência prévia com programação.
+     - **Uso de ferramentas de IA**: Frequência de uso, tipo de ferramentas utilizadas, percepção sobre a utilidade.
+     - **Desempenho acadêmico**: Notas, avaliação de habilidades de programação.
+     - **Percepção geral**: Avaliação da experiência com IA na aprendizagem de programação, sugestões para melhorias.
+
+2. **Entrevistas**
+   - **Descrição**: Realizar entrevistas semi-estruturadas com um subconjunto de estudantes selecionados para obter insights mais profundos.
+   - **Conteúdo das Entrevistas**:
+     - **Experiência com IA**: Como as ferramentas de IA foram usadas, quais benefícios e desafios foram enfrentados.
+     - **Percepção do impacto**: Como as ferramentas de IA afetaram o aprendizado de programação.
+     - **Sugestões para o futuro**: O que os estudantes gostariam de ver melhorado ou adicionado.
+
+3. **Observações de Aulas**
+   - **Descrição**: Observar a interação dos estudantes com as ferramentas de IA durante as aulas.
+   - **Conteúdo das Observações**:
+     - **Interações com ferramentas**: Como os estudantes interagem com as ferramentas de IA.
+     - **Reações e comportamentos**: Reações dos estudantes durante a utilização das ferramentas.
+
+#### Análise de Dados
+
+1. **Análise Quantitativa**
+   - **Descrição**: Utilizar softwares de análise de dados para processar e analisar os dados coletados através dos questionários.
+   - **Métodos**:
+     - **Análise Descritiva**: Calcular médias, medias, modas e desvios padrões para as respostas quantitativas.
+     - **Testes Estatísticos**: Aplicar testes de hipóteses para comparar desempenhos acadêmicos entre estudantes que usam e não usam ferramentas de IA.
+     - **Correlação**: Identificar correlações entre a frequência de uso de ferramentas de IA e o desempenho acadêmico.
+
+2. **Análise Qualitativa**
+   - **Descrição**: Analisar as respostas das entrevistas e observações de aulas para identificar padrões e temas.
+   - **Métodos**:
+     - **Codificação**: Codificar as respostas das entrevistas para categorizar as informações.
+     - **Análise de Conteúdo**: Identificar e categorizar os principais temas e percepções dos estudantes.
+     - **Narrativas**: Construir narrativas baseadas nas observações de aulas para entender melhor a interação dos estudantes com as ferramentas de IA.
+
+3. **Integração de Dados**
+   - **Descrição**: Integrar os resultados quantitativos e qualitativos para fornecer uma visão holística do impacto das ferramentas de IA na aprendizagem de programação.
+   - **Métodos**:
+     - **Análise Concomitante**: Comparar os resultados quantitativos com as observações qualitativas para identificar consistências e discrepâncias.
+     - **Análise Complementar**: Utilizar os insights qualitativos para interpretar e contextualizar os resultados quantitativos.
+
+### Estratégias de Mitigação de Riscos e Limitações
+
+1. **Riscos**
+   - **Risco de Viés**: Garantir a anonimização dos dados e a confidencialidade das respostas para minimizar o viés.
+   - **Risco de Resposta**: Implementar estratégias para aumentar a taxa de resposta, como prêmios ou incentivos.
+   - **Risco de Dados Inadequados**: Realizar testes piloto para identificar e corrigir problemas na coleta de dados.
+
+2. **Limitações**
+   - **Limitação de Amostra**: Utilizar técnicas de amostragem probabilística para garantir que a amostra seja representativa.
+   - **Limitação de Tempo**: Priorizar os questionários e entrevistas mais relevantes, ajustando o cronograma conforme necessário.
+
+3. **Questões Éticas**
+   - **Respeito à Privacidade**: Assegurar que os dados sejam tratados de forma confidencial e anônima.
+   - **Transparência**: Informar claramente aos participantes os objetivos da pesquisa e garantir que eles concordem com a participação.
+   - **Respeito ao Consentimento**: Obtém o consentimento informado de todos os participantes antes de coletar dados.
+
+### Resultados Esperados e Contribuições da Pesquisa
+
+1. **Resultados Esperados**
+   - **Impacto Acadêmico**: Medir o impacto das ferramentas de IA no desempenho acadêmico dos estudantes.
+   - **Percepção dos Estudantes**: Identificar as percepções positivas e negativas dos estudantes sobre a utilidade das ferramentas de IA.
+   - **Barreiras e Oportunidades**: Identificar as principais barreiras e oportunidades no uso de IA na aprendizagem de programação.
+
+2. **Contribuições da Pesquisa**
+   - **Aprendizado**: Contribuir para o entendimento do impacto das ferramentas de IA na aprendizagem de programação.
+   - **Políticas**: Oferecer insights para a criação de políticas e práticas educacionais que maximizem o uso eficaz de ferramentas de IA.
+   - **Desenvolvimento**: Proporcionar diretrizes para o desenvolvimento de ferramentas de IA mais adequadas às necessidades dos estudantes de programação.
+
+### Conclusão
+
+Esta proposta de pesquisa aborda a coleta e análise de dados de forma estruturada, garantindo a coerença entre os objetivos, metodologia e resultados esperados. As estratégias de coleta e análise de dados, bem como as estratégias de mitigação de riscos e limitações, visam garantir a validade e a confiabilidade dos resultados.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Avaliação da Proposta de Pesquisa
+
+#### 1. Problema de Pesquisa e Justificativa
+**Observações:**
+- **Coerência**: O problema de pesquisa é bem definido e justificado, focando no uso de ferramentas de inteligência artificial generativa na aprendizagem de programação.
+- **Clareza**: A justificativa é clara e apresenta uma relevância evidente para a comunidade acadêmica e educacional.
+
+**Recomendações:**
+- **Expansão**: Pode ser útil expandir a justificativa para incluir exemplos concretos de como a IA já está sendo utilizada na educação e quais são os benefícios potenciais que a pesquisa poderia identificar.
+
+#### 2. Objetivos Gerais e Específicos
+**Observações:**
+- **Coerência**: Os objetivos são coerentes com o problema de pesquisa.
+- **Clareza**: Os objetivos são bem definidos e específicos.
+
+**Recomendações:**
+- **Aprimoramento**: O objetivo geral pode ser reforçado para incluir a importância do estudo na melhoria da aprendizagem de programação. Por exemplo: "Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação, visando contribuir para a melhoria da qualidade do ensino e aprendizagem."
+
+#### 3. Metodologia
+**Observações:**
+- **Coerência**: A metodologia é bem definida, incluindo abordagem, participantes e procedimentos.
+- **Clareza**: Os procedimentos são claros, mas podem ser mais detalhados.
+
+**Recomendações:**
+- **Detalhamento**: Adicionar mais detalhes sobre a seleção dos participantes, como critérios de inclusão e exclusão. Incluir um cronograma mais detalhado das etapas da pesquisa.
+- **Limitações**: Identificar limitações potenciais, como a possibilidade de viés na percepção dos estudantes.
+
+#### 4. Estratégias de Coleta e Análise de Dados
+**Observações:**
+- **Coerência**: As estratégias de coleta e análise são relevantes e alinhadas com os objetivos.
+- **Clareza**: As estratégias são bem definidas.
+
+**Recomendações:**
+- **Detalhamento**: Propor mais detalhes sobre os métodos de análise, como a utilização de softwares específicos para análise de dados quantitativos e qualitativos.
+- **Validação**: Incluir estratégias para validar os dados coletados, como a confiabilidade e a validade das ferramentas de coleta.
+
+#### 5. Riscos, Limitações e Questões Éticas
+**Observações:**
+- **Coerência**: As questões éticas são abordadas, mas podem ser mais detalhadas.
+- **Clareza**: As limitações são identificadas, mas podem ser mais específicas.
+
+**Recomendações:**
+- **Detalhamento**: Listar mais especificamente as questões éticas, como a privacidade dos dados dos estudantes e a consciência sobre a utilização de ferramentas de IA.
+- **Mitigação**: Propor estratégias para mitigar os riscos identificados, como a obtenção de consentimento informado dos participantes.
+
+#### 6. Resultados Esperados e Contribuições da Pesquisa
+**Observações:**
+- **Coerência**: Os resultados esperados e contribuições são relevantes e alinhados com os objetivos.
+- **Clareza**: As contribuições são bem definidas.
+
+**Recomendações:**
+- **Detalhamento**: Propor mais detalhes sobre os resultados esperados, como a formatação dos dados e a apresentação dos resultados.
+- **Impacto**: Explicar como os resultados esperados poderão impactar a prática educacional e a pesquisa futura.
+
+### Conclusão
+A proposta de pesquisa apresentada é viável e coerente, mas pode ser aprimorada em termos de detalhamento e clareza. As recomendações sugeridas visam garantir que a proposta seja mais robusta e prontamente executável em um período de seis meses.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Proposta de Pesquisa
+
+#### Introdução
+
+Este projeto de pesquisa tem como objetivo investigar o impacto do uso de ferramentas de inteligência artificial (IA) generativa na aprendizagem de programação por estudantes de graduação, visando contribuir para a melhoria da qualidade do ensino e aprendizagem. A pesquisa será conduzida em duas universidades públicas, com um total de 500 estudantes, distribuídos entre cursos de ciência da computação e engenharia de software.
+
+#### Objetivos
+
+**Objetivo Geral:**
+Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação.
+
+**Objetivos Específicos:**
+1. Analisar a frequência e a forma como os estudantes utilizam ferramentas de IA generativa na aprendizagem de programação.
+2. Avaliar o impacto dessas ferramentas no desempenho acadêmico dos estudantes.
+3. Identificar as percepções dos estudantes sobre a utilidade e a eficácia dessas ferramentas.
+4. Identificar as barreiras e oportunidades no uso de IA na aprendizagem de programação.
+
+#### Metodologia
+
+**Abordagem:**
+A pesquisa será de natureza quantitativa e qualitativa, combinando questionários, entrevistas e observações de aulas.
+
+**Participantes:**
+- **Amostra**: 500 estudantes de graduação em cursos de ciência da computação e engenharia de software.
+- **Critérios de Inclusão**: Estudantes inscritos em disciplinas de programação.
+- **Critérios de Exclusão**: Estudantes com deficiências visuais ou auditivas que possam dificultar o uso de ferramentas digitais.
+
+**Procedimentos:**
+1. **Seleção dos Participantes**: Realizar uma amostragem aleatória estratificada para garantir a representatividade.
+2. **Coleta de Dados**:
+   - **Questionários**: Distribuir questionários online aos estudantes para coletar informações sobre a frequência e a forma de uso das ferramentas de IA.
+   - **Entrevistas**: Realizar entrevistas semi-estruturadas com um subamostra de 50 estudantes para obter percepções mais profundas.
+   - **Observações de Aulas**: Observar a interação dos estudantes com as ferramentas de IA durante as aulas.
+3. **Análise de Dados**:
+   - **Análise Quantitativa**: Utilizar softwares de análise de dados para processar e analisar as respostas dos questionários.
+   - **Análise Qualitativa**: Codificar as respostas das entrevistas e observações de aulas para categorizar as informações.
+4. **Integração de Dados**: Integrar os resultados quantitativos e qualitativos para fornecer uma visão holística do impacto das ferramentas de IA na aprendizagem de programação.
+
+#### Estratégias de Coleta e Análise de Dados
+
+1. **Análise Quantitativa**
+   - **Descrição**: Utilizar softwares de análise de dados para processar e analisar os dados coletados através dos questionários.
+   - **Métodos**:
+     - **Análise Descritiva**: Calcular médias, medias, modas e desvios padrões para as respostas quantitativas.
+     - **Testes Estatísticos**: Aplicar testes de hipóteses para comparar desempenhos acadêmicos entre estudantes que usam e não usam ferramentas de IA.
+     - **Correlação**: Identificar correlações entre a frequência de uso de ferramentas de IA e o desempenho acadêmico.
+
+2. **Análise Qualitativa**
+   - **Descrição**: Analisar as respostas das entrevistas e observações de aulas para identificar padrões e temas.
+   - **Métodos**:
+     - **Codificação**: Codificar as respostas das entrevistas para categorizar as informações.
+     - **Análise de Conteúdo**: Identificar e categorizar os principais temas e percepções dos estudantes.
+     - **Narrativas**: Construir narrativas baseadas nas observações de aulas para entender melhor a interação dos estudantes com as ferramentas de IA.
+
+3. **Integração de Dados**
+   - **Descrição**: Integrar os resultados quantitativos e qualitativos para fornecer uma visão holística do impacto das ferramentas de IA na aprendizagem de programação.
+   - **Métodos**:
+     - **Análise Concomitante**: Comparar os resultados quantitativos com as observações qualitativas para identificar consistências e discrepâncias.
+     - **Análise Complementar**: Utilizar os insights qualitativos para interpretar e contextualizar os resultados quantitativos.
+
+#### Estratégias de Mitigação de Riscos e Limitações
+
+1. **Riscos**
+   - **Risco de Viés**: Garantir a anonimização dos dados e a confidencialidade das respostas para minimizar o viés.
+   - **Risco de Resposta**: Implementar estratégias para aumentar a taxa de resposta, como prêmios ou incentivos.
+   - **Risco de Dados Inadequados**: Realizar testes piloto para identificar e corrigir problemas na coleta de dados.
+
+2. **Limitações**
+   - **Limitação de Amostra**: Utilizar técnicas de amostragem probabilística para garantir que a amostra seja representativa.
+   - **Limitação de Tempo**: Priorizar os questionários e entrevistas mais relevantes, ajustando o cronograma conforme necessário.
+
+3. **Questões Éticas**
+   - **Respeito à Privacidade**: Assegurar que os dados sejam tratados de forma confidencial e anônima.
+   - **Transparência**: Informar claramente aos participantes os objetivos da pesquisa e garantir que eles concordem com a participação.
+   - **Respeito ao Consentimento**: Obtém o consentimento informado de todos os participantes antes de coletar dados.
+
+#### Resultados Esperados e Contribuições da Pesquisa
+
+1. **Resultados Esperados**
+   - **Impacto Acadêmico**: Medir o impacto das ferramentas de IA no desempenho acadêmico dos estudantes.
+   - **Percepção dos Estudantes**: Identificar as percepções positivas e negativas dos estudantes sobre a utilidade das ferramentas de IA.
+   - **Barreiras e Oportunidades**: Identificar as principais barreiras e oportunidades no uso de IA na aprendizagem de programação.
+
+2. **Contribuições da Pesquisa**
+   - **Aprendizado**: Contribuir para o entendimento do impacto das ferramentas de IA na aprendizagem de programação.
+   - **Políticas**: Oferecer insights para a criação de políticas e práticas educacionais que maximizem o uso eficaz de ferramentas de IA.
+   - **Desenvolvimento**: Proporcionar diretrizes para o desenvolvimento de ferramentas de IA mais adequadas às necessidades dos estudantes de programação.
+
+#### Conclusão
+
+Esta proposta de pesquisa aborda a coleta e análise de dados de forma estruturada, garantindo a coerença entre os objetivos, metodologia e resultados esperados. As estratégias de coleta e análise de dados, bem como as estratégias de mitigação de riscos e limitações, visam garantir a validade e a confiabilidade dos resultados.
+
+### Avaliação da Proposta de Pesquisa
+
+#### 1. Problema de Pesquisa e Justificativa
+**Observações:**
+- **Coerência**: O problema de pesquisa é bem definido e justificado, focando no uso de ferramentas de inteligência artificial generativa na aprendizagem de programação.
+- **Clareza**: A justificativa é clara e apresenta uma relevância evidente para a comunidade acadêmica e educacional.
+
+**Recomendações:**
+- **Expansão**: Pode ser útil expandir a justificativa para incluir exemplos concretos de como a IA já está sendo utilizada na educação e quais são os benefícios potenciais que a pesquisa poderia identificar.
+
+#### 2. Objetivos Gerais e Específicos
+**Observações:**
+- **Coerência**: Os objetivos são coerentes com o problema de pesquisa.
+- **Clareza**: Os objetivos são bem definidos e específicos.
+
+**Recomendações:**
+- **Aprimoramento**: O objetivo geral pode ser reforçado para incluir a importância do estudo na melhoria da aprendizagem de programação. Por exemplo: "Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação, visando contribuir para a melhoria da qualidade do ensino e aprendizagem."
+
+#### 3. Metodologia
+**Observações:**
+- **

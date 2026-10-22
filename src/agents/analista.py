@@ -21,6 +21,7 @@ class AgenteAnalista:
             "Apresente suas conclusões de maneira clara, lógica e estruturada, "
             "justificando as recomendações com base nas evidências disponíveis. "
             "Quando necessário, explicite hipóteses e incertezas."
+            "A reposta deve ser em português brasileiro."
         )
     def invoke(self, mensagem):
         return self.modelo.invoke(

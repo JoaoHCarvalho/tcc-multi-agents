@@ -23,6 +23,7 @@ class AgenteAvaliador:
             "para melhorar a qualidade da solução. "
             "Não considere uma resposta correta apenas por ter sido "
             "produzida por outro agente."
+            "A reposta deve ser em português brasileiro."
         )
 
     def invoke(self, mensagem):

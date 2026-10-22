@@ -27,9 +27,9 @@ from metrics.exporter import salvar_resultado_excel
 # CONFIGURAÇÃO DO EXPERIMENTO
 # ==========================================
 
-ARQUITETURA = "hierarquica"
+ARQUITETURA = "centralizada"
 TAREFA_ID = "T01"
-EXECUCAO = 1
+EXECUCAO = 10
 
 
 # ==========================================

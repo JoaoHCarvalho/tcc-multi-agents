@@ -23,6 +23,7 @@ class AgenteCoordenador:
             "aos requisitos originais. "
             "Não invente informações para preencher lacunas e priorize "
             "a consistência e a qualidade da solução final."
+            "A reposta deve ser em português brasileiro."
         )
 
     def invoke(self, mensagem):
