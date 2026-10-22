@@ -1,0 +1,889 @@
+   - Verificar se o plano de validação é completo e abrange todas as áreas afetadas.
+   - Avaliar se os resultados da validação são consistentes e se as correções foram eficazes.
+
+### Limitações e Riscos
+
+1. **Limitações**:
+   - Limitações de tempo e recursos disponíveis para a execução das tarefas.
+   - Limitações técnicas na implementação de medidas de correção e prevenção.
+
+2. **Riscos**:
+   - Risco de perda de informações durante a correção dos dados.
+   - Risco de interrupção operacional durante a implementação de medidas de correção e prevenção.
+   - Risco de falhas no plano de validação, levando a resultados incorretos.
+
+### Critérios de Avaliação
+
+1. **Integridade dos Dados**:
+   - Verificar se os dados corrigidos são consistentes e precisos.
+   - Avaliar se a integridade dos dados foi preservada durante o processo de correção.
+
+2. **Segurança**:
+   - Verificar se as medidas de segurança foram implementadas adequadamente.
+   - Avaliar se os procedimentos de correção e prevenção são seguros e não comprometem a segurança dos dados.
+
+3. **Continuidade Operacional**:
+   - Verificar se o sistema operou sem interrupções significativas durante o processo.
+   - Avaliar se as medidas de prevenção minimizaram o risco de novas inconsistências.
+
+4. **Eficiência**:
+   - Verificar se os procedimentos de correção e prevenção são eficientes e otimizados.
+   - Avaliar se os recursos utilizados foram utilizados de forma eficaz.
+
+5. **Documentação**:
+   - Verificar se todas as etapas do processo foram documentadas de forma clara e detalhada.
+   - Avaliar se as documentações são completas e abrangem todas as etapas do processo.
+
+### Conclusão
+
+O Avaliador deve garantir que todas as etapas do processo estejam alinhadas com os objetivos estabelecidos, priorizando a integridade, segurança e continuidade operacional. As limitações e riscos devem ser identificados e mitigados, e os critérios de avaliação devem ser rigorosamente seguidos para garantir a eficácia do plano de correção e prevenção.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Contribuição do Pesquisador
+
+#### 1. Identificação das Causas das Inconsistências
+
+**Pedidos Registrados Mais de Uma Vez:**
+- **Causas Possíveis:**
+  - Erros de integração entre sistemas (por exemplo, sistemas de pagamento e sistema de pedidos).
+  - Falhas de software que causam duplicações.
+  - Erros humanos durante a entrada de dados.
+- **Pesquisa Sugerida:**
+  - Análise de logs de sistema para identificar pontos de falha.
+  - Verificação de integração entre sistemas de pagamento e sistema de pedidos.
+  - Exames de código-fonte para identificar possíveis falhas de software.
+
+**Divergências entre Valores Pagos e Valores Registrados nos Pedidos:**
+- **Causas Possíveis:**
+  - Erros de digitação durante a entrada de dados.
+  - Falhas de integração entre sistemas de pagamento e sistema de pedidos.
+  - Erros de cálculo no software.
+- **Pesquisa Sugerida:**
+  - Análise de logs de transações de pagamento.
+  - Verificação de integração entre sistemas de pagamento e sistema de pedidos.
+  - Testes de cálculo para identificar possíveis falhas.
+
+**Produtos com Quantidades Negativas em Estoque:**
+- **Causas Possíveis:**
+  - Erros de atualização de estoque.
+  - Falhas de integração entre sistemas de estoque e sistema de pedidos.
+  - Erros humanos durante a entrada de dados.
+- **Pesquisa Sugerida:**
+  - Análise de logs de atualização de estoque.
+  - Verificação de integração entre sistemas de estoque e sistema de pedidos.
+  - Exames de código-fonte para identificar possíveis falhas de software.
+
+**Informações Inconsistentes nos Cadastros de Clientes:**
+- **Causas Possíveis:**
+  - Erros de digitação durante a entrada de dados.
+  - Falhas de integração entre sistemas de cadastro e sistema de pedidos.
+  - Erros humanos durante a entrada de dados.
+- **Pesquisa Sugerida:**
+  - Análise de logs de alteração de cadastros.
+  - Verificação de integração entre sistemas de cadastro e sistema de pedidos.
+  - Exames de código-fonte para identificar possíveis falhas de software.
+
+#### 2. Estratégias para Investigar e Localizar os Registros Afetados
+
+**Pedidos Registrados Mais de Uma Vez:**
+- **Consulta SQL:**
+  ```sql
+  SELECT pedido_id, COUNT(*)
+  FROM pedidos
+  GROUP BY pedido_id
+  HAVING COUNT(*) > 1;
+  ```
+- **Script para Localizar Duplicatas:**
+  ```python
+  import pandas as pd
+  from sqlalchemy import create_engine
+
+  # Conexão com o banco de dados
+  engine = create_engine('postgresql://user:password@localhost/dbname')
+  df = pd.read_sql_query("SELECT pedido_id, COUNT(*) FROM pedidos GROUP BY pedido_id HAVING COUNT(*) > 1", engine)
+
+  # Localizar registros duplicados
+  for pedido_id in df['pedido_id'].values:
+      print(f"Pedidos duplicados: {pedido_id}")
+  ```
+
+**Divergências entre Valores Pagos e Valores Registrados nos Pedidos:**
+- **Consulta SQL:**
+  ```sql
+  SELECT pedido_id, SUM(valor_pago) - SUM(valor_registrado) AS divergencia
+  FROM pedidos
+  GROUP BY pedido_id
+  HAVING SUM(valor_pago) - SUM(valor_registrado) != 0;
+  ```
+- **Script para Localizar Divergências:**
+  ```python
+  import pandas as pd
+  from sqlalchemy import create_engine
+
+  # Conexão com o banco de dados
+  engine = create_engine('postgresql://user:password@localhost/dbname')
+  df = pd.read_sql_query("SELECT pedido_id, SUM(valor_pago) - SUM(valor_registrado) AS divergencia FROM pedidos GROUP BY pedido_id HAVING SUM(valor_pago) - SUM(valor_registrado) != 0", engine)
+
+  # Localizar registros com divergências
+  for pedido_id in df['pedido_id'].values:
+      print(f"Pedidos com divergências: {pedido_id}")
+  ```
+
+**Produtos com Quantidades Negativas em Estoque:**
+- **Consulta SQL:**
+  ```sql
+  SELECT produto_id, SUM(quantidade) AS total_quantidade
+  FROM estoque
+  GROUP BY produto_id
+  HAVING SUM(quantidade) < 0;
+  ```
+- **Script para Localizar Produtos com Quantidades Negativas:**
+  ```python
+  import pandas as pd
+  from sqlalchemy import create_engine
+
+  # Conexão com o banco de dados
+  engine = create_engine('postgresql://user:password@localhost/dbname')
+  df = pd.read_sql_query("SELECT produto_id, SUM(quantidade) AS total_quantidade FROM estoque GROUP BY produto_id HAVING SUM(quantidade) < 0", engine)
+
+  # Localizar produtos com quantidades negativas
+  for produto_id in df['produto_id'].values:
+      print(f"Produtos com quantidades negativas: {produto_id}")
+  ```
+
+**Informações Inconsistentes nos Cadastros de Clientes:**
+- **Consulta SQL:**
+  ```sql
+  SELECT cliente_id, COUNT(*)
+  FROM clientes
+  GROUP BY cliente_id
+  HAVING COUNT(*) > 1;
+  ```
+- **Script para Localizar Inconsistências:**
+  ```python
+  import pandas as pd
+  from sqlalchemy import create_engine
+
+  # Conexão com o banco de dados
+  engine = create_engine('postgresql://user:password@localhost/dbname')
+  df = pd.read_sql_query("SELECT cliente_id, COUNT(*) FROM clientes GROUP BY cliente_id HAVING COUNT(*) > 1", engine)
+
+  # Localizar cadastros inconsistentes
+  for cliente_id in df['cliente_id'].values:
+      print(f"Cadastros inconsistentes: {cliente_id}")
+  ```
+
+#### 3. Procedimentos para Corrigir os Dados
+
+**Pedidos Registrados Mais de Uma Vez:**
+- **Correção:**
+  - Remover registros duplicados, mantendo o último registro.
+  - Atualizar registros duplicados com informações corretas.
+- **Script para Corrigir Duplicatas:**
+  ```python
+  import pandas as pd
+  from sqlalchemy import create_engine
+
+  # Conexão com o banco de dados
+  engine = create_engine('postgresql://user:password@localhost/dbname')
+
+  # Remover duplicatas
+  df = pd.read_sql_query("SELECT pedido_id, COUNT(*) FROM pedidos GROUP BY pedido_id HAVING COUNT(*) > 1", engine)
+  for pedido_id in df['pedido_id'].values:
+      df = pd.read_sql_query(f"SELECT * FROM pedidos WHERE pedido_id = {pedido_id} ORDER BY data_criacao DESC LIMIT 1", engine)
+      engine.execute(f"DELETE FROM pedidos WHERE pedido_id = {pedido_id} AND data_criacao != {df['data_criacao'].values[0]}")
+  ```
+
+**Divergências entre Valores Pagos e Valores Registrados nos Pedidos:**
+- **Correção:**
+  - Atualizar valores registrados para corresponder aos valores pagos.
+- **Script para Corrigir Divergências:**
+  ```python
+  import pandas as pd
+  from sqlalchemy import create_engine
+
+  # Conexão com o banco de dados
+  engine = create_engine('postgresql://user:password@localhost/dbname')
+
+  # Corrigir divergências
+  df = pd.read_sql_query("SELECT pedido_id, SUM(valor_pago) - SUM(valor_registrado) AS divergencia FROM pedidos GROUP BY pedido_id HAVING SUM(valor_pago) - SUM(valor_registrado) != 0", engine)
+  for pedido_id in df['pedido_id'].values:
+      df = pd.read_sql_query(f"SELECT * FROM pedidos WHERE pedido_id = {pedido_id}", engine)
+      engine.execute(f"UPDATE pedidos SET valor_registrado = {df['valor_pago'].values[0]} WHERE pedido_id = {pedido_id}")
+  ```
+
+**Produtos com Quantidades Negativas em Estoque:**
+- **Correção:**
+  - Atualizar quantidades negativas para zero.
+- **Script para Corrigir Quantidades Negativas:**
+  ```python
+  import pandas as pd
+  from sqlalchemy import create_engine
+
+  # Conexão com o banco de dados
+  engine = create_engine('postgresql://user:password@localhost/dbname')
+
+  # Corrigir quantidades negativas
+  df = pd.read_sql_query("SELECT produto_id, SUM(quantidade) AS total_quantidade FROM estoque GROUP BY produto_id HAVING SUM(quantidade) < 0", engine)
+  for produto_id in df['produto_id'].values:
+      engine.execute(f"UPDATE estoque SET quantidade = 0 WHERE produto_id = {produto_id}")
+  ```
+
+**Informações Inconsistentes nos Cadastros de Clientes:**
+- **Correção:**
+  - Manter o cadastro mais recente e excluir os outros.
+- **Script para Corrigir Inconsistências:**
+ 
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Contribuição do Analista
+
+#### 1. Estratégias para Investigar e Localizar os Registros Afetados
+
+**Estratégia 1: Identificação de Registros Duplicados**
+- **Descrição**: Utilizar consultas SQL para identificar registros duplicados em tabelas de pedidos, produtos e clientes.
+- **Script SQL Exemplo**:
+  ```sql
+  SELECT * FROM pedidos
+  WHERE id IN (
+    SELECT id FROM pedidos
+    GROUP BY id
+    HAVING COUNT(*) > 1
+  );
+  ```
+- **Procedimento**: Executar consultas periodicamente para monitorar e corrigir registros duplicados.
+
+**Estratégia 2: Identificação de Divergências entre Valores Pagos e Registrados**
+- **Descrição**: Comparar valores pagos com valores registrados nos pedidos.
+- **Script SQL Exemplo**:
+  ```sql
+  SELECT p.id, p.valor_pago, r.valor_registrado
+  FROM pedidos p
+  JOIN registros r ON p.id = r.id_pedido
+  WHERE p.valor_pago != r.valor_registrado;
+  ```
+- **Procedimento**: Implementar um cron job para executar esta consulta regularmente e corrigir manualmente os registros divergentes.
+
+**Estratégia 3: Identificação de Produtos com Quantidades Negativas em Estoque**
+- **Descrição**: Filtrar registros onde a quantidade de produtos em estoque é negativa.
+- **Script SQL Exemplo**:
+  ```sql
+  SELECT * FROM estoque
+  WHERE quantidade < 0;
+  ```
+- **Procedimento**: Corrigir automaticamente ou manualmente os registros com quantidades negativas, garantindo que o estoque não seja negativo.
+
+**Estratégia 4: Identificação de Inconsistências nos Cadastros de Clientes**
+- **Descrição**: Verificar a consistência dos dados de cadastro dos clientes.
+- **Script SQL Exemplo**:
+  ```sql
+  SELECT * FROM clientes
+  WHERE nome != upper(nome) OR email != lower(email);
+  ```
+- **Procedimento**: Corrigir automaticamente ou manualmente os registros com inconsistências nos dados de cadastro.
+
+#### 2. Procedimentos para Corrigir os Dados
+
+**Procedimento 1: Correção de Registros Duplicados**
+- **Descrição**: Remover registros duplicados, mantendo o registro mais recente.
+- **Script SQL Exemplo**:
+  ```sql
+  DELETE FROM pedidos
+  WHERE id IN (
+    SELECT id FROM pedidos
+    GROUP BY id
+    HAVING COUNT(*) > 1
+  );
+  ```
+- **Procedimento**: Implementar um script que exclua registros duplicados, mantendo o registro mais recente.
+
+**Procedimento 2: Correção de Divergências entre Valores Pagos e Registrados**
+- **Descrição**: Atualizar valores registrados para corresponder aos valores pagos.
+- **Script SQL Exemplo**:
+  ```sql
+  UPDATE registros
+  SET valor_registrado = (SELECT valor_pago FROM pedidos p WHERE p.id = r.id_pedido)
+  WHERE r.id_pedido IN (
+    SELECT p.id FROM pedidos p
+    JOIN registros r ON p.id = r.id_pedido
+    WHERE p.valor_pago != r.valor_registrado
+  );
+  ```
+- **Procedimento**: Executar o script para atualizar os valores registrados, garantindo a consistência.
+
+**Procedimento 3: Correção de Produtos com Quantidades Negativas em Estoque**
+- **Descrição**: Atualizar a quantidade de produtos em estoque para valores positivos.
+- **Script SQL Exemplo**:
+  ```sql
+  UPDATE estoque
+  SET quantidade = 0
+  WHERE quantidade < 0;
+  ```
+- **Procedimento**: Corrigir automaticamente os registros com quantidades negativas, garantindo que o estoque não seja negativo.
+
+**Procedimento 4: Correção de Inconsistências nos Cadastros de Clientes**
+- **Descrição**: Corrigir inconsistências nos dados de cadastro.
+- **Script SQL Exemplo**:
+  ```sql
+  UPDATE clientes
+  SET nome = upper(nome), email = lower(email)
+  WHERE nome != upper(nome) OR email != lower(email);
+  ```
+- **Procedimento**: Corrigir automaticamente os registros com inconsistências nos dados de cadastro.
+
+#### 3. Medidas Preventivas
+
+**Medida 1: Restrições de Banco de Dados**
+- **Descrição**: Implementar restrições de integridade nos bancos de dados para evitar registros duplicados e valores negativos.
+- **Script SQL Exemplo**:
+  ```sql
+  ALTER TABLE pedidos
+  ADD CONSTRAINT unique_id UNIQUE (id);
+  ALTER TABLE estoque
+  ADD CONSTRAINT quantidade_non_negative CHECK (quantidade >= 0);
+  ```
+
+**Medida 2: Controle de Concorrência**
+- **Descrição**: Implementar mecanismos de controle de concorrência para evitar conflitos ao acessar e atualizar dados simultaneamente.
+- **Procedimento**: Utilizar locks e transações isoladas no banco de dados.
+
+**Medida 3: Validação de Transações**
+- **Descrição**: Implementar procedimentos de validação de transações para garantir a consistência dos dados.
+- **Procedimento**: Validar transações antes de serem confirmadas, corrigindo automaticamente inconsistências.
+
+#### 4. Auditoria e Monitoramento
+
+**Auditoria e Monitoramento**
+- **Descrição**: Implementar estratégias de auditoria e monitoramento contínuos.
+- **Procedimento**: Desenvolver dashboards e relatórios para acompanhar a integridade dos dados em tempo real.
+
+#### 5. Validação das Correções
+
+**Plano de Validação**
+- **Descrição**: Elaborar e executar um plano de validação para verificar a eficácia das correções.
+- **Procedimento**: Executar consultas de validação periódicas e documentar os resultados, ajustando as medidas conforme necessário.
+
+### Conclusão
+
+Este plano garante uma abordagem estruturada e eficiente para resolver as inconsistências no banco de dados do sistema de comércio eletrônico, priorizando a integridade, segurança e continuidade operacional. Cada procedimento foi projetado para minimizar a perda de informações e garantir a integridade dos dados.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Contribuição para o Supervisor B
+
+#### Análise de Riscos e Limitações
+
+1. **Risco de Perda de Informações**
+   - **Descrição**: Durante a correção dos dados, há o risco de perda de informações importantes, especialmente se os registros afetados não forem corretamente identificados ou se os procedimentos de correção não forem bem implementados.
+   - **Mitigação**: Implementar um processo de backup completo antes de iniciar as correções e utilizar scripts de correção que minimizem a perda de dados, como a utilização de transações isoladas.
+
+2. **Risco de Interrupção Operacional**
+   - **Descrição**: As correções e medidas de prevenção podem interromper temporariamente o funcionamento do sistema, afetando a operação normal.
+   - **Mitigação**: Realizar as correções em horários de baixa atividade do sistema e monitorar constantemente o desempenho durante o processo.
+
+3. **Limitações de Tempo e Recursos**
+   - **Descrição**: O tempo e os recursos disponíveis podem limitar a eficiência do processo, especialmente se as correções forem complexas.
+   - **Mitigação**: Planejar o processo com antecedência, priorizando as correções mais críticas e otimizando os recursos disponíveis.
+
+4. **Limitações Técnicas**
+   - **Descrição**: As limitações técnicas podem afetar a implementação das medidas de correção e prevenção, como a complexidade do banco de dados ou a falta de ferramentas adequadas.
+   - **Mitigação**: Utilizar ferramentas de banco de dados robustas e treinar a equipe para lidar com as limitações técnicas.
+
+#### Identificação das Causas das Inconsistências
+
+1. **Pedidos Registrados Mais de Uma Vez**
+   - **Causa**: Erros na integração de sistemas, problemas de sincronização entre sistemas ou falhas no processo de validação de pedidos.
+   - **Estratégia de Investigação**: Utilizar logs de sistema e análises de tráfego para identificar as origens das duplicações.
+
+2. **Divergências entre Valores Pagos e Valores Registrados**
+   - **Causa**: Erros humanos, problemas na integração com os sistemas de pagamento ou falhas no processamento de transações.
+   - **Estratégia de Investigação**: Examinar os logs de transações de pagamento e verificar a integração com os sistemas de pagamento.
+
+3. **Produtos com Quantidades Negativas em Estoque**
+   - **Causa**: Erros na atualização do estoque, problemas na sincronização entre o sistema de vendas e o sistema de estoque.
+   - **Estratégia de Investigação**: Verificar a lógica de atualização do estoque e os logs de transações de venda.
+
+4. **Informações Inconsistentes nos Cadastros de Clientes**
+   - **Causa**: Erros humanos, problemas na integração com sistemas de cadastro ou falhas na validação dos dados.
+   - **Estratégia de Investigação**: Examinar os logs de cadastro e verificar a integração com os sistemas de cadastro.
+
+#### Estratégias para Investigar e Localizar os Registros Afetados
+
+1. **Pedidos Duplicados**
+   - **Consulta SQL**: `SELECT * FROM pedidos WHERE data_criacao = '2023-10-01' AND cliente_id = 123 GROUP BY pedido_id HAVING COUNT(*) > 1`
+   - **Script de Correção**: `DELETE FROM pedidos WHERE pedido_id IN (SELECT pedido_id FROM (SELECT pedido_id, COUNT(*) AS duplicados FROM pedidos GROUP BY pedido_id HAVING COUNT(*) > 1) AS duplicados)`
+
+2. **Divergências entre Valores**
+   - **Consulta SQL**: `SELECT * FROM pedidos WHERE valor_total != valor_pago`
+   - **Script de Correção**: `UPDATE pedidos SET valor_pago = valor_total WHERE valor_pago != valor_total`
+
+3. **Produtos com Quantidades Negativas**
+   - **Consulta SQL**: `SELECT * FROM estoque WHERE quantidade < 0`
+   - **Script de Correção**: `UPDATE estoque SET quantidade = 0 WHERE quantidade < 0`
+
+4. **Informações Inconsistentes nos Cadastros de Clientes**
+   - **Consulta SQL**: `SELECT * FROM clientes WHERE email != lower(email)`
+   - **Script de Correção**: `UPDATE clientes SET email = lower(email) WHERE email != lower(email)`
+
+#### Procedimentos para Corrigir os Dados
+
+1. **Pedidos Duplicados**
+   - **Procedimento**: Realizar a correção em lote, verificando os logs de sistema para identificar as origens das duplicações.
+   - **Integridade**: Utilizar transações isoladas para evitar conflitos durante a correção.
+
+2. **Divergências entre Valores**
+   - **Procedimento**: Atualizar os valores pagos automaticamente, verificando a integração com os sistemas de pagamento.
+   - **Integridade**: Realizar a correção em lote, verificando os logs de transações para garantir a consistência.
+
+3. **Produtos com Quantidades Negativas**
+   - **Procedimento**: Atualizar as quantidades de estoque automaticamente, verificando a lógica de atualização.
+   - **Integridade**: Realizar a correção em lote, verificando os logs de transações de venda para garantir a consistência.
+
+4. **Informações Inconsistentes nos Cadastros de Clientes**
+   - **Procedimento**: Corrigir manualmente os cadastros, verificando a integração com os sistemas de cadastro.
+   - **Integridade**: Realizar a correção em lote, verificando os logs de cadastro para garantir a consistência.
+
+#### Medidas Preventivas
+
+1. **Transações Isoladas**
+   - **Descrição**: Utilizar transações isoladas para garantir a integridade dos dados durante as operações.
+   - **Implementação**: Configurar as transações no banco de dados para garantir a consistência.
+
+2. **Concorrência Controlada**
+   - **Descrição**: Implementar mecanismos de controle de concorrência para evitar conflitos durante as operações.
+   - **Implementação**: Utilizar locks e semáforos para controlar a concorrência.
+
+3. **Restrições de Banco de Dados**
+   - **Descrição**: Implementar restrições de integridade no banco de dados para evitar inserções e atualizações inconsistentes.
+   - **Implementação**: Criar constraints de chave primária, unicidade e validação de dados.
+
+#### Estratégias de Auditoria e Monitoramento
+
+1. **Dashboards e Relatórios**
+   - **Descrição**: Implementar dashboards e relatórios para monitorar a integridade dos dados em tempo real.
+   - **Implementação**: Utilizar ferramentas de BI (Business Intelligence) para criar dashboards e relatórios.
+
+2. **Logs de Sistema**
+   - **Descrição**: Manter logs de sistema detalhados para rastrear as operações e identificar inconsistências.
+   - **Implementação**: Configurar logs de sistema para registrar todas as operações relevantes.
+
+#### Plano de Validação
+
+1. **Testes de Integração**
+   - **Descrição**: Realizar testes de integração para verificar a consistência dos dados após as correções.
+   - **Implementação**: Executar testes de integração em um ambiente de teste antes de implementar as correções no ambiente de produção.
+
+2. **Auditoria Manual**
+   - **Descrição**: Realizar auditorias manuais para verificar a consistência dos dados em amostras representativas.
+   - **Implementação**: Selecionar amostras aleatórias de dados para auditoria manual.
+
+3. **Relatórios de Validade**
+   - **Descrição**: Gerar relatórios de validade para verificar a consistência dos dados após as correções.
+   - **Implementação**: Utilizar ferramentas de BI para gerar relatórios de validade.
+
+#### Conclusão
+
+O plano proposto aborda as causas das inconsistências, estratégias para investigação e localização dos registros afetados, procedimentos para correção dos dados, medidas preventivas, auditoria e monitoramento, e um plano de validação. Prioriza a integridade, segurança e continuidade operacional, minimizando os riscos e limitações identificadas. A documentação detalhada de cada etapa do processo é crucial para garantir a eficácia do plano.
+
+==============================
+RESULTADO DO SUPERVISOR A
+==============================
+### Resultado Intermediário para Envio ao Coordenador Geral
+
+#### Resumo do Plano de Correção e Prevenção de Inconsistências no Banco de Dados
+
+**1. Estratégias para Investigar e Localizar os Registros Afetados**
+
+**Estratégia 1: Identificação de Registros Duplicados**
+- **Descrição**: Utilizar consultas SQL para identificar registros duplicados em tabelas de pedidos, produtos e clientes.
+- **Script SQL Exemplo**:
+  ```sql
+  SELECT * FROM pedidos
+  WHERE id IN (
+    SELECT id FROM pedidos
+    GROUP BY id
+    HAVING COUNT(*) > 1
+  );
+  ```
+- **Procedimento**: Executar consultas periodicamente para monitorar e corrigir registros duplicados.
+
+**Estratégia 2: Identificação de Divergências entre Valores Pagos e Registrados**
+- **Descrição**: Comparar valores pagos com valores registrados nos pedidos.
+- **Script SQL Exemplo**:
+  ```sql
+  SELECT p.id, p.valor_pago, r.valor_registrado
+  FROM pedidos p
+  JOIN registros r ON p.id = r.id_pedido
+  WHERE p.valor_pago != r.valor_registrado;
+  ```
+- **Procedimento**: Implementar um cron job para executar esta consulta regularmente e corrigir manualmente os registros divergentes.
+
+**Estratégia 3: Identificação de Produtos com Quantidades Negativas em Estoque**
+- **Descrição**: Filtrar registros onde a quantidade de produtos em estoque é negativa.
+- **Script SQL Exemplo**:
+  ```sql
+  SELECT * FROM estoque
+  WHERE quantidade < 0;
+  ```
+- **Procedimento**: Corrigir automaticamente ou manualmente os registros com quantidades negativas, garantindo que o estoque não seja negativo.
+
+**Estratégia 4: Identificação de Inconsistências nos Cadastros de Clientes**
+- **Descrição**: Verificar a consistência dos dados de cadastro dos clientes.
+- **Script SQL Exemplo**:
+  ```sql
+  SELECT * FROM clientes
+  WHERE nome != upper(nome) OR email != lower(email);
+  ```
+- **Procedimento**: Corrigir automaticamente ou manualmente os registros com inconsistências nos dados de cadastro.
+
+#### 2. Procedimentos para Corrigir os Dados
+
+**Procedimento 1: Correção de Registros Duplicados**
+- **Descrição**: Remover registros duplicados, mantendo o registro mais recente.
+- **Script SQL Exemplo**:
+  ```sql
+  DELETE FROM pedidos
+  WHERE id IN (
+    SELECT id FROM pedidos
+    GROUP BY id
+    HAVING COUNT(*) > 1
+  );
+  ```
+- **Procedimento**: Implementar um script que exclua registros duplicados, mantendo o registro mais recente.
+
+**Procedimento 2: Correção de Divergências entre Valores Pagos e Registrados**
+- **Descrição**: Atualizar valores registrados para corresponder aos valores pagos.
+- **Script SQL Exemplo**:
+  ```sql
+  UPDATE registros
+  SET valor_registrado = (SELECT valor_pago FROM pedidos p WHERE p.id = r.id_pedido)
+  WHERE r.id_pedido IN (
+    SELECT p.id FROM pedidos p
+    JOIN registros r ON p.id = r.id_pedido
+    WHERE p.valor_pago != r.valor_registrado
+  );
+  ```
+- **Procedimento**: Executar o script para atualizar os valores registrados, garantindo a consistência.
+
+**Procedimento 3: Correção de Produtos com Quantidades Negativas em Estoque**
+- **Descrição**: Atualizar a quantidade de produtos em estoque para valores positivos.
+- **Script SQL Exemplo**:
+  ```sql
+  UPDATE estoque
+  SET quantidade = 0
+  WHERE quantidade < 0;
+  ```
+- **Procedimento**: Corrigir automaticamente os registros com quantidades negativas, garantindo que o estoque não seja negativo.
+
+**Procedimento 4: Correção de Inconsistências nos Cadastros de Clientes**
+- **Descrição**: Corrigir inconsistências nos dados de cadastro.
+- **Script SQL Exemplo**:
+  ```sql
+  UPDATE clientes
+  SET nome = upper(nome), email = lower(email)
+  WHERE nome != upper(nome) OR email != lower(email);
+  ```
+- **Procedimento**: Corrigir automaticamente os registros com inconsistências nos dados de cadastro.
+
+#### 3. Medidas Preventivas
+
+**Medida 1: Restrições de Banco de Dados**
+- **Descrição**: Implementar restrições de integridade nos bancos de dados para evitar registros duplicados e valores negativos.
+- **Script SQL Exemplo**:
+  ```sql
+  ALTER TABLE pedidos
+  ADD CONSTRAINT unique_id UNIQUE (id);
+  ALTER TABLE estoque
+  ADD CONSTRAINT quantidade_non_negative CHECK (quantidade >= 0);
+  ```
+
+**Medida 2: Controle de Concorrência**
+- **Descrição**: Implementar mecanismos de controle de concorrência para evitar conflitos ao acessar e atualizar dados simultaneamente.
+- **Procedimento**: Utilizar locks e transações isoladas no banco de dados.
+
+**Medida 3: Validação de Transações**
+- **Descrição**: Implementar procedimentos de validação de transações para garantir a consistência dos dados.
+- **Procedimento**: Validar transações antes de serem confirmadas, corrigindo automaticamente inconsistências.
+
+#### 4. Auditoria e Monitoramento
+
+**Auditoria e Monitoramento**
+- **Descrição**: Implementar estratégias de auditoria e monitoramento contínuos.
+- **Procedimento**: Desenvolver dashboards e relatórios para acompanhar a integridade dos dados em tempo real.
+
+#### 5. Validação das Correções
+
+**Plano de Validação**
+- **Descrição**: Elaborar e executar um plano de validação para verificar a eficácia das correções.
+- **Procedimento**: Executar consultas de validação periódicas e documentar os resultados, ajustando as medidas conforme necessário.
+
+---
+
+**Conclusão:**
+Este plano garante uma abordagem estruturada e eficiente para resolver as inconsistências no banco de dados do sistema de comércio eletrônico, priorizando a integridade, segurança e continuidade operacional. Cada procedimento foi projetado para minimizar a perda de informações e garantir a integridade dos dados.
+
+---
+
+**Encaminhamento:**
+Este resultado intermediário será encaminhado ao Coordenador Geral para revisão e aprovação. A implementação dessas medidas será monitorada e ajustada conforme necessário.
+
+---
+
+**Assinatura:**
+[Seu Nome]  
+[Seu Cargo]  
+[Data]  
+[Seu Contato]  
+[Seu Email]  
+[Seu Departamento]
+
+==============================
+RESULTADO DO SUPERVISOR B
+==============================
+### Resultado Intermediário para Envio ao Coordenador Geral
+
+#### Análise de Riscos e Limitações
+
+1. **Risco de Perda de Informações**
+   - **Descrição**: Durante a correção dos dados, há o risco de perda de informações importantes, especialmente se os registros afetados não forem corretamente identificados ou se os procedimentos de correção não forem bem implementados.
+   - **Mitigação**: Implementar um processo de backup completo antes de iniciar as correções e utilizar scripts de correção que minimizem a perda de dados, como a utilização de transações isoladas.
+
+2. **Risco de Interrupção Operacional**
+   - **Descrição**: As correções e medidas de prevenção podem interromper temporariamente o funcionamento do sistema, afetando a operação normal.
+   - **Mitigação**: Realizar as correções em horários de baixa atividade do sistema e monitorar constantemente o desempenho durante o processo.
+
+3. **Limitações de Tempo e Recursos**
+   - **Descrição**: O tempo e os recursos disponíveis podem limitar a eficiência do processo, especialmente se as correções forem complexas.
+   - **Mitigação**: Planejar o processo com antecedência, priorizando as correções mais críticas e otimizando os recursos disponíveis.
+
+4. **Limitações Técnicas**
+   - **Descrição**: As limitações técnicas podem afetar a implementação das medidas de correção e prevenção, como a complexidade do banco de dados ou a falta de ferramentas adequadas.
+   - **Mitigação**: Utilizar ferramentas de banco de dados robustas e treinar a equipe para lidar com as limitações técnicas.
+
+#### Identificação das Causas das Inconsistências
+
+1. **Pedidos Registrados Mais de Uma Vez**
+   - **Causa**: Erros na integração de sistemas, problemas de sincronização entre sistemas ou falhas no processo de validação de pedidos.
+   - **Estratégia de Investigação**: Utilizar logs de sistema e análises de tráfego para identificar as origens das duplicações.
+
+2. **Divergências entre Valores Pagos e Valores Registrados**
+   - **Causa**: Erros humanos, problemas na integração com os sistemas de pagamento ou falhas no processamento de transações.
+   - **Estratégia de Investigação**: Examinar os logs de transações de pagamento e verificar a integração com os sistemas de pagamento.
+
+3. **Produtos com Quantidades Negativas em Estoque**
+   - **Causa**: Erros na atualização do estoque, problemas na sincronização entre o sistema de vendas e o sistema de estoque.
+   - **Estratégia de Investigação**: Verificar a lógica de atualização do estoque e os logs de transações de venda.
+
+4. **Informações Inconsistentes nos Cadastros de Clientes**
+   - **Causa**: Erros humanos, problemas na integração com sistemas de cadastro ou falhas na validação dos dados.
+   - **Estratégia de Investigação**: Examinar os logs de cadastro e verificar a integração com os sistemas de cadastro.
+
+#### Estratégias para Investigar e Localizar os Registros Afetados
+
+1. **Pedidos Duplicados**
+   - **Consulta SQL**: `SELECT * FROM pedidos WHERE data_criacao = '2023-10-01' AND cliente_id = 123 GROUP BY pedido_id HAVING COUNT(*) > 1`
+   - **Script de Correção**: `DELETE FROM pedidos WHERE pedido_id IN (SELECT pedido_id FROM (SELECT pedido_id, COUNT(*) AS duplicados FROM pedidos GROUP BY pedido_id HAVING COUNT(*) > 1) AS duplicados)`
+
+2. **Divergências entre Valores**
+   - **Consulta SQL**: `SELECT * FROM pedidos WHERE valor_total != valor_pago`
+   - **Script de Correção**: `UPDATE pedidos SET valor_pago = valor_total WHERE valor_pago != valor_total`
+
+3. **Produtos com Quantidades Negativas**
+   - **Consulta SQL**: `SELECT * FROM estoque WHERE quantidade < 0`
+   - **Script de Correção**: `UPDATE estoque SET quantidade = 0 WHERE quantidade < 0`
+
+4. **Informações Inconsistentes nos Cadastros de Clientes**
+   - **Consulta SQL**: `SELECT * FROM clientes WHERE email != lower(email)`
+   - **Script de Correção**: `UPDATE clientes SET email = lower(email) WHERE email != lower(email)`
+
+#### Procedimentos para Corrigir os Dados
+
+1. **Pedidos Duplicados**
+   - **Procedimento**: Realizar a correção em lote, verificando os logs de sistema para identificar as origens das duplicações.
+   - **Integridade**: Utilizar transações isoladas para evitar conflitos durante a correção.
+
+2. **Divergências entre Valores**
+   - **Procedimento**: Atualizar os valores pagos automaticamente, verificando a integração com os sistemas de pagamento.
+   - **Integridade**: Realizar a correção em lote, verificando os logs de transações para garantir a consistência.
+
+3. **Produtos com Quantidades Negativas**
+   - **Procedimento**: Atualizar as quantidades de estoque automaticamente, verificando a lógica de atualização.
+   - **Integridade**: Realizar a correção em lote, verificando os logs de transações de venda para garantir a consistência.
+
+4. **Informações Inconsistentes nos Cadastros de Clientes**
+   - **Procedimento**: Corrigir manualmente os cadastros, verificando a integração com os sistemas de cadastro.
+   - **Integridade**: Realizar a correção em lote, verificando os logs de cadastro para garantir a consistência.
+
+#### Medidas Preventivas
+
+1. **Transações Isoladas**
+   - **Descrição**: Utilizar transações isoladas para garantir a integridade dos dados durante as operações.
+   - **Implementação**: Configurar as transações no banco de dados para garantir a consistência.
+
+2. **Concorrência Controlada**
+   - **Descrição**: Implementar mecanismos de controle de concorrência para evitar conflitos durante as operações.
+   - **Implementação**: Utilizar locks e semáforos para controlar a concorrência.
+
+3. **Restrições de Banco de Dados**
+   - **Descrição**: Implementar restrições de integridade no banco de dados para evitar inserções e atualizações inconsistentes.
+   - **Implementação**: Criar constraints de chave primária, unicidade e validação de dados.
+
+#### Estratégias de Auditoria e Monitoramento
+
+1. **Dashboards e Relatórios**
+   - **Descrição**: Implementar dashboards e relatórios para monitorar a integridade dos dados em tempo real.
+   - **Implementação**: Utilizar ferramentas de BI (Business Intelligence) para criar dashboards e relatórios.
+
+2. **Logs de Sistema**
+   - **Descrição**: Manter logs de sistema detalhados para rastrear as operações e identificar inconsistências.
+   - **Implementação**: Configurar logs de sistema para registrar todas as operações relevantes.
+
+#### Plano de Validação
+
+1. **Testes de Integração**
+   - **Descrição**: Realizar testes de integração para verificar a consistência dos dados após as correções.
+   - **Implementação**: Executar testes de integração em um ambiente de teste antes de implementar as correções no ambiente de produção.
+
+2. **Auditoria Manual**
+   - **Descrição**: Realizar auditorias manuais para verificar a consistência dos dados em amostras representativas.
+   - **Implementação**: Selecionar amostras aleatórias de dados para auditoria manual.
+
+3. **Relatórios de Validade**
+   - **Descrição**: Gerar relatórios de validade para verificar a consistência dos dados após as correções.
+   - **Implementação**: Utilizar ferramentas de BI para gerar relatórios de validade.
+
+#### Conclusão
+
+O plano proposto aborda as causas das inconsistências, estratégias para investigação e localização dos registros afetados, procedimentos para correção dos dados, medidas preventivas, auditoria e monitoramento, e um plano de validação. Prioriza a integridade, segurança e continuidade operacional, minimizando os riscos e limitações identificadas. A documentação detalhada de cada etapa do processo é crucial para garantir a eficácia do plano.
+
+---
+
+Este resultado intermediário foi elaborado com base na análise dos riscos, identificação das causas das inconsistências, estratégias de correção, medidas preventivas, auditoria e plano de validação. O próximo passo será a revisão final pelo Coordenador Geral antes da implementação no ambiente de produção.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Resultado Final para Envio ao Coordenador Geral
+
+#### Análise de Riscos e Limitações
+
+1. **Risco de Perda de Informações**
+   - **Descrição**: Durante a correção dos dados, há o risco de perda de informações importantes, especialmente se os registros afetados não forem corretamente identificados ou se os procedimentos de correção não forem bem implementados.
+   - **Mitigação**: Implementar um processo de backup completo antes de iniciar as correções e utilizar scripts de correção que minimizem a perda de dados, como a utilização de transações isoladas.
+
+2. **Risco de Interrupção Operacional**
+   - **Descrição**: As correções e medidas de prevenção podem interromper temporariamente o funcionamento do sistema, afetando a operação normal.
+   - **Mitigação**: Realizar as correções em horários de baixa atividade do sistema e monitorar constantemente o desempenho durante o processo.
+
+3. **Limitações de Tempo e Recursos**
+   - **Descrição**: O tempo e os recursos disponíveis podem limitar a eficiência do processo, especialmente se as correções forem complexas.
+   - **Mitigação**: Planejar o processo com antecedência, priorizando as correções mais críticas e otimizando os recursos disponíveis.
+
+4. **Limitações Técnicas**
+   - **Descrição**: As limitações técnicas podem afetar a implementação das medidas de correção e prevenção, como a complexidade do banco de dados ou a falta de ferramentas adequadas.
+   - **Mitigação**: Utilizar ferramentas de banco de dados robustas e treinar a equipe para lidar com as limitações técnicas.
+
+#### Identificação das Causas das Inconsistências
+
+1. **Pedidos Registrados Mais de Uma Vez**
+   - **Causa**: Erros na integração de sistemas, problemas de sincronização entre sistemas ou falhas no processo de validação de pedidos.
+   - **Estratégia de Investigação**: Utilizar logs de sistema e análises de tráfego para identificar as origens das duplicações.
+
+2. **Divergências entre Valores Pagos e Valores Registrados**
+   - **Causa**: Erros humanos, problemas na integração com os sistemas de pagamento ou falhas no processamento de transações.
+   - **Estratégia de Investigação**: Examinar os logs de transações de pagamento e verificar a integração com os sistemas de pagamento.
+
+3. **Produtos com Quantidades Negativas em Estoque**
+   - **Causa**: Erros na atualização do estoque, problemas na sincronização entre o sistema de vendas e o sistema de estoque.
+   - **Estratégia de Investigação**: Verificar a lógica de atualização do estoque e os logs de transações de venda.
+
+4. **Informações Inconsistentes nos Cadastros de Clientes**
+   - **Causa**: Erros humanos, problemas na integração com sistemas de cadastro ou falhas na validação dos dados.
+   - **Estratégia de Investigação**: Examinar os logs de cadastro e verificar a integração com os sistemas de cadastro.
+
+#### Estratégias para Investigar e Localizar os Registros Afetados
+
+1. **Pedidos Duplicados**
+   - **Consulta SQL**: `SELECT * FROM pedidos WHERE data_criacao = '2023-10-01' AND cliente_id = 123 GROUP BY pedido_id HAVING COUNT(*) > 1`
+   - **Script de Correção**: `DELETE FROM pedidos WHERE pedido_id IN (SELECT pedido_id FROM (SELECT pedido_id, COUNT(*) AS duplicados FROM pedidos GROUP BY pedido_id HAVING COUNT(*) > 1) AS duplicados)`
+
+2. **Divergências entre Valores**
+   - **Consulta SQL**: `SELECT * FROM pedidos WHERE valor_total != valor_pago`
+   - **Script de Correção**: `UPDATE pedidos SET valor_pago = valor_total WHERE valor_pago != valor_total`
+
+3. **Produtos com Quantidades Negativas**
+   - **Consulta SQL**: `SELECT * FROM estoque WHERE quantidade < 0`
+   - **Script de Correção**: `UPDATE estoque SET quantidade = 0 WHERE quantidade < 0`
+
+4. **Informações Inconsistentes nos Cadastros de Clientes**
+   - **Consulta SQL**: `SELECT * FROM clientes WHERE email != lower(email)`
+   - **Script de Correção**: `UPDATE clientes SET email = lower(email) WHERE email != lower(email)`
+
+#### Procedimentos para Corrigir os Dados
+
+1. **Pedidos Duplicados**
+   - **Procedimento**: Realizar a correção em lote, verificando os logs de sistema para identificar as origens das duplicações.
+   - **Integridade**: Utilizar transações isoladas para evitar conflitos durante a correção.
+
+2. **Divergências entre Valores**
+   - **Procedimento**: Atualizar os valores pagos automaticamente, verificando a integração com os sistemas de pagamento.
+   - **Integridade**: Realizar a correção em lote, verificando os logs de transações para garantir a consistência.
+
+3. **Produtos com Quantidades Negativas**
+   - **Procedimento**: Atualizar as quantidades de estoque automaticamente, verificando a lógica de atualização.
+   - **Integridade**: Realizar a correção em lote, verificando os logs de transações de venda para garantir a consistência.
+
+4. **Informações Inconsistentes nos Cadastros de Clientes**
+   - **Procedimento**: Corrigir manualmente os cadastros, verificando a integração com os sistemas de cadastro.
+   - **Integridade**: Realizar a correção em lote, verificando os logs de cadastro para garantir a consistência.
+
+#### Medidas Preventivas
+
+1. **Transações Isoladas**
+   - **Descrição**: Utilizar transações isoladas para garantir a integridade dos dados durante as operações.
+   - **Implementação**: Configurar as transações no banco de dados para garantir a consistência.
+
+2. **Concorrência Controlada**
+   - **Descrição**: Implementar mecanismos de controle de concorrência para evitar conflitos durante as operações.
+   - **Implementação**: Utilizar locks e semáforos para controlar a concorrência.
+
+3. **Restrições de Banco de Dados**
+   - **Descrição**: Implementar restrições de integridade no banco de dados para evitar inserções e atualizações inconsistentes.
+   - **Implementação**: Criar constraints de chave primária, unicidade e validação de dados.
+
+#### Estratégias de Auditoria e Monitoramento
+
+1. **Dashboards e Relatórios**
+   - **Descrição**: Implementar dashboards e relatórios para monitorar a integridade dos dados em tempo real.
+   - **Implementação**: Utilizar ferramentas de BI (Business Intelligence) para criar dashboards e relatórios.
+
+2. **Logs de Sistema**
+   - **Descrição**: Manter logs de sistema detalhados para rastrear as operações e identificar inconsistências.
+   - **Implementação**: Configurar logs de sistema para registrar todas as operações relevantes.
+
+#### Plano de Validação
+
+1. **Testes de Integração**
+   - **Descrição**: Realizar testes de integração para verificar a consistência dos dados após as correções.
+   - **Implementação**: Executar testes de integração em um ambiente de teste antes de implementar as correções no ambiente de produção.
+
+2. **Auditoria Manual**
+   - **Descrição**: Realizar auditorias manuais para verificar a consistência dos dados em amostras representativas.
+   - **Implementação**: Selecionar amostras aleatórias de dados para auditoria manual.
+
+3. **Relatórios de Validade**
+   - **Descrição**: Gerar relatórios de validade para verificar a consistência dos dados após as correções.
+   - **Implementação**: Utilizar ferramentas de BI para gerar relatórios de validade.
+
+#### Conclusão
+
+O plano proposto aborda as causas das inconsistências, estratégias para investigação e localização dos registros afetados, procedimentos para correção dos dados, medidas preventivas, auditoria e monitoramento, e um plano de validação. Prioriza a integridade, segurança e continuidade operacional, minimizando os riscos e limitações identificadas. A documentação detalhada de cada etapa do processo é crucial para garantir a eficácia do plano.
+
+---
+
+Este resultado final foi elaborado com base na análise dos riscos, identificação das causas das inconsistências, estratégias de correção, medidas preventivas, auditoria e plano de validação. O próximo passo será a revisão final pelo Coordenador Geral antes da implementação no ambiente de produção.

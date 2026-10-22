@@ -1,0 +1,898 @@
+  - Análise de logs de transações de pagamento.
+  - Consultas ao banco de dados para identificar divergências.
+
+**Produtos com Quantidades Negativas em Estoque:**
+- **Causas Possíveis:**
+  - Erros no processamento de devoluções ou cancelamentos.
+  - Problemas na atualização do estoque após transações.
+  - Falhas na integração entre sistemas de vendas e estoque.
+- **Documentação:**
+  - Análise de logs de transações de devolução e cancelamento.
+  - Consultas ao banco de dados para identificar padrões de estoque negativo.
+
+**Informações Inconsistentes nos Cadastros de Clientes:**
+- **Causas Possíveis:**
+  - Erros na entrada de dados.
+  - Problemas na integração com sistemas de cadastro.
+  - Falhas na validação de dados.
+- **Documentação:**
+  - Análise de logs de cadastro de clientes.
+  - Consultas ao banco de dados para identificar inconsistências.
+
+#### 2. Estratégias para Investigar e Localizar os Registros Afetados
+
+**Pedidos Duplicados:**
+- **Consulta SQL:**
+  ```sql
+  SELECT * FROM pedidos
+  WHERE id IN (
+    SELECT id FROM pedidos
+    GROUP BY id
+    HAVING COUNT(*) > 1
+  );
+  ```
+
+**Divergências entre Valores Pagos e Valores Registrados:**
+- **Consulta SQL:**
+  ```sql
+  SELECT p.id, p.valor_total, pg.valor_pago
+  FROM pedidos p
+  JOIN pagamentos pg ON p.id = pg.id_pedido
+  WHERE p.valor_total != pg.valor_pago;
+  ```
+
+**Produtos com Quantidades Negativas em Estoque:**
+- **Consulta SQL:**
+  ```sql
+  SELECT * FROM estoque
+  WHERE quantidade < 0;
+  ```
+
+**Informações Inconsistentes nos Cadastros de Clientes:**
+- **Consulta SQL:**
+  ```sql
+  SELECT * FROM clientes
+  WHERE (campo1 != valor_esperado OR campo2 != valor_esperado) AND id IN (
+    SELECT id FROM clientes
+    GROUP BY id
+    HAVING COUNT(*) > 1
+  );
+  ```
+
+#### 3. Procedimentos para Corrigir os Dados
+
+**Pedidos Duplicados:**
+- **Procedimento:**
+  - Identificar o pedido mais recente e manter apenas suas informações.
+  - Excluir os pedidos duplicados, garantindo que as informações relevantes sejam transferidas para o pedido principal.
+
+**Divergências entre Valores Pagos e Valores Registrados:**
+- **Procedimento:**
+  - Corrigir os valores registrados no banco de dados para coincidir com os valores pagos.
+  - Realizar ajustes contábeis necessários.
+
+**Produtos com Quantidades Negativas em Estoque:**
+- **Procedimento:**
+  - Realizar ajustes no estoque para corrigir as quantidades negativas.
+  - Implementar verificações adicionais para evitar estoques negativos no futuro.
+
+**Informações Inconsistentes nos Cadastros de Clientes:**
+- **Procedimento:**
+  - Corrigir os campos inconsistentes nos cadastros de clientes.
+  - Implementar validações adicionais para garantir a consistência dos dados.
+
+#### 4. Medidas Preventivas
+
+**Transações:**
+- **Restrições de Banco de Dados:**
+  - Implementar regras de integridade referencial.
+  - Adicionar validações de entrada para garantir que os dados sejam consistentes.
+
+**Concorrência:**
+- **Controle de Concorrência:**
+  - Implementar transações isoladas para evitar conflitos durante a atualização de dados.
+  - Utilizar locks para garantir a consistência dos dados.
+
+**Restrições de Banco de Dados:**
+- **Políticas de Integridade:**
+  - Implementar regras de integridade no banco de dados para evitar dados inconsistentes.
+  - Adicionar validações nos fluxos de negócios para garantir a consistência dos dados.
+
+#### 5. Estratégias de Auditoria e Monitoramento
+
+**Auditoria:**
+- **Estratégias:**
+  - Implementar logs detalhados de todas as transações.
+  - Realizar auditorias periódicas para verificar a consistência dos dados.
+  - Implementar alertas para notificar possíveis inconsistências.
+
+**Monitoramento:**
+- **Estratégias:**
+  - Monitorar os logs de transações em tempo real.
+  - Implementar dashboards para visualização da integridade dos dados.
+  - Realizar verificações automáticas de integridade dos dados.
+
+#### 6. Plano de Validação
+
+**Plano de Validação:**
+- **Etapas:**
+  - Executar consultas SQL para verificar a correção dos dados.
+  - Realizar testes de integração entre sistemas.
+  - Realizar auditorias e monitoramento para verificar a eficácia das correções.
+  - Documentar os resultados e fornecer relatórios detalhados.
+
+### Relatório Detalhado
+
+**Relatório de Identificação das Causas:**
+- **Análise de Logs e Consultas ao Banco de Dados:**
+  - Detalhes sobre os padrões identificados e as causas possíveis.
+  - Documentação completa das consultas SQL e resultados.
+
+**Relatório de Investigação e Localização dos Registros Afetados:**
+- **Resultados das Consultas SQL:**
+  - Listagem dos registros duplicados, divergentes, com quantidades negativas e inconsistentes.
+  - Análise dos resultados e sugestões de ação.
+
+**Relatório de Procedimentos para Corrigir os Dados:**
+- **Procedimentos Detalhados:**
+  - Passo a passo para corrigir os dados, garantindo a integridade do banco de dados.
+  - Documentação das medidas preventivas implementadas.
+
+**Relatório de Medidas Preventivas:**
+- **Políticas e Restrições Implementadas:**
+  - Detalhes sobre as políticas e restrições de banco de dados implementadas.
+  - Documentação das medidas preventivas e seus impactos.
+
+**Relatório de Auditoria e Monitoramento:**
+- **Estratégias Implementadas:**
+  - Detalhes sobre as estratégias de auditoria e monitoramento implementadas.
+  - Documentação dos dashboards e alertas implementados.
+
+**Relatório de Plano de Validação:**
+- **Resultados da Validação:**
+  - Detalhes sobre a execução do plano de validação.
+  - Documentação dos resultados e conclusões finais.
+
+Este relatório detalhado será fornecido ao Analista para a próxima etapa do processo, garantindo a integridade, a segurança e a continuidade operacional do sistema.
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Contribuição do Analista
+
+#### 1. Estratégias para Investigar e Localizar os Registros Afetados
+
+**Etapas de Investigação:**
+
+1. **Análise de Logs:**
+   - Realizar uma análise detalhada dos logs de transações para identificar padrões de atividades suspeitas, como múltiplas inserções de pedidos em curtos intervalos de tempo.
+   - Utilizar ferramentas de análise de logs para detectar atividades anormais.
+
+2. **Consultas SQL:**
+   - Desenvolver consultas SQL para identificar registros duplicados, utilizando funções de agregação e comparações de campos.
+   - Consultas para identificar divergências entre valores pagos e registrados, utilizando comparações de campos.
+   - Consultas para identificar produtos com quantidades negativas em estoque, utilizando condições WHERE.
+   - Consultas para identificar inconsistências nos cadastros de clientes, utilizando comparações de campos.
+
+3. **Scripts de Análise:**
+   - Desenvolver scripts de análise que automatizem a execução das consultas e exibam os resultados de forma clara e organizada.
+   - Utilizar ferramentas de BI (Business Intelligence) para visualizar os resultados de forma intuitiva.
+
+**Etapas de Localização:**
+
+1. **Identificação de Registros Duplicados:**
+   - Utilizar a função `ROW_NUMBER()` com uma cláusula `OVER()` para identificar registros duplicados.
+   - Consulta exemplo:
+     ```sql
+     SELECT *, ROW_NUMBER() OVER (PARTITION BY PedidoID, ClienteID, DataPedido ORDER BY DataPedido) as RowNum
+     FROM Pedidos
+     WHERE RowNum > 1;
+     ```
+
+2. **Identificação de Divergências de Valores:**
+   - Consulta exemplo:
+     ```sql
+     SELECT PedidoID, ClienteID, ValorPago, ValorRegistrado
+     FROM Pedidos
+     WHERE ValorPago <> ValorRegistrado;
+     ```
+
+3. **Identificação de Produtos com Quantidades Negativas:**
+   - Consulta exemplo:
+     ```sql
+     SELECT ProdutoID, Quantidade
+     FROM Estoque
+     WHERE Quantidade < 0;
+     ```
+
+4. **Identificação de Inconsistências nos Cadastros de Clientes:**
+   - Consulta exemplo:
+     ```sql
+     SELECT ClienteID, Nome, Email, Telefone
+     FROM Clientes
+     WHERE Nome <> Email OR Nome <> Telefone;
+     ```
+
+#### 2. Procedimentos para Corrigir os Dados
+
+1. **Correção de Registros Duplicados:**
+   - Utilizar a cláusula `DELETE` para remover registros duplicados, garantindo a integridade do banco de dados.
+   - Exemplo:
+     ```sql
+     DELETE FROM Pedidos
+     WHERE PedidoID IN (
+         SELECT PedidoID
+         FROM (
+             SELECT PedidoID, ROW_NUMBER() OVER (PARTITION BY PedidoID, ClienteID, DataPedido ORDER BY DataPedido) as RowNum
+             FROM Pedidos
+         ) T
+         WHERE RowNum > 1
+     );
+     ```
+
+2. **Correção de Divergências de Valores:**
+   - Atualizar os valores registrados para corresponder aos valores pagos.
+   - Exemplo:
+     ```sql
+     UPDATE Pedidos
+     SET ValorRegistrado = ValorPago
+     WHERE ValorPago <> ValorRegistrado;
+     ```
+
+3. **Correção de Quantidades Negativas:**
+   - Atualizar as quantidades para valores positivos.
+   - Exemplo:
+     ```sql
+     UPDATE Estoque
+     SET Quantidade = 0
+     WHERE Quantidade < 0;
+     ```
+
+4. **Correção de Inconsistências nos Cadastros de Clientes:**
+   - Atualizar os campos inconsistentes com valores corretos.
+   - Exemplo:
+     ```sql
+     UPDATE Clientes
+     SET Nome = Email, Telefone = Nome
+     WHERE Nome <> Email OR Nome <> Telefone;
+     ```
+
+**Garantia de Integridade:**
+- Realizar backup do banco de dados antes de qualquer alteração.
+- Implementar transações (BEGIN TRANSACTION, COMMIT, ROLLBACK) para garantir a integridade dos dados durante as correções.
+
+#### 3. Medidas Preventivas
+
+1. **Políticas de Transações:**
+   - Implementar transações ACID (Atomicidade, Consistência, Isolamento, Durabilidade) para garantir a integridade dos dados.
+   - Exemplo:
+     ```sql
+     BEGIN TRANSACTION;
+     -- Realizar as atualizações
+     COMMIT;
+     ```
+
+2. **Concorrência e Restrições de Banco de Dados:**
+   - Implementar restrições de chave primária e exclusividade para evitar registros duplicados.
+   - Implementar restrições de integridade referencial para manter a consistência entre tabelas.
+   - Exemplo:
+     ```sql
+     ALTER TABLE Pedidos
+     ADD CONSTRAINT PK_Pedidos PRIMARY KEY (PedidoID);
+     ```
+
+3. **Triggers e Procedimentos Armazenados:**
+   - Implementar triggers para validar os dados antes de inserir ou atualizar registros.
+   - Exemplo:
+     ```sql
+     CREATE TRIGGER trg_Pedidos_Validate
+     ON Pedidos
+     FOR INSERT, UPDATE
+     AS
+     BEGIN
+         IF (SELECT ValorPago, ValorRegistrado FROM inserted) <> (SELECT ValorPago, ValorRegistrado FROM Pedidos WHERE PedidoID = (SELECT PedidoID FROM inserted))
+             RAISERROR('Valores pagos e registrados devem ser iguais', 16, 1);
+     END;
+     ```
+
+#### 4. Auditoria e Monitoramento
+
+1. **Estratégias de Auditoria:**
+   - Implementar auditoria de logs para monitorar todas as alterações no banco de dados.
+   - Utilizar ferramentas de auditoria de banco de dados para registrar todas as transações.
+
+2. **Monitoramento em Tempo Real:**
+   - Implementar monitoramento em tempo real para detectar atividades suspeitas.
+   - Utilizar ferramentas de monitoramento de banco de dados para alertas em tempo real.
+
+#### 5. Plano de Validação
+
+1. **Execução de Consultas de Verificação:**
+   - Executar consultas de verificação para garantir que as correções foram efetivamente realizadas.
+   - Exemplo:
+     ```sql
+     SELECT COUNT(*) FROM Pedidos WHERE PedidoID IN (SELECT PedidoID FROM Duplicates);
+     ```
+
+2. **Relatórios de Validade:**
+   - Gerar relatórios detalhados sobre a validade dos dados após as correções.
+   - Exemplo:
+     ```sql
+     SELECT COUNT(*) FROM Pedidos WHERE ValorPago = ValorRegistrado;
+     ```
+
+3. **Feedback e Ajustes:**
+   - Coordenar a execução do plano de validação e fornecer feedback ao Pesquisador.
+   - Realizar ajustes necessários com base nos resultados da validação.
+
+### Conclusão
+
+Este plano de correção e prevenção visa garantir a integridade, segurança e continuidade operacional do sistema de comércio eletrônico. As etapas propostas priorizam a eficiência técnica e a minimização de perdas de informações, garantindo que o sistema continue operando durante a maior parte do processo de correção.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Contribuição para o Supervisor B
+
+#### Análise dos Riscos e Limitações
+
+1. **Identificação das Causas**:
+   - **Riscos**: A profundidade da análise pode ser limitada por tempo e recursos, o que pode resultar em causas complexas ou múltiplas não serem consideradas adequadamente.
+   - **Critérios**: Ajustes na metodologia de análise podem ser necessários para garantir que todas as possíveis causas sejam consideradas, mesmo com limitações de tempo e recursos.
+
+2. **Investigação e Localização dos Registros Afetados**:
+   - **Riscos**: Consultas SQL e scripts podem ser complexas, levando a erros de sintaxe ou lógica, o que pode resultar em registros importantes não sendo identificados corretamente.
+   - **Critérios**: Verificar a consistência dos resultados das consultas para garantir que todos os registros afetados sejam identificados corretamente.
+
+3. **Correção dos Dados**:
+   - **Riscos**: Procedimentos de correção podem ser complexos, o que pode resultar em perda de dados ou corrupção do banco de dados.
+   - **Critérios**: Verificar a integridade dos dados antes e após a correção para garantir que nenhuma informação valiosa seja perdida.
+
+4. **Medidas Preventivas**:
+   - **Riscos**: Políticas e restrições de banco de dados podem ser complexas de implementar, o que pode resultar em medidas preventivas ineficazes.
+   - **Critérios**: Verificar a eficácia das políticas e restrições propostas para garantir que elas sejam robustas e eficientes.
+
+5. **Auditoria e Monitoramento**:
+   - **Riscos**: Estratégias de auditoria e monitoramento podem ser complexas de implementar, o que pode resultar em falhas no monitoramento contínuo do sistema.
+   - **Critérios**: Verificar a eficácia das estratégias de auditoria e monitoramento para garantir que elas estejam alinhadas com as necessidades do sistema.
+
+6. **Validação das Correções**:
+   - **Riscos**: Plano de validação pode ser complexo de executar, o que pode resultar em falhas na validação das correções.
+   - **Critérios**: Verificar a eficácia do plano de validação para garantir que todas as correções sejam efetivamente validadas.
+
+#### Limitações
+
+- **Tempo e Recursos**: Limitações de tempo e recursos para a execução de todas as etapas do processo podem afetar a profundidade e a eficiência do trabalho.
+- **Integridade do Banco de Dados**: Risco de perda ou corrupção de dados durante a correção.
+- **Performance do Sistema**: Risco de desempenho reduzido do sistema durante a execução das auditorias e monitoramento.
+
+#### Riscos
+
+- **Perda de Dados**: Risco de perda de dados importantes durante a correção.
+- **Ineficácia das Medidas Preventivas**: Risco de medidas preventivas ineficazes, levando a futuras inconsistências.
+- **Falha no Monitoramento**: Risco de falha no monitoramento contínuo do sistema, levando a novas inconsistências.
+
+#### Critérios
+
+- **Precisão e Consistência**: Verificar a precisão e consistência de todas as etapas do processo.
+- **Eficiência**: Garantir que todas as etapas sejam executadas de forma eficiente, sem comprometer a integridade do sistema.
+- **Alinhamento com Objetivos**: Verificar que todas as etapas estejam alinhadas com os objetivos estabelecidos.
+
+### Recomendações
+
+1. **Aprofundamento da Análise**:
+   - Recomenda-se aprofundar a análise das causas, considerando ferramentas de análise de logs e relatórios para identificar padrões e causas complexas.
+
+2. **Testes em Ambiente de Desenvolvimento**:
+   - Recomenda-se realizar testes em um ambiente de desenvolvimento antes de implementar as correções no ambiente de produção para minimizar riscos.
+
+3. **Implementação Gradual**:
+   - Recomenda-se implementar medidas preventivas e correções de forma gradual, monitorando o desempenho e a integridade do sistema em cada etapa.
+
+4. **Documentação e Treinamento**:
+   - Recomenda-se documentar todos os procedimentos e treinar os equipes responsáveis para garantir a continuidade operacional e a compreensão dos processos.
+
+5. **Monitoramento Contínuo**:
+   - Recomenda-se implementar um sistema de monitoramento contínuo após a correção, utilizando ferramentas de análise de dados para detectar novas inconsistências rapidamente.
+
+6. **Validação Rígida**:
+   - Recomenda-se uma validação rígida das correções, incluindo testes de unidade, integração e aceitação para garantir que as correções foram efetivamente implementadas.
+
+Essas recomendações visam garantir que o processo de correção seja eficiente, seguro e alinhado com os objetivos estabelecidos, minimizando riscos e limitações.
+
+==============================
+RESULTADO DO SUPERVISOR A
+==============================
+### Relatório Intermediário para o Coordenador Geral
+
+#### 1. Estratégias para Investigar e Localizar os Registros Afetados
+
+**Etapas de Investigação:**
+
+1. **Análise de Logs:**
+   - Realizar uma análise detalhada dos logs de transações para identificar padrões de atividades suspeitas, como múltiplas inserções de pedidos em curtos intervalos de tempo.
+   - Utilizar ferramentas de análise de logs para detectar atividades anormais.
+
+2. **Consultas SQL:**
+   - Desenvolver consultas SQL para identificar registros duplicados, utilizando funções de agregação e comparações de campos.
+   - Consultas para identificar divergências entre valores pagos e registrados, utilizando comparações de campos.
+   - Consultas para identificar produtos com quantidades negativas em estoque, utilizando condições WHERE.
+   - Consultas para identificar inconsistências nos cadastros de clientes, utilizando comparações de campos.
+
+3. **Scripts de Análise:**
+   - Desenvolver scripts de análise que automatizem a execução das consultas e exibam os resultados de forma clara e organizada.
+   - Utilizar ferramentas de BI (Business Intelligence) para visualizar os resultados de forma intuitiva.
+
+**Etapas de Localização:**
+
+1. **Identificação de Registros Duplicados:**
+   - Utilizar a função `ROW_NUMBER()` com uma cláusula `OVER()` para identificar registros duplicados.
+   - Consulta exemplo:
+     ```sql
+     SELECT *, ROW_NUMBER() OVER (PARTITION BY PedidoID, ClienteID, DataPedido ORDER BY DataPedido) as RowNum
+     FROM Pedidos
+     WHERE RowNum > 1;
+     ```
+
+2. **Identificação de Divergências de Valores:**
+   - Consulta exemplo:
+     ```sql
+     SELECT PedidoID, ClienteID, ValorPago, ValorRegistrado
+     FROM Pedidos
+     WHERE ValorPago <> ValorRegistrado;
+     ```
+
+3. **Identificação de Produtos com Quantidades Negativas:**
+   - Consulta exemplo:
+     ```sql
+     SELECT ProdutoID, Quantidade
+     FROM Estoque
+     WHERE Quantidade < 0;
+     ```
+
+4. **Identificação de Inconsistências nos Cadastros de Clientes:**
+   - Consulta exemplo:
+     ```sql
+     SELECT ClienteID, Nome, Email, Telefone
+     FROM Clientes
+     WHERE Nome <> Email OR Nome <> Telefone;
+     ```
+
+#### 2. Procedimentos para Corrigir os Dados
+
+1. **Correção de Registros Duplicados:**
+   - Utilizar a cláusula `DELETE` para remover registros duplicados, garantindo a integridade do banco de dados.
+   - Exemplo:
+     ```sql
+     DELETE FROM Pedidos
+     WHERE PedidoID IN (
+         SELECT PedidoID
+         FROM (
+             SELECT PedidoID, ROW_NUMBER() OVER (PARTITION BY PedidoID, ClienteID, DataPedido ORDER BY DataPedido) as RowNum
+             FROM Pedidos
+         ) T
+         WHERE RowNum > 1
+     );
+     ```
+
+2. **Correção de Divergências de Valores:**
+   - Atualizar os valores registrados para corresponder aos valores pagos.
+   - Exemplo:
+     ```sql
+     UPDATE Pedidos
+     SET ValorRegistrado = ValorPago
+     WHERE ValorPago <> ValorRegistrado;
+     ```
+
+3. **Correção de Quantidades Negativas:**
+   - Atualizar as quantidades para valores positivos.
+   - Exemplo:
+     ```sql
+     UPDATE Estoque
+     SET Quantidade = 0
+     WHERE Quantidade < 0;
+     ```
+
+4. **Correção de Inconsistências nos Cadastros de Clientes:**
+   - Atualizar os campos inconsistentes com valores corretos.
+   - Exemplo:
+     ```sql
+     UPDATE Clientes
+     SET Nome = Email, Telefone = Nome
+     WHERE Nome <> Email OR Nome <> Telefone;
+     ```
+
+**Garantia de Integridade:**
+- Realizar backup do banco de dados antes de qualquer alteração.
+- Implementar transações (BEGIN TRANSACTION, COMMIT, ROLLBACK) para garantir a integridade dos dados durante as correções.
+
+#### 3. Medidas Preventivas
+
+1. **Políticas de Transações:**
+   - Implementar transações ACID (Atomicidade, Consistência, Isolamento, Durabilidade) para garantir a integridade dos dados.
+   - Exemplo:
+     ```sql
+     BEGIN TRANSACTION;
+     -- Realizar as atualizações
+     COMMIT;
+     ```
+
+2. **Concorrência e Restrições de Banco de Dados:**
+   - Implementar restrições de chave primária e exclusividade para evitar registros duplicados.
+   - Implementar restrições de integridade referencial para manter a consistência entre tabelas.
+   - Exemplo:
+     ```sql
+     ALTER TABLE Pedidos
+     ADD CONSTRAINT PK_Pedidos PRIMARY KEY (PedidoID);
+     ```
+
+3. **Triggers e Procedimentos Armazenados:**
+   - Implementar triggers para validar os dados antes de inserir ou atualizar registros.
+   - Exemplo:
+     ```sql
+     CREATE TRIGGER trg_Pedidos_Validate
+     ON Pedidos
+     FOR INSERT, UPDATE
+     AS
+     BEGIN
+         IF (SELECT ValorPago, ValorRegistrado FROM inserted) <> (SELECT ValorPago, ValorRegistrado FROM Pedidos WHERE PedidoID = (SELECT PedidoID FROM inserted))
+             RAISERROR('Valores pagos e registrados devem ser iguais', 16, 1);
+     END;
+     ```
+
+#### 4. Auditoria e Monitoramento
+
+1. **Estratégias de Auditoria:**
+   - Implementar auditoria de logs para monitorar todas as alterações no banco de dados.
+   - Utilizar ferramentas de auditoria de banco de dados para registrar todas as transações.
+
+2. **Monitoramento em Tempo Real:**
+   - Implementar monitoramento em tempo real para detectar atividades suspeitas.
+   - Utilizar ferramentas de monitoramento de banco de dados para alertas em tempo real.
+
+#### 5. Plano de Validação
+
+1. **Execução de Consultas de Verificação:**
+   - Executar consultas de verificação para garantir que as correções foram efetivamente realizadas.
+   - Exemplo:
+     ```sql
+     SELECT COUNT(*) FROM Pedidos WHERE PedidoID IN (SELECT PedidoID FROM Duplicates);
+     ```
+
+2. **Relatórios de Validade:**
+   - Gerar relatórios detalhados sobre a validade dos dados após as correções.
+   - Exemplo:
+     ```sql
+     SELECT COUNT(*) FROM Pedidos WHERE ValorPago = ValorRegistrado;
+     ```
+
+3. **Feedback e Ajustes:**
+   - Coordenar a execução do plano de validação e fornecer feedback ao Pesquisador.
+   - Realizar ajustes necessários com base nos resultados da validação.
+
+### Conclusão
+
+Este plano de correção e prevenção visa garantir a integridade, segurança e continuidade operacional do sistema de comércio eletrônico. As etapas propostas priorizam a eficiência técnica e a minimização de perdas de informações, garantindo que o sistema continue operando durante a maior parte do processo de correção.
+
+### Solicitações Finais
+
+1. **Aprovação para Execução:**
+   - Solicitamos a aprovação para a execução das etapas de correção e implementação das medidas preventivas.
+   
+2. **Feedback:**
+   - Solicitamos feedback do Coordenador Geral para ajustes e melhorias no plano.
+
+3. **Recursos Adicionais:**
+   - Solicitamos recursos adicionais, se necessário, para a execução das etapas propostas.
+
+### Encaminhamento
+
+Este relatório será encaminhado para o Coordenador Geral para aprovação e ação.
+
+---
+
+**Assinatura:**
+
+**Nome do Analista:**
+**Cargo:**
+**Data:**
+
+---
+
+**Assinatura:**
+
+**Nome do Coordenador Geral:**
+**Cargo:**
+**Data:**
+
+---
+
+Este relatório intermediário foi elaborado para garantir a continuidade operacional do sistema de comércio eletrônico, corrigindo problemas identificados e implementando medidas preventivas.
+
+==============================
+RESULTADO DO SUPERVISOR B
+==============================
+### Plano de Diagnóstico e Correção do Sistema de Comércio Eletrônico
+
+#### 1. Identificação das Causas
+
+**Causas Possíveis:**
+- **Pedidos Registrados Mais de Uma Vez:**
+  - Erros de integração entre sistemas.
+  - Problemas de sincronização entre diferentes serviços.
+  - Falhas no processamento de transações.
+
+- **Divergências entre Valores Pagos e Valores Registrados:**
+  - Erros na lógica de cálculo.
+  - Problemas com integração de sistemas de pagamento.
+  - Erros humanos na entrada de dados.
+
+- **Produtos com Quantidades Negativas em Estoque:**
+  - Erros na atualização do estoque.
+  - Problemas na sincronização entre diferentes sistemas.
+  - Falhas no processamento de devoluções ou retornos.
+
+- **Informações Inconsistentes nos Cadastros de Clientes:**
+  - Erros na entrada de dados.
+  - Problemas na integração de diferentes sistemas de cadastro.
+  - Falhas na validação de dados.
+
+#### 2. Estratégias para Investigar e Localizar os Registros Afetados
+
+**Estratégias:**
+- **Pedidos Registrados Mais de Uma Vez:**
+  - Consultas SQL para identificar duplicatas.
+  - Uso de logs de transações para verificar a origem.
+
+- **Divergências entre Valores Pagos e Valores Registrados:**
+  - Consultas SQL comparando valores pagos com valores registrados.
+  - Uso de scripts para identificar discrepâncias.
+
+- **Produtos com Quantidades Negativas em Estoque:**
+  - Consultas SQL para identificar produtos com quantidades negativas.
+  - Uso de logs de transações para verificar a origem.
+
+- **Informações Inconsistentes nos Cadastros de Clientes:**
+  - Consultas SQL para identificar registros inconsistentes.
+  - Uso de scripts para validar campos específicos.
+
+#### 3. Procedimentos para Corrigir os Dados Preservando sua Integridade
+
+**Procedimentos:**
+- **Pedidos Registrados Mais de Uma Vez:**
+  - Exclusão dos registros duplicados.
+  - Atualização do status dos pedidos duplicados.
+
+- **Divergências entre Valores Pagos e Valores Registrados:**
+  - Correção dos valores registrados.
+  - Atualização dos registros de pagamento.
+
+- **Produtos com Quantidades Negativas em Estoque:**
+  - Atualização das quantidades em estoque.
+  - Correção dos registros de saída.
+
+- **Informações Inconsistentes nos Cadastros de Clientes:**
+  - Atualização dos cadastros inconsistentes.
+  - Verificação da consistência dos dados.
+
+#### 4. Medidas Preventivas Involvendo Transações, Concorrência e Restrições de Banco de Dados
+
+**Medidas:**
+- **Transações:**
+  - Uso de transações ACID (Atomicidade, Consistência, Isolamento, Duração) para garantir a integridade dos dados.
+  - Implementação de transações de confirmação para evitar perdas de dados.
+
+- **Concorrência:**
+  - Uso de locks e semáforos para evitar conflitos de concorrência.
+  - Implementação de mecanismos de bloqueio em transações concorrentes.
+
+- **Restrições de Banco de Dados:**
+  - Definição de restrições de integridade referencial.
+  - Implementação de triggers para validação de dados.
+
+#### 5. Estratégias de Auditoria e Monitoramento
+
+**Estratégias:**
+- **Auditoria:**
+  - Implementação de logs detalhados de todas as transações.
+  - Uso de ferramentas de análise de logs para monitorar a integridade dos dados.
+
+- **Monitoramento:**
+  - Uso de dashboards para visualização em tempo real.
+  - Implementação de alertas para detectar anomalias.
+
+#### 6. Plano de Validação para Verificar se as Correções foram Eficazes
+
+**Plano:**
+- **Testes de Unidade:**
+  - Testes unitários para verificar a integridade dos dados.
+  - Verificação da consistência dos dados após a correção.
+
+- **Testes de Integração:**
+  - Testes de integração entre diferentes sistemas.
+  - Verificação da consistência dos dados em diferentes contextos.
+
+- **Testes de Aceitação:**
+  - Testes de aceitação pelos usuários finais.
+  - Verificação da funcionalidade do sistema após a correção.
+
+### Resultado Intermediário
+
+**Avaliação dos Aspectos, Limitações, Riscos e Critérios:**
+
+- **Aspectos**: As estratégias propostas são tecnicamente fundamentadas e alinhadas com os objetivos estabelecidos. As medidas preventivas e estratégias de auditoria e monitoramento são robustas.
+- **Limitações**: As limitações de tempo e recursos podem afetar a profundidade da análise e a eficiência do processo. A implementação gradual e a documentação podem mitigar essas limitações.
+- **Riscos**: Os riscos de perda de dados e ineficácia das medidas preventivas são significativos. A implementação de testes em ambiente de desenvolvimento e a validação rígida podem minimizar esses riscos.
+- **Critérios**: A precisão e a consistência das etapas do processo devem ser verificadas para garantir a eficácia e a eficiência do trabalho.
+
+**Recomendações:**
+- Aprofundar a análise das causas.
+- Realizar testes em ambiente de desenvolvimento.
+- Implementar medidas preventivas e correções de forma gradual.
+- Documentar todos os procedimentos.
+- Implementar um sistema de monitoramento contínuo.
+- Realizar uma validação rígida das correções.
+
+---
+
+Este resultado intermediário será enviado ao Coordenador Geral para avaliação e aprovação. As recomendações serão implementadas para garantir a continuidade operacional e a eficiência do processo.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Plano Final de Correção e Prevenção do Sistema de Comércio Eletrônico
+
+#### 1. Identificação das Causas
+
+**Causas Possíveis:**
+- **Pedidos Registrados Mais de Uma Vez:**
+  - Erros de integração entre sistemas.
+  - Problemas de sincronização entre diferentes serviços.
+  - Falhas no processamento de transações.
+
+- **Divergências entre Valores Pagos e Valores Registrados:**
+  - Erros na lógica de cálculo.
+  - Problemas com integração de sistemas de pagamento.
+  - Erros humanos na entrada de dados.
+
+- **Produtos com Quantidades Negativas em Estoque:**
+  - Erros na atualização do estoque.
+  - Problemas na sincronização entre diferentes sistemas.
+  - Falhas no processamento de devoluções ou retornos.
+
+- **Informações Inconsistentes nos Cadastros de Clientes:**
+  - Erros na entrada de dados.
+  - Problemas na integração de diferentes sistemas de cadastro.
+  - Falhas na validação de dados.
+
+#### 2. Estratégias para Investigar e Localizar os Registros Afetados
+
+**Estratégias:**
+- **Pedidos Registrados Mais de Uma Vez:**
+  - Consultas SQL para identificar duplicatas.
+  - Uso de logs de transações para verificar a origem.
+
+- **Divergências entre Valores Pagos e Valores Registrados:**
+  - Consultas SQL comparando valores pagos com valores registrados.
+  - Uso de scripts para identificar discrepâncias.
+
+- **Produtos com Quantidades Negativas em Estoque:**
+  - Consultas SQL para identificar produtos com quantidades negativas.
+  - Uso de logs de transações para verificar a origem.
+
+- **Informações Inconsistentes nos Cadastros de Clientes:**
+  - Consultas SQL para identificar registros inconsistentes.
+  - Uso de scripts para validar campos específicos.
+
+#### 3. Procedimentos para Corrigir os Dados Preservando sua Integridade
+
+**Procedimentos:**
+- **Pedidos Registrados Mais de Uma Vez:**
+  - Exclusão dos registros duplicados.
+  - Atualização do status dos pedidos duplicados.
+
+- **Divergências entre Valores Pagos e Valores Registrados:**
+  - Correção dos valores registrados.
+  - Atualização dos registros de pagamento.
+
+- **Produtos com Quantidades Negativas em Estoque:**
+  - Atualização das quantidades em estoque.
+  - Correção dos registros de saída.
+
+- **Informações Inconsistentes nos Cadastros de Clientes:**
+  - Atualização dos cadastros inconsistentes.
+  - Verificação da consistência dos dados.
+
+#### 4. Medidas Preventivas Involvendo Transações, Concorrência e Restrições de Banco de Dados
+
+**Medidas:**
+- **Transações:**
+  - Uso de transações ACID (Atomicidade, Consistência, Isolamento, Duração) para garantir a integridade dos dados.
+  - Implementação de transações de confirmação para evitar perdas de dados.
+
+- **Concorrência:**
+  - Uso de locks e semáforos para evitar conflitos de concorrência.
+  - Implementação de mecanismos de bloqueio em transações concorrentes.
+
+- **Restrições de Banco de Dados:**
+  - Definição de restrições de integridade referencial.
+  - Implementação de triggers para validação de dados.
+
+#### 5. Estratégias de Auditoria e Monitoramento
+
+**Estratégias:**
+- **Auditoria:**
+  - Implementação de logs detalhados de todas as transações.
+  - Uso de ferramentas de análise de logs para monitorar a integridade dos dados.
+
+- **Monitoramento:**
+  - Uso de dashboards para visualização em tempo real.
+  - Implementação de alertas para detectar anomalias.
+
+#### 6. Plano de Validação para Verificar se as Correções foram Eficazes
+
+**Plano:**
+- **Testes de Unidade:**
+  - Testes unitários para verificar a integridade dos dados.
+  - Verificação da consistência dos dados após a correção.
+
+- **Testes de Integração:**
+  - Testes de integração entre diferentes sistemas.
+  - Verificação da consistência dos dados em diferentes contextos.
+
+- **Testes de Aceitação:**
+  - Testes de aceitação pelos usuários finais.
+  - Verificação da funcionalidade do sistema após a correção.
+
+### Resultado Final
+
+**Avaliação dos Aspectos, Limitações, Riscos e Critérios:**
+
+- **Aspectos**: As estratégias propostas são tecnicamente fundamentadas e alinhadas com os objetivos estabelecidos. As medidas preventivas e estratégias de auditoria e monitoramento são robustas.
+- **Limitações**: As limitações de tempo e recursos podem afetar a profundidade da análise e a eficiência do processo. A implementação gradual e a documentação podem mitigar essas limitações.
+- **Riscos**: Os riscos de perda de dados e ineficácia das medidas preventivas são significativos. A implementação de testes em ambiente de desenvolvimento e a validação rígida podem minimizar esses riscos.
+- **Critérios**: A precisão e a consistência das etapas do processo devem ser verificadas para garantir a eficácia e a eficiência do trabalho.
+
+**Recomendações:**
+- Aprofundar a análise das causas.
+- Realizar testes em ambiente de desenvolvimento.
+- Implementar medidas preventivas e correções de forma gradual.
+- Documentar todos os procedimentos.
+- Implementar um sistema de monitoramento contínuo.
+- Realizar uma validação rígida das correções.
+
+### Encaminhamento
+
+Este relatório final será encaminhado ao Coordenador Geral para avaliação e aprovação. As recomendações serão implementadas para garantir a continuidade operacional e a eficiência do processo.
+
+---
+
+**Assinatura:**
+
+**Nome do Analista:**
+**Cargo:**
+**Data:**
+
+---
+
+**Assinatura:**
+
+**Nome do Coordenador Geral:**
+**Cargo:**
+**Data:**
+
+---
+
+Este relatório final foi elaborado para garantir a continuidade operacional do sistema de comércio eletrônico, corrigindo problemas identificados e implementando medidas preventivas.
+
+**Aprovação:**
+
+**Nome do Coordenador Geral:**
+**Cargo:**
+**Data:**
+
+---
+
+**Encaminhamento:**
+
+Este relatório será encaminhado para a aprovação do Coordenador Geral para a implementação das correções e medidas preventivas.
