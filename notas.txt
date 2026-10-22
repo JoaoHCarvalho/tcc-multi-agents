@@ -2,9 +2,18 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 se n der
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
 python -m pip install --upgrade pip
-pip install langchain langchain-core langchain-google-genai langgraph google-genai python-dotenv psutil openpyxl tenacity
-.env
-GOOGLE_API_KEY=a chave
+pip install langchain langchain-core langchain-ollama
+pip install psutil
+pip install nvidia-ml-py
+pip install openpyxl
+pip install python-dotenv
+
+dps de instalar o ollama
+powershell: 
+ollama pull qwen2.5:7b
+ollama serve
+ollama run qwen2.5:7b (ver se tá funcionando)
 
 python src/main.py

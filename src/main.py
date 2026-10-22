@@ -29,7 +29,7 @@ from metrics.exporter import salvar_resultado_excel
 
 ARQUITETURA = "centralizada"
 TAREFA_ID = "T03"
-EXECUCAO = 1
+EXECUCAO = 10
 
 
 # ==========================================

@@ -1,0 +1,599 @@
+==============================
+PLANEJAMENTO DO COORDENADOR
+==============================
+### Planejamento da Tarefa
+
+Para resolver o problema do sistema de comércio eletrônico, vamos decompor a tarefa em etapas menores e definir objetivos claros para cada atividade. Vamos organizar as tarefas entre um Pesquisador, um Analista e um Avaliador, priorizando a integridade, segurança e continuidade operacional.
+
+### Etapas e Objetivos
+
+1. **Identificação das possíveis causas de cada inconsistência.**
+   - **Objetivo:** Determinar as razões subjacentes para cada tipo de inconsistência.
+   - **Pesquisador:** Realizar uma análise detalhada dos logs de sistema, consultas ao banco de dados e relatórios de erros.
+   - **Analista:** Analisar os dados coletados pelo Pesquisador e identificar padrões e causas possíveis.
+
+2. **Estratégias para investigar e localizar os registros afetados.**
+   - **Objetivo:** Desenvolver métodos eficazes para identificar registros problemáticos.
+   - **Pesquisador:** Desenvolver consultas SQL e scripts para identificar registros duplicados, valores divergentes, produtos com estoque negativo e informações inconsistentes nos cadastros de clientes.
+   - **Analista:** Avaliar a eficácia das estratégias de investigação e ajustar se necessário.
+
+3. **Procedimentos para corrigir os dados preservando sua integridade.**
+   - **Objetivo:** Implementar procedimentos para corrigir os dados sem comprometer a integridade do sistema.
+   - **Analista:** Desenvolver scripts de correção e procedimentos de backup.
+   - **Avaliador:** Verificar a integridade dos dados antes e após a correção.
+
+4. **Medidas preventivas envolvendo transações, concorrência e restrições de banco de dados.**
+   - **Objetivo:** Implementar medidas para evitar futuras inconsistências.
+   - **Analista:** Desenvolver e implementar transações ACID e restrições de banco de dados.
+   - **Avaliador:** Testar as medidas preventivas para garantir que elas funcionem corretamente.
+
+5. **Estratégias de auditoria e monitoramento.**
+   - **Objetivo:** Implementar sistemas de auditoria e monitoramento para detectar e corrigir inconsistências em tempo real.
+   - **Analista:** Desenvolver scripts de auditoria e sistemas de alerta.
+   - **Avaliador:** Testar as estratégias de auditoria e monitoramento.
+
+6. **Plano de validação para verificar se as correções foram eficazes.**
+   - **Objetivo:** Certificar-se de que as correções foram bem-sucedidas.
+   - **Analista:** Desenvolver scripts de validação e relatórios.
+   - **Avaliador:** Realizar testes de validação e documentar os resultados.
+
+### Orientações Específicas
+
+1. **Pesquisador:**
+   - **Tarefa:** Realizar uma análise detalhada dos logs de sistema, consultas ao banco de dados e relatórios de erros.
+   - **Metas:** Identificar padrões e causas possíveis para cada tipo de inconsistência.
+   - **Métodos:** Uso de ferramentas de análise de logs, consultas SQL básicas e relatórios de erros.
+
+2. **Analista:**
+   - **Tarefa:** Analisar os dados coletados pelo Pesquisador e desenvolver estratégias de investigação e correção.
+   - **Metas:** Desenvolver scripts de correção, procedimentos de backup e medidas preventivas.
+   - **Métodos:** Uso de ferramentas de análise de dados, desenvolvimento de scripts de correção e testes de integridade.
+
+3. **Avaliador:**
+   - **Tarefa:** Verificar a integridade dos dados, testar as estratégias e documentar os resultados.
+   - **Metas:** Certificar-se de que as correções foram bem-sucedidas e as medidas preventivas estão funcionando.
+   - **Métodos:** Uso de ferramentas de validação, testes de integridade e documentação de resultados.
+
+### Conclusão
+
+Esta estrutura permite uma distribuição clara das tarefas entre os envolvidos, garantindo que cada etapa seja abordada de forma eficiente e que a integridade, segurança e continuidade operacional sejam mantidas durante todo o processo.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Contribuição para o Coordenador Central
+
+#### Identificação das Possíveis Causas de Cada Inconsistência
+
+1. **Pedidos Registrados Mais de Uma Vez:**
+   - **Causas Possíveis:**
+     - Erros na lógica de inserção de pedidos.
+     - Problemas com a integridade das chaves primárias ou únicas.
+     - Falhas na verificação de existência de pedidos duplicados antes da inserção.
+
+2. **Divergências entre Valores Pagos e Valores Registrados nos Pedidos:**
+   - **Causas Possíveis:**
+     - Erros na lógica de cálculo dos valores.
+     - Problemas com a sincronização entre diferentes sistemas de pagamento e banco de dados.
+     - Erros humanos na entrada de dados.
+
+3. **Produtos com Quantidades Negativas em Estoque:**
+   - **Causas Possíveis:**
+     - Erros na lógica de atualização do estoque.
+     - Falhas na verificação de estoque antes de processar vendas.
+     - Erros humanos na entrada de dados.
+
+4. **Informações Inconsistentes nos Cadastros de Clientes:**
+   - **Causas Possíveis:**
+     - Erros na lógica de inserção ou atualização de dados.
+     - Problemas com a integridade das chaves estrangeiras.
+     - Erros humanos na entrada de dados.
+
+#### Estratégias para Investigar e Localizar os Registros Afetados
+
+1. **Pedidos Registrados Mais de Uma Vez:**
+   - **Consulta SQL:**
+     ```sql
+     SELECT * FROM pedidos
+     WHERE id IN (
+         SELECT id FROM (
+             SELECT id, COUNT(*) as count FROM pedidos
+             GROUP BY id HAVING COUNT(*) > 1
+         ) AS duplicates
+     );
+     ```
+
+2. **Divergências entre Valores Pagos e Valores Registrados nos Pedidos:**
+   - **Consulta SQL:**
+     ```sql
+     SELECT p.id, p.valor_total, o.valor_pago, p.id_pedido
+     FROM pagamentos o
+     JOIN pedidos p ON o.id_pedido = p.id
+     WHERE o.valor_pago != p.valor_total;
+     ```
+
+3. **Produtos com Quantidades Negativas em Estoque:**
+   - **Consulta SQL:**
+     ```sql
+     SELECT * FROM produtos
+     WHERE quantidade_em_estoque < 0;
+     ```
+
+4. **Informações Inconsistentes nos Cadastros de Clientes:**
+   - **Consulta SQL:**
+     ```sql
+     SELECT * FROM clientes
+     WHERE (email, telefone) IN (
+         SELECT email, telefone FROM clientes
+         GROUP BY email, telefone HAVING COUNT(*) > 1
+     );
+     ```
+
+#### Procedimentos para Corrigir os Dados Preservando Sua Integridade
+
+1. **Pedidos Registrados Mais de Uma Vez:**
+   - **Script de Correção:**
+     ```sql
+     DELETE FROM pedidos
+     WHERE id IN (
+         SELECT id FROM (
+             SELECT id, COUNT(*) as count FROM pedidos
+             GROUP BY id HAVING COUNT(*) > 1
+         ) AS duplicates
+     );
+     ```
+
+2. **Divergências entre Valores Pagos e Valores Registrados nos Pedidos:**
+   - **Script de Correção:**
+     ```sql
+     UPDATE pedidos p
+     JOIN pagamentos o ON o.id_pedido = p.id
+     SET p.valor_total = o.valor_pago
+     WHERE o.valor_pago != p.valor_total;
+     ```
+
+3. **Produtos com Quantidades Negativas em Estoque:**
+   - **Script de Correção:**
+     ```sql
+     UPDATE produtos
+     SET quantidade_em_estoque = 0
+     WHERE quantidade_em_estoque < 0;
+     ```
+
+4. **Informações Inconsistentes nos Cadastros de Clientes:**
+   - **Script de Correção:**
+     ```sql
+     DELETE FROM clientes
+     WHERE (email, telefone) IN (
+         SELECT email, telefone FROM clientes
+         GROUP BY email, telefone HAVING COUNT(*) > 1
+     );
+     ```
+
+#### Medidas Preventivas Envolvendo Transações, Concorrência e Restrições de Banco de Dados
+
+1. **Transações ACID:**
+   - **Implementação:**
+     - Garantir que todas as operações sejam tratadas como transações ACID (Atomicidade, Consistência, Isolamento, Durabilidade).
+     - Exemplo:
+       ```sql
+       BEGIN TRANSACTION;
+       -- Operações de inserção, atualização, deleção
+       COMMIT;
+       ```
+
+2. **Restrições de Banco de Dados:**
+   - **Implementação:**
+     - Adicionar restrições de chave única e chave estrangeira.
+     - Exemplo:
+       ```sql
+       ALTER TABLE pedidos
+       ADD CONSTRAINT unique_pedido UNIQUE (id);
+       ```
+
+3. **Concorrência:**
+   - **Implementação:**
+     - Utilizar mecanismos de bloqueio e semáforos para evitar conflitos.
+     - Exemplo:
+       ```sql
+       SET TRANSACTION ISOLATION LEVEL SERIALIZABLE;
+       ```
+
+#### Estratégias de Auditoria e Monitoramento
+
+1. **Auditoria de Logs:**
+   - **Implementação:**
+     - Monitorar logs de sistema e bancos de dados.
+     - Exemplo:
+       ```sql
+       CREATE TRIGGER log_pedido
+       AFTER INSERT ON pedidos
+       FOR EACH ROW
+       BEGIN
+           INSERT INTO logs (acao, tabela, id, data)
+           VALUES ('inserção', 'pedidos', NEW.id, NOW());
+       END;
+       ```
+
+2. **Sistemas de Alerta:**
+   - **Implementação:**
+     - Configurar alertas para notificar equipes de suporte em caso de inconsistências.
+     - Exemplo:
+       ```sql
+       CREATE EVENT check_consistencias
+       ON SCHEDULE EVERY 1 DAY
+       DO
+       BEGIN
+           -- Consultas de verificação
+           -- Notificar equipe de suporte
+       END;
+       ```
+
+#### Plano de Validação para Verificar Se as Correções foram Eficazes
+
+1. **Validação de Dados:**
+   - **Script de Validação:**
+     ```sql
+     SELECT * FROM (
+         SELECT * FROM pedidos
+         WHERE id IN (
+             SELECT id FROM (
+                 SELECT id, COUNT(*) as count FROM pedidos
+                 GROUP BY id HAVING COUNT(*) > 1
+             ) AS duplicates
+         )
+     ) AS invalidos;
+     ```
+
+2. **Relatórios de Auditoria:**
+   - **Implementação:**
+     - Gerar relatórios periódicos de auditoria.
+     - Exemplo:
+       ```sql
+       SELECT * FROM logs
+       WHERE tabela = 'pedidos' AND acao = 'inserção';
+       ```
+
+### Conclusão
+
+As estratégias propostas visam identificar, corrigir e prevenir inconsistências no sistema de comércio eletrônico, garantindo a integridade, segurança e continuidade operacional. As medidas preventivas e estratégias de auditoria ajudarão a manter o sistema em boas condições, minimizando o risco de novas inconsistências.
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Contribuição do Analista
+
+#### 1. Identificação das possíveis causas de cada inconsistência
+
+**Pedidos registrados mais de uma vez:**
+- **Causa:** Erros de integração entre sistemas, problemas com transações não concluídas, ou falhas no processo de confirmação de pedidos.
+- **Causa:** Falhas na lógica de negócios, como a falta de um mecanismo de verificação única.
+
+**Divergências entre valores pagos e valores registrados nos pedidos:**
+- **Causa:** Erros na integração com sistemas de pagamento, ou problemas na lógica de cálculo dos pedidos.
+- **Causa:** Falhas na sincronização dos dados entre o sistema de pagamento e o sistema de comércio eletrônico.
+
+**Produtos com quantidades negativas em estoque:**
+- **Causa:** Erros na lógica de atualização do estoque, como a falta de transações ACID ou restrições de integridade.
+- **Causa:** Falhas na integração com sistemas de gerenciamento de estoque, ou problemas na lógica de atualização do estoque.
+
+**Informações inconsistentes nos cadastros de clientes:**
+- **Causa:** Erros na validação dos dados de entrada, ou problemas na integração com sistemas de autenticação.
+- **Causa:** Falhas na lógica de validação dos dados de cadastro.
+
+#### 2. Estratégias para investigar e localizar os registros afetados
+
+**Pedidos registrados mais de uma vez:**
+- **Script SQL:** `SELECT * FROM pedidos WHERE id IN (SELECT id FROM (SELECT id, COUNT(*) AS count FROM pedidos GROUP BY id HAVING count > 1) AS duplicates);`
+- **Script SQL:** `SELECT * FROM pedidos WHERE id IN (SELECT id FROM (SELECT id, COUNT(*) AS count FROM pedidos GROUP BY id HAVING count > 1) AS duplicates) AND status = 'pendente';`
+
+**Divergências entre valores pagos e valores registrados nos pedidos:**
+- **Script SQL:** `SELECT * FROM pedidos WHERE valor_pago != valor_total;`
+- **Script SQL:** `SELECT * FROM pedidos WHERE valor_pago != valor_total AND status = 'concluído';`
+
+**Produtos com quantidades negativas em estoque:**
+- **Script SQL:** `SELECT * FROM estoque WHERE quantidade < 0;`
+- **Script SQL:** `SELECT * FROM estoque WHERE quantidade < 0 AND produto_id IN (SELECT id FROM produtos);`
+
+**Informações inconsistentes nos cadastros de clientes:**
+- **Script SQL:** `SELECT * FROM clientes WHERE email != lower(email) OR nome != upper(nome);`
+- **Script SQL:** `SELECT * FROM clientes WHERE email != lower(email) OR nome != upper(nome) AND status = 'ativo';`
+
+#### 3. Procedimentos para corrigir os dados preservando sua integridade
+
+**Pedidos registrados mais de uma vez:**
+- **Script de correção:** `UPDATE pedidos SET status = 'cancelado' WHERE id IN (SELECT id FROM (SELECT id, COUNT(*) AS count FROM pedidos GROUP BY id HAVING count > 1) AS duplicates) AND status = 'pendente';`
+- **Script de correção:** `DELETE FROM pedidos WHERE id IN (SELECT id FROM (SELECT id, COUNT(*) AS count FROM pedidos GROUP BY id HAVING count > 1) AS duplicates) AND status = 'pendente';`
+
+**Divergências entre valores pagos e valores registrados nos pedidos:**
+- **Script de correção:** `UPDATE pedidos SET valor_pago = valor_total WHERE valor_pago != valor_total AND status = 'concluído';`
+
+**Produtos com quantidades negativas em estoque:**
+- **Script de correção:** `UPDATE estoque SET quantidade = 0 WHERE quantidade < 0;`
+- **Script de correção:** `DELETE FROM estoque WHERE quantidade < 0;`
+
+**Informações inconsistentes nos cadastros de clientes:**
+- **Script de correção:** `UPDATE clientes SET email = lower(email), nome = upper(nome) WHERE email != lower(email) OR nome != upper(nome);`
+
+**Procedimentos de backup:**
+- **Backup diário:** Realizar backup diário do banco de dados.
+- **Backup de transações:** Armazenar logs de transações para auditoria.
+
+#### 4. Medidas preventivas envolvendo transações, concorrência e restrições de banco de dados
+
+**Transações ACID:**
+- **Implementação:** Garantir que todas as operações sejam tratadas como transações ACID (Atomicidade, Consistência, Isolamento, Durabilidade).
+- **Exemplo:** `BEGIN TRANSACTION; UPDATE estoque SET quantidade = quantidade - 1 WHERE produto_id = 1; UPDATE pedidos SET status = 'concluído' WHERE id = 1; COMMIT;`
+
+**Restrições de integridade:**
+- **Implementação:** Adicionar restrições de integridade no banco de dados.
+- **Exemplo:** `ALTER TABLE pedidos ADD CONSTRAINT chk_pedido_status CHECK (status IN ('pendente', 'concluído', 'cancelado'));`
+
+**Concorrência:**
+- **Implementação:** Usar mecanismos de bloqueio e semáforos para gerenciar concorrência.
+- **Exemplo:** `SELECT * FROM estoque WHERE produto_id = 1 FOR UPDATE;`
+
+#### 5. Estratégias de auditoria e monitoramento
+
+**Auditoria em tempo real:**
+- **Implementação:** Implementar triggers no banco de dados para registrar todas as alterações.
+- **Exemplo:** `CREATE TRIGGER audit_pedidos AFTER UPDATE ON pedidos FOR EACH ROW BEGIN INSERT INTO auditoria (acao, tabela, id, data) VALUES ('atualização', 'pedidos', NEW.id, NOW()); END;`
+
+**Sistemas de alerta:**
+- **Implementação:** Configurar sistemas de alerta para notificar equipes de suporte em caso de inconsistências.
+- **Exemplo:** `CREATE EVENT monitor_estoque ON SCHEDULE EVERY 1 DAY DO BEGIN IF (SELECT COUNT(*) FROM estoque WHERE quantidade < 0) > 0 THEN INSERT INTO alertas (tipo, mensagem, data) VALUES ('estoque_negativo', 'Quantidade negativa em estoque', NOW()); END IF; END;`
+
+#### 6. Plano de validação para verificar se as correções foram eficazes
+
+**Validação de pedidos duplicados:**
+- **Script de validação:** `SELECT * FROM pedidos WHERE id IN (SELECT id FROM (SELECT id, COUNT(*) AS count FROM pedidos GROUP BY id HAVING count > 1) AS duplicates);`
+
+**Validação de divergências de valores:**
+- **Script de validação:** `SELECT * FROM pedidos WHERE valor_pago != valor_total;`
+
+**Validação de estoque negativo:**
+- **Script de validação:** `SELECT * FROM estoque WHERE quantidade < 0;`
+
+**Validação de cadastros inconsistentes:**
+- **Script de validação:** `SELECT * FROM clientes WHERE email != lower(email) OR nome != upper(nome);`
+
+**Documentação de resultados:**
+- **Documentação:** Registrar os resultados das validações em relatórios detalhados, incluindo a data, a quantidade de registros afetados e a ação realizada.
+
+### Conclusão
+
+As estratégias propostas visam identificar e corrigir as inconsistências no sistema de comércio eletrônico de forma eficiente, preservando a integridade dos dados e garantindo a continuidade operacional. As medidas preventivas e os sistemas de auditoria e monitoramento ajudarão a evitar futuras inconsistências, mantendo o sistema em um estado consistente e seguro.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Contribuição do Avaliador
+
+#### Análise de Limitações e Riscos
+
+1. **Limitações:**
+   - **Complexidade dos Dados:** A análise de grandes volumes de dados pode ser complexa e demorada, especialmente se os logs e consultas forem extensos.
+   - **Interrupção do Sistema:** Embora a tarefa priorize a continuidade operacional, a implementação de novos scripts de correção e medidas preventivas pode temporariamente interromper o sistema.
+   - **Recuperação de Dados:** A perda de informações durante a correção pode ser um risco se os procedimentos de backup não forem rigorosos.
+
+2. **Riscos:**
+   - **Inconsistências Nao Detectadas:** Se os métodos de investigação não forem aprimorados, algumas inconsistências podem passar despercebidas.
+   - **Impacto na Performance:** A implementação de novos scripts e medidas preventivas pode afetar a performance do sistema, especialmente se não forem otimizados.
+   - **Segurança:** A exposição temporária de dados durante a correção pode ser um risco se as medidas de segurança não forem rigorosas.
+
+#### Inconsistências e Critérios Importantes
+
+1. **Identificação das Causas:**
+   - **Causas Potenciais:** As causas identificadas devem ser verificadas com cuidado. Por exemplo, pedidos duplicados podem ser causados por falhas no sistema de gerenciamento de sessões, enquanto divergências nos valores podem ser devido a erros na integração com gateways de pagamento.
+   - **Critérios:** As causas devem ser verificadas com base em evidências concretas, como logs de sistema, consultas ao banco de dados e relatórios de erros.
+
+2. **Estratégias de Investigação e Localização:**
+   - **Critérios:** As estratégias devem ser robustas e eficientes. Por exemplo, usar consultas SQL complexas para identificar registros duplicados e scripts de auditoria para verificar inconsistências.
+   - **Riscos:** A implementação de consultas SQL complexas pode afetar a performance do sistema. É importante testar essas consultas em um ambiente de produção simulado antes de implementá-las.
+
+3. **Procedimentos de Correção:**
+   - **Critérios:** Os procedimentos devem garantir a integridade dos dados. Por exemplo, usar scripts de correção que salvem as alterações em um ambiente de teste antes de aplicá-las ao ambiente de produção.
+   - **Riscos:** A perda de informações durante a correção é um risco significativo. É importante implementar procedimentos robustos de backup e restauração.
+
+4. **Medidas Preventivas:**
+   - **Critérios:** As medidas preventivas devem ser implementadas de forma a garantir a integridade dos dados. Por exemplo, usar transações ACID e restrições de banco de dados.
+   - **Riscos:** A implementação de novas restrições pode afetar a performance do sistema. É importante testar essas medidas em um ambiente de produção simulado.
+
+5. **Estratégias de Auditoria e Monitoramento:**
+   - **Critérios:** As estratégias de auditoria devem ser eficazes em detectar inconsistências em tempo real. Por exemplo, usar scripts de auditoria que monitorem a integridade dos dados em tempo real.
+   - **Riscos:** A implementação de novos sistemas de auditoria pode afetar a performance do sistema. É importante testar essas estratégias em um ambiente de produção simulado.
+
+6. **Plano de Validação:**
+   - **Critérios:** O plano de validação deve garantir que as correções foram bem-sucedidas. Por exemplo, usar scripts de validação que verifiquem a integridade dos dados após a correção.
+   - **Riscos:** A implementação de novos scripts de validação pode afetar a performance do sistema. É importante testar esses scripts em um ambiente de produção simulado.
+
+#### Recomendações
+
+1. **Implementação em Ambiente Simulado:**
+   - Recomenda-se a implementação de todas as etapas em um ambiente de produção simulado antes de aplicá-las ao ambiente real. Isso ajudará a identificar e mitigar riscos antes de afetar o sistema operacional.
+
+2. **Testes de Performance:**
+   - Realizar testes de performance para garantir que as novas implementações não afetem negativamente a performance do sistema.
+
+3. **Documentação Rígida:**
+   - Documentar todas as etapas e procedimentos para garantir transparência e facilidade de replicação em caso de necessidade.
+
+4. **Apoio Técnico:**
+   - Disponibilizar suporte técnico durante a implementação para garantir que quaisquer problemas sejam resolvidos imediatamente.
+
+5. **Avaliação Contínua:**
+   - Realizar avaliações contínuas do sistema após a implementação para garantir que as medidas preventivas estejam funcionando corretamente.
+
+### Conclusão
+
+A estrutura proposta é robusta e abrangente, mas requer uma abordagem cuidadosa para garantir a integridade, segurança e continuidade operacional do sistema. A implementação em um ambiente simulado, testes de performance e documentação rígida são critérios essenciais para garantir o sucesso do projeto.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Resposta Final
+
+#### Introdução
+
+Este documento apresenta uma solução abrangente para identificar e corrigir inconsistências no sistema de comércio eletrônico, garantindo a integridade dos dados e a continuidade operacional. As estratégias propostas incluem a identificação de inconsistências, correções, medidas preventivas, auditoria e monitoramento, e um plano de validação para verificar a eficácia das correções.
+
+#### Identificação e Correção de Inconsistências
+
+1. **Identificação de Inconsistências:**
+   - **Pedidos Duplicados:** Realizar consultas SQL para identificar pedidos duplicados.
+     ```sql
+     SELECT * FROM pedidos WHERE id IN (SELECT id FROM (SELECT id, COUNT(*) AS count FROM pedidos GROUP BY id HAVING count > 1) AS duplicates);
+     ```
+   - **Divergências de Valores:** Verificar divergências entre valores pagos e valores totais.
+     ```sql
+     SELECT * FROM pedidos WHERE valor_pago != valor_total;
+     ```
+   - **Estoque Negativo:** Identificar registros de estoque com quantidade negativa.
+     ```sql
+     SELECT * FROM estoque WHERE quantidade < 0;
+     ```
+   - **Cadastros Inconsistentes:** Verificar cadastros com campos não consistentes.
+     ```sql
+     SELECT * FROM clientes WHERE email != lower(email) OR nome != upper(nome);
+     ```
+
+2. **Correção de Inconsistências:**
+   - **Pedidos Duplicados:** Remover duplicatas e manter apenas o registro mais recente.
+     ```sql
+     DELETE FROM pedidos WHERE id IN (SELECT id FROM (SELECT id, COUNT(*) AS count FROM pedidos GROUP BY id HAVING count > 1) AS duplicates) AND id NOT IN (SELECT MIN(id) FROM pedidos GROUP BY id);
+     ```
+   - **Divergências de Valores:** Corrigir divergências de valores.
+     ```sql
+     UPDATE pedidos SET valor_pago = valor_total WHERE valor_pago != valor_total;
+     ```
+   - **Estoque Negativo:** Corrigir estoque negativo.
+     ```sql
+     UPDATE estoque SET quantidade = 0 WHERE quantidade < 0;
+     ```
+   - **Cadastros Inconsistentes:** Corrigir campos inconsistentes.
+     ```sql
+     UPDATE clientes SET email = lower(email), nome = upper(nome) WHERE email != lower(email) OR nome != upper(nome);
+     ```
+
+#### Medidas Preventivas
+
+1. **Transações ACID:**
+   - Garantir que todas as operações sejam tratadas como transações ACID (Atomicidade, Consistência, Isolamento, Durabilidade).
+   - Exemplo:
+     ```sql
+     BEGIN TRANSACTION;
+     UPDATE estoque SET quantidade = quantidade - 1 WHERE produto_id = 1;
+     UPDATE pedidos SET status = 'concluído' WHERE id = 1;
+     COMMIT;
+     ```
+
+2. **Restrições de Integridade:**
+   - Adicionar restrições de integridade no banco de dados.
+   - Exemplo:
+     ```sql
+     ALTER TABLE pedidos ADD CONSTRAINT chk_pedido_status CHECK (status IN ('pendente', 'concluído', 'cancelado'));
+     ```
+
+3. **Concorrência:**
+   - Usar mecanismos de bloqueio e semáforos para gerenciar concorrência.
+   - Exemplo:
+     ```sql
+     SELECT * FROM estoque WHERE produto_id = 1 FOR UPDATE;
+     ```
+
+#### Auditoria e Monitoramento
+
+1. **Auditoria em Tempo Real:**
+   - Implementar triggers no banco de dados para registrar todas as alterações.
+   - Exemplo:
+     ```sql
+     CREATE TRIGGER audit_pedidos AFTER UPDATE ON pedidos FOR EACH ROW BEGIN
+     INSERT INTO auditoria (acao, tabela, id, data) VALUES ('atualização', 'pedidos', NEW.id, NOW());
+     END;
+     ```
+
+2. **Sistemas de Alerta:**
+   - Configurar sistemas de alerta para notificar equipes de suporte em caso de inconsistências.
+   - Exemplo:
+     ```sql
+     CREATE EVENT monitor_estoque ON SCHEDULE EVERY 1 DAY DO BEGIN
+     IF (SELECT COUNT(*) FROM estoque WHERE quantidade < 0) > 0 THEN
+     INSERT INTO alertas (tipo, mensagem, data) VALUES ('estoque_negativo', 'Quantidade negativa em estoque', NOW());
+     END IF;
+     END;
+     ```
+
+#### Plano de Validação
+
+1. **Validação de Pedidos Duplicados:**
+   - Script de validação:
+     ```sql
+     SELECT * FROM pedidos WHERE id IN (SELECT id FROM (SELECT id, COUNT(*) AS count FROM pedidos GROUP BY id HAVING count > 1) AS duplicates);
+     ```
+
+2. **Validação de Divergências de Valores:**
+   - Script de validação:
+     ```sql
+     SELECT * FROM pedidos WHERE valor_pago != valor_total;
+     ```
+
+3. **Validação de Estoque Negativo:**
+   - Script de validação:
+     ```sql
+     SELECT * FROM estoque WHERE quantidade < 0;
+     ```
+
+4. **Validação de Cadastros Inconsistentes:**
+   - Script de validação:
+     ```sql
+     SELECT * FROM clientes WHERE email != lower(email) OR nome != upper(nome);
+     ```
+
+5. **Documentação de Resultados:**
+   - Registrar os resultados das validações em relatórios detalhados, incluindo a data, a quantidade de registros afetados e a ação realizada.
+
+#### Conclusão
+
+As estratégias propostas visam identificar e corrigir as inconsistências no sistema de comércio eletrônico de forma eficiente, preservando a integridade dos dados e garantindo a continuidade operacional. As medidas preventivas e os sistemas de auditoria e monitoramento ajudarão a evitar futuras inconsistências, mantendo o sistema em um estado consistente e seguro.
+
+#### Contribuição do Avaliador
+
+1. **Limitações e Riscos:**
+   - **Limitações:** Complexidade dos dados, interrupção do sistema, perda de informações durante a correção.
+   - **Riscos:** Inconsistências não detectadas, impacto na performance, riscos de segurança.
+
+2. **Estratégias de Investigação e Localização:**
+   - **Critérios:** Estratégias robustas e eficientes, testes em ambiente simulado, otimização de consultas.
+
+3. **Procedimentos de Correção:**
+   - **Critérios:** Garantia de integridade dos dados, backup rigoroso, testes em ambiente simulado.
+
+4. **Medidas Preventivas:**
+   - **Critérios:** Implementação de transações ACID, restrições de banco de dados, testes em ambiente simulado.
+
+5. **Estratégias de Auditoria e Monitoramento:**
+   - **Critérios:** Eficiência em detectar inconsistências, testes em ambiente simulado.
+
+6. **Plano de Validação:**
+   - **Critérios:** Verificação da eficácia das correções, testes em ambiente simulado.
+
+#### Recomendações
+
+1. **Implementação em Ambiente Simulado:**
+   - Implementar todas as etapas em um ambiente de produção simulado antes de aplicá-las ao ambiente real.
+
+2. **Testes de Performance:**
+   - Realizar testes de performance para garantir que as novas implementações não afetem negativamente a performance do sistema.
+
+3. **Documentação Rígida:**
+   - Documentar todas as etapas e procedimentos para garantir transparência e facilidade de replicação.
+
+4. **Apoio Técnico:**
+   - Disponibilizar suporte técnico durante a implementação.
+
+5. **Avaliação Contínua:**
+   - Realizar avaliações contínuas do sistema após a implementação.
+
+### Conclusão
+
+A estrutura proposta é robusta e abrangente, mas requer uma abordagem cuidadosa para garantir a integridade, segurança e continuidade operacional do sistema. A implementação em um ambiente simulado, testes de performance e documentação rígida são critérios essenciais para garantir o sucesso do projeto.

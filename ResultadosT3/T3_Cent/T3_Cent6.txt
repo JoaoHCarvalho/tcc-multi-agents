@@ -1,0 +1,726 @@
+==============================
+PLANEJAMENTO DO COORDENADOR
+==============================
+### Planejamento da Tarefa
+
+Para resolver o problema do sistema de comércio eletrônico, vamos dividir a tarefa em etapas menores, definindo objetivos claros para cada atividade. Vamos organizar as responsabilidades entre um Pesquisador, um Analista e um Avaliador, garantindo a continuidade operacional e a integridade dos dados.
+
+### Etapas e Objetivos
+
+1. **Identificação das Possíveis Causas de Cada Inconsistência**
+   - **Objetivo:** Compreender as razões subjacentes às inconsistências.
+   - **Responsável:** Pesquisador
+
+2. **Estratégias para Investigar e Localizar os Registros Afetados**
+   - **Objetivo:** Desenvolver métodos para identificar registros problemáticos.
+   - **Responsável:** Analista
+
+3. **Procedimentos para Corrigir os Dados Preservando Sua Integridade**
+   - **Objetivo:** Implementar procedimentos para corrigir os dados sem comprometer a integridade do banco de dados.
+   - **Responsável:** Analista
+
+4. **Medidas Preventivas Involvendo Transações, Concorrência e Restrições de Banco de Dados**
+   - **Objetivo:** Estabelecer medidas para prevenir novas inconsistências.
+   - **Responsável:** Analista
+
+5. **Estratégias de Auditoria e Monitoramento**
+   - **Objetivo:** Desenvolver métodos para monitorar a integridade dos dados.
+   - **Responsável:** Avaliador
+
+6. **Plano de Validação para Verificar Se as Correções Ficaram Eficazes**
+   - **Objetivo:** Verificar a eficácia das correções implementadas.
+   - **Responsável:** Avaliador
+
+### Orientações Específicas
+
+1. **Pesquisador**
+   - **Responsabilidades:**
+     - Realizar uma análise detalhada do sistema de comércio eletrônico.
+     - Identificar possíveis causas de cada inconsistência (pedidos duplicados, divergências de valores, estoque negativo, cadastros inconsistentes).
+     - Coletar e analisar logs de erros e transações.
+   - **Métodos:**
+     - Revisar o código-fonte do sistema.
+     - Analisar o fluxo de dados.
+     - Realizar testes de stress e de carga.
+   - **Resultados Esperados:**
+     - Lista de possíveis causas para cada inconsistência.
+     - Sugestões iniciais de localização de registros afetados.
+
+2. **Analista**
+   - **Responsabilidades:**
+     - Desenvolver estratégias para investigar e localizar registros afetados.
+     - Propor procedimentos para corrigir os dados.
+     - Implementar medidas preventivas.
+   - **Métodos:**
+     - Desenvolver consultas SQL para identificar registros problemáticos.
+     - Propor procedimentos de correção, como scripts de banco de dados.
+     - Estabelecer restrições e concorrência no banco de dados.
+   - **Resultados Esperados:**
+     - Estratégias detalhadas para investigação e localização de registros.
+     - Procedimentos para correção dos dados.
+     - Medidas preventivas implementadas.
+
+3. **Avaliador**
+   - **Responsabilidades:**
+     - Desenvolver estratégias de auditoria e monitoramento.
+     - Propor um plano de validação para verificar a eficácia das correções.
+   - **Métodos:**
+     - Desenvolver scripts de auditoria.
+     - Propor métodos de monitoramento contínuo.
+     - Implementar testes de validação.
+   - **Resultados Esperados:**
+     - Estratégias de auditoria e monitoramento.
+     - Plano de validação eficaz.
+
+### Considerações Finais
+
+- **Continuidade Operacional:** As atividades devem ser planejadas de forma a minimizar o impacto no sistema durante o processo de correção.
+- **Segurança:** Todas as ações devem ser realizadas de forma segura, evitando a perda de informações.
+- **Integridade:** As correções devem ser implementadas de forma a preservar a integridade dos dados.
+
+Essa estrutura garantirá que cada etapa seja tratada de forma abrangente e que as responsabilidades sejam claramente definidas, facilitando a coordenação e a execução do projeto.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Contribuição do Pesquisador
+
+#### 1. Identificação das Possíveis Causas de Cada Inconsistência
+
+**Pedidos Registrados Mais de Uma Vez:**
+- **Causas Possíveis:**
+  - Erros no código de integração com o sistema de pagamento.
+  - Problemas na lógica de verificação de duplicidade.
+  - Falhas na comunicação entre diferentes servidores.
+- **Sugestões Iniciais de Localização:**
+  - Examinar logs de transações para identificar pedidos duplicados.
+  - Verificar a implementação do algoritmo de verificação de duplicidade.
+
+**Divergências entre Valores Pagos e Valores Registrados nos Pedidos:**
+- **Causas Possíveis:**
+  - Erros na integração com o sistema de pagamento.
+  - Problemas na lógica de cálculo dos valores.
+  - Falhas na sincronização de dados entre diferentes sistemas.
+- **Sugestões Iniciais de Localização:**
+  - Analisar logs de transações de pagamento.
+  - Verificar a lógica de cálculo dos valores no sistema.
+
+**Produtos com Quantidades Negativas em Estoque:**
+- **Causas Possíveis:**
+  - Erros na implementação de lógica de atualização do estoque.
+  - Problemas na integração com o sistema de gerenciamento de estoque.
+  - Falhas na verificação de estoque antes de processar pedidos.
+- **Sugestões Iniciais de Localização:**
+  - Examinar logs de atualizações de estoque.
+  - Verificar a lógica de atualização do estoque no sistema.
+
+**Informações Inconsistentes nos Cadastros de Clientes:**
+- **Causas Possíveis:**
+  - Erros na validação dos dados de entrada.
+  - Problemas na integração com sistemas de autenticação.
+  - Falhas na verificação de duplicidade de cadastros.
+- **Sugestões Iniciais de Localização:**
+  - Analisar logs de cadastros de clientes.
+  - Verificar a lógica de validação e verificação de cadastros.
+
+#### 2. Estratégias para Investigar e Localizar os Registros Afetados
+
+**Pedidos Duplicados:**
+- **Estratégias:**
+  - Implementar consultas SQL para identificar pedidos com mesmos IDs ou combinações de campos únicos.
+  - Usar logs de transações para identificar padrões de duplicidade.
+- **Procedimentos:**
+  - Executar consultas SQL para identificar pedidos duplicados.
+  - Verificar a lógica de verificação de duplicidade no código.
+
+**Divergências de Valores:**
+- **Estratégias:**
+  - Comparar valores pagos com valores registrados nos pedidos.
+  - Analisar logs de transações de pagamento.
+- **Procedimentos:**
+  - Executar consultas SQL para comparar valores pagos com valores registrados.
+  - Verificar a lógica de cálculo dos valores no sistema.
+
+**Estoque Negativo:**
+- **Estratégias:**
+  - Identificar produtos com quantidades negativas em estoque.
+  - Analisar logs de atualizações de estoque.
+- **Procedimentos:**
+  - Executar consultas SQL para identificar produtos com quantidades negativas.
+  - Verificar a lógica de atualização do estoque no sistema.
+
+**Informações Inconsistentes em Cadastros:**
+- **Estratégias:**
+  - Comparar dados de cadastros com dados de validação.
+  - Analisar logs de cadastros.
+- **Procedimentos:**
+  - Executar consultas SQL para comparar dados de cadastros.
+  - Verificar a lógica de validação e verificação de cadastros.
+
+#### 3. Procedimentos para Corrigir os Dados Preservando Sua Integridade
+
+**Pedidos Duplicados:**
+- **Procedimentos:**
+  - Remover registros duplicados de forma segura.
+  - Atualizar registros existentes para evitar perda de informações.
+- **Estratégias de Segurança:**
+  - Realizar backup dos dados antes de realizar quaisquer alterações.
+  - Implementar transações isoladas para garantir a integridade dos dados durante a correção.
+
+**Divergências de Valores:**
+- **Procedimentos:**
+  - Corrigir valores registrados com base nos valores pagos.
+  - Atualizar registros existentes para evitar perda de informações.
+- **Estratégias de Segurança:**
+  - Realizar backup dos dados antes de realizar quaisquer alterações.
+  - Implementar transações isoladas para garantir a integridade dos dados durante a correção.
+
+**Estoque Negativo:**
+- **Procedimentos:**
+  - Corrigir quantidades negativas ajustando os valores para zero.
+  - Atualizar registros existentes para evitar perda de informações.
+- **Estratégias de Segurança:**
+  - Realizar backup dos dados antes de realizar quaisquer alterações.
+  - Implementar transações isoladas para garantir a integridade dos dados durante a correção.
+
+**Informações Inconsistentes em Cadastros:**
+- **Procedimentos:**
+  - Corrigir dados inconsistentes com base nos dados válidos.
+  - Atualizar registros existentes para evitar perda de informações.
+- **Estratégias de Segurança:**
+  - Realizar backup dos dados antes de realizar quaisquer alterações.
+  - Implementar transações isoladas para garantir a integridade dos dados durante a correção.
+
+#### 4. Medidas Preventivas Involvendo Transações, Concorrência e Restrições de Banco de Dados
+
+**Transações:**
+- **Medidas:**
+  - Implementar transações isoladas para garantir a consistência dos dados.
+  - Usar locks para evitar conflitos de concorrência.
+- **Estratégias de Segurança:**
+  - Realizar backup dos dados antes de realizar quaisquer alterações.
+  - Implementar transações isoladas para garantir a integridade dos dados durante a correção.
+
+**Concorrência:**
+- **Medidas:**
+  - Implementar locks para garantir que apenas um processo possa atualizar um registro de cada vez.
+  - Usar mecanismos de concorrência para evitar conflitos.
+- **Estratégias de Segurança:**
+  - Realizar backup dos dados antes de realizar quaisquer alterações.
+  - Implementar transações isoladas para garantir a integridade dos dados durante a correção.
+
+**Restrições de Banco de Dados:**
+- **Medidas:**
+  - Implementar restrições de integridade referencial.
+  - Usar validações de entrada para evitar dados inconsistentes.
+- **Estratégias de Segurança:**
+  - Realizar backup dos dados antes de realizar quaisquer alterações.
+  - Implementar transações isoladas para garantir a integridade dos dados durante a correção.
+
+#### 5. Estratégias de Auditoria e Monitoramento
+
+**Auditoria:**
+- **Estratégias:**
+  - Implementar logs de auditoria para monitorar alterações nos dados.
+  - Usar ferramentas de auditoria para identificar padrões de comportamento.
+- **Estratégias de Segurança:**
+  - Realizar backup dos dados antes de realizar quaisquer alterações.
+  - Implementar transações isoladas para garantir a integridade dos dados durante a correção.
+
+**Monitoramento:**
+- **Estratégias:**
+  - Implementar monitores de desempenho para identificar problemas de concorrência.
+  - Usar ferramentas de monitoramento para detectar inconsistências em tempo real.
+- **Estratégias de Segurança:**
+  - Realizar backup dos dados antes de realizar quaisquer alterações.
+  - Implementar transações isoladas para garantir a integridade dos dados durante a correção.
+
+#### 6. Plano de Validação para Verificar Se as Correções Ficaram Eficazes
+
+**Plano de Validação:**
+- **Estratégias:**
+  - Executar testes de validação para verificar a integridade dos dados.
+  - Realizar análises estatísticas para identificar padrões de comportamento.
+- **Estratégias de Segurança:**
+  - Realizar backup dos dados antes de realizar quaisquer alterações.
+  - Implementar transações isoladas para garantir a integridade dos dados durante a correção.
+
+### Conclusão
+
+As etapas propostas visam identificar e corrigir as inconsistências no sistema de comércio eletrônico de forma a preservar a integridade e a segurança dos dados. As medidas preventivas garantirão que novas inconsistências sejam minimizadas, e o plano de validação assegurará que as correções foram eficazes.
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Contribuição do Analista
+
+#### 1. Estratégias para Investigar e Localizar os Registros Afetados
+
+**Objetivo:** Desenvolver métodos para identificar registros problemáticos.
+
+**Responsável:** Analista
+
+**Métodos:**
+
+1. **Identificação de Pedidos Duplicados:**
+   - **Consulta SQL:** Utilizar consultas SQL para identificar pedidos duplicados. Por exemplo:
+     ```sql
+     SELECT pedido_id, COUNT(*) as duplicidade
+     FROM pedidos
+     GROUP BY pedido_id
+     HAVING COUNT(*) > 1;
+     ```
+   - **Análise de Logs:** Examinar logs de transações para identificar padrões de solicitação múltipla.
+
+2. **Identificação de Divergências entre Valores Pagos e Valores Registrados:**
+   - **Consulta SQL:** Comparar valores pagos com valores registrados nos pedidos.
+     ```sql
+     SELECT pedido_id, valor_pago, valor_registrado
+     FROM pedidos
+     WHERE valor_pago != valor_registrado;
+     ```
+   - **Análise de Transações:** Examinar transações de pagamento para identificar inconsistências.
+
+3. **Identificação de Produtos com Quantidades Negativas em Estoque:**
+   - **Consulta SQL:** Selecionar produtos com quantidades negativas.
+     ```sql
+     SELECT produto_id, SUM(quantidade) as total_quantidade
+     FROM estoque
+     GROUP BY produto_id
+     HAVING total_quantidade < 0;
+     ```
+   - **Análise de Movimentações de Estoque:** Examinar logs de movimentações de estoque para identificar erros.
+
+4. **Identificação de Informações Inconsistentes nos Cadastros de Clientes:**
+   - **Consulta SQL:** Selecionar clientes com dados inconsistentes.
+     ```sql
+     SELECT cliente_id, nome, email, telefone
+     FROM clientes
+     WHERE nome = '' OR email = '' OR telefone = '';
+     ```
+   - **Análise de Cadastros:** Examinar cadastros de clientes para identificar campos vazios ou inconsistentes.
+
+**Resultados Esperados:**
+- **Relatórios de Investigação:** Relatórios detalhados com identificação de registros problemáticos.
+- **Scripts SQL:** Scripts SQL prontos para execução.
+
+---
+
+#### 2. Procedimentos para Corrigir os Dados Preservando Sua Integridade
+
+**Objetivo:** Implementar procedimentos para corrigir os dados sem comprometer a integridade do banco de dados.
+
+**Responsável:** Analista
+
+**Procedimentos:**
+
+1. **Pedidos Duplicados:**
+   - **Correção:** Excluir registros duplicados, mantendo o último registro.
+     ```sql
+     DELETE FROM pedidos
+     WHERE pedido_id IN (
+       SELECT pedido_id
+       FROM (
+         SELECT pedido_id, ROW_NUMBER() OVER (PARTITION BY pedido_id ORDER BY timestamp DESC) as row_num
+         FROM pedidos
+       ) t
+       WHERE row_num > 1
+     );
+     ```
+
+2. **Divergências entre Valores Pagos e Valores Registrados:**
+   - **Correção:** Atualizar valores registrados para corresponder aos valores pagos.
+     ```sql
+     UPDATE pedidos
+     SET valor_registrado = valor_pago
+     WHERE valor_pago != valor_registrado;
+     ```
+
+3. **Produtos com Quantidades Negativas em Estoque:**
+   - **Correção:** Atualizar quantidades para valores positivos.
+     ```sql
+     UPDATE estoque
+     SET quantidade = 0
+     WHERE quantidade < 0;
+     ```
+
+4. **Informações Inconsistentes nos Cadastros de Clientes:**
+   - **Correção:** Atualizar campos vazios ou inconsistentes.
+     ```sql
+     UPDATE clientes
+     SET nome = 'Desconhecido', email = 'desconhecido@example.com', telefone = '123456789'
+     WHERE nome = '' OR email = '' OR telefone = '';
+     ```
+
+**Resultados Esperados:**
+- **Scripts de Correção:** Scripts SQL prontos para execução.
+- **Backup:** Backup dos dados antes de qualquer correção.
+
+---
+
+#### 3. Medidas Preventivas Involvendo Transações, Concorrência e Restrições de Banco de Dados
+
+**Objetivo:** Estabelecer medidas para prevenir novas inconsistências.
+
+**Responsável:** Analista
+
+**Medidas:**
+
+1. **Restrições de Chave Primária e Única:**
+   - **Implementação:** Criar restrições de chave primária e única nos campos que devem ser exclusivos.
+     ```sql
+     ALTER TABLE pedidos
+     ADD CONSTRAINT unique_pedido_id UNIQUE (pedido_id);
+     ```
+
+2. **Triggers para Validação de Dados:**
+   - **Implementação:** Criar triggers para validar dados antes de inserir ou atualizar registros.
+     ```sql
+     CREATE TRIGGER validar_pedido
+     BEFORE INSERT ON pedidos
+     FOR EACH ROW
+     BEGIN
+       IF NEW.valor_pago != NEW.valor_registrado THEN
+         SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Valores pagos e registrados devem ser iguais';
+       END IF;
+     END;
+     ```
+
+3. **Concorrência e Locks:**
+   - **Implementação:** Utilizar locks para garantir a consistência durante transações concorrentes.
+     ```sql
+     START TRANSACTION;
+     SELECT * FROM estoque WHERE produto_id = 1 FOR UPDATE;
+     -- Realizar atualizações
+     COMMIT;
+     ```
+
+**Resultados Esperados:**
+- **Restrições e Triggers:** Implementação de restrições e triggers.
+- **Locks:** Implementação de locks para garantir a consistência.
+
+---
+
+#### 4. Estratégias de Auditoria e Monitoramento
+
+**Objetivo:** Desenvolver métodos para monitorar a integridade dos dados.
+
+**Responsável:** Avaliador
+
+**Estratégias:**
+
+1. **Auditoria de Transações:**
+   - **Implementação:** Configurar auditoria de transações no banco de dados.
+     ```sql
+     CREATE AUDIT audit_transacoes
+     ON ALL TABLES
+     FOR ALL STATEMENTS
+     WHERE (1=1);
+     ```
+
+2. **Monitoramento em Tempo Real:**
+   - **Implementação:** Utilizar ferramentas de monitoramento em tempo real, como o MySQL Enterprise Monitor.
+   - **Scripts:** Desenvolver scripts para monitorar e alertar sobre inconsistências.
+
+**Resultados Esperados:**
+- **Auditoria:** Configuração de auditoria de transações.
+- **Monitoramento:** Configuração de monitoramento em tempo real.
+
+---
+
+#### 5. Plano de Validação para Verificar Se as Correções Ficaram Eficazes
+
+**Objetivo:** Verificar a eficácia das correções implementadas.
+
+**Responsável:** Avaliador
+
+**Plano:**
+
+1. **Testes de Validação:**
+   - **Implementação:** Executar testes de validação para verificar a correção das inconsistências.
+     ```sql
+     -- Teste de Pedidos Duplicados
+     SELECT pedido_id, COUNT(*) as duplicidade
+     FROM pedidos
+     GROUP BY pedido_id
+     HAVING COUNT(*) > 1;
+
+     -- Teste de Divergências entre Valores
+     SELECT pedido_id, valor_pago, valor_registrado
+     FROM pedidos
+     WHERE valor_pago != valor_registrado;
+
+     -- Teste de Estoque Negativo
+     SELECT produto_id, SUM(quantidade) as total_quantidade
+     FROM estoque
+     GROUP BY produto_id
+     HAVING total_quantidade < 0;
+
+     -- Teste de Cadastros Inconsistentes
+     SELECT cliente_id, nome, email, telefone
+     FROM clientes
+     WHERE nome = '' OR email = '' OR telefone = '';
+     ```
+
+2. **Relatórios de Validação:**
+   - **Implementação:** Gerar relatórios detalhados sobre a eficácia das correções.
+   - **Resultados Esperados:** Relatórios confirmando a correção das inconsistências.
+
+**Resultados Esperados:**
+- **Relatórios:** Relatórios detalhados sobre a eficácia das correções.
+- **Confirmação:** Confirmação de que as correções foram eficazes.
+
+---
+
+### Conclusão
+
+As estratégias e procedimentos propostos visam garantir a integridade, segurança e continuidade operacional do sistema de comércio eletrônico. As medidas preventivas e o plano de validação garantirão que as correções sejam eficazes e que novas inconsistências sejam prevenidas.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Contribuição para o Coordenador Central
+
+#### Análise das Estratégias de Auditoria e Monitoramento
+
+**1. Estratégias de Auditoria e Monitoramento:**
+
+**Limitações:**
+- **Complexidade:** Implementar um sistema de auditoria e monitoramento pode ser complexo, especialmente se o banco de dados já estiver sobrecarregado.
+- **Recursos:** O processo pode exigir recursos adicionais, como tempo e pessoal especializado.
+- **Interrupção:** A implementação de novos sistemas pode temporariamente interromper o fluxo operacional.
+
+**Riscos:**
+- **Interrupção do Serviço:** Durante a implementação, há risco de interrupção do serviço, especialmente se não houver um plano de contingência adequado.
+- **Segurança:** A implementação de novos sistemas pode criar novos pontos de vulnerabilidade se não for feita com cuidado.
+
+**Inconsistências:**
+- **Definição de Auditoria:** Não está claro como as auditorias serão definidas e implementadas. É necessário definir quaisquer regras de auditoria específicas.
+- **Monitoramento Contínuo:** Não há detalhes sobre como o monitoramento contínuo será realizado e quais métricas serão usadas.
+
+**Critérios Importantes:**
+- **Definição Precisa:** As regras de auditoria devem ser claras e precisas, com definições de quaisquer critérios que serão usados.
+- **Integração:** As estratégias de auditoria e monitoramento devem ser integradas com o sistema existente, minimizando a interrupção operacional.
+- **Segurança:** As medidas de segurança devem ser robustas, protegendo os dados do sistema de qualquer risco.
+
+**Recomendações:**
+
+1. **Definição de Auditoria:**
+   - Defina claramente quaisquer regras de auditoria específicas, como a verificação de pedidos duplicados, divergências de valores, estoque negativo e cadastros inconsistentes.
+   - Crie scripts de auditoria que possam ser executados regularmente para verificar a integridade dos dados.
+
+2. **Monitoramento Contínuo:**
+   - Implemente um sistema de monitoramento contínuo que possa alertar automaticamente sobre quaisquer inconsistências detectadas.
+   - Defina métricas específicas para monitorar, como a frequência de pedidos duplicados, divergências de valores e estoque negativo.
+
+3. **Integração e Continuidade Operacional:**
+   - Planeje a implementação de forma a minimizar a interrupção do serviço, realizando as atividades durante horários de baixa demanda.
+   - Implemente um plano de contingência que possa ser ativado em caso de interrupção do serviço.
+
+4. **Segurança:**
+   - Implemente medidas de segurança robustas, como autenticação dupla, permissões de acesso restritas e backups regulares.
+   - Realize testes de segurança para garantir que o novo sistema não introduza novos pontos de vulnerabilidade.
+
+#### Plano de Validação
+
+**1. Plano de Validação:**
+
+**Limitações:**
+- **Tempo de Implementação:** O processo de validação pode levar tempo, especialmente se os testes forem rigorosos.
+- **Recursos:** O processo de validação pode exigir recursos adicionais, como tempo e pessoal especializado.
+
+**Riscos:**
+- **Erro de Implementação:** O processo de validação pode revelar erros de implementação que podem afetar a integridade dos dados.
+- **Interrupção do Serviço:** O processo de validação pode interromper o serviço, especialmente se não houver um plano de contingência adequado.
+
+**Inconsistências:**
+- **Metodologia:** Não está claro como a validação será realizada. É necessário definir uma metodologia clara e detalhada.
+- **Critérios de Aceitação:** Não há definição clara dos critérios de aceitação para considerar as correções eficazes.
+
+**Critérios Importantes:**
+- **Metodologia:** Defina uma metodologia clara e detalhada para a validação, incluindo os critérios que serão usados para avaliar a eficácia das correções.
+- **Critérios de Aceitação:** Defina claramente os critérios de aceitação para considerar as correções eficazes, como a redução do número de pedidos duplicados, a correção das divergências de valores e o equilíbrio do estoque.
+
+**Recomendações:**
+
+1. **Metodologia de Validação:**
+   - Defina uma metodologia clara e detalhada para a validação, incluindo os critérios que serão usados para avaliar a eficácia das correções.
+   - Crie scripts de validação que possam ser executados regularmente para verificar a eficácia das correções implementadas.
+
+2. **Critérios de Aceitação:**
+   - Defina claramente os critérios de aceitação para considerar as correções eficazes, como a redução do número de pedidos duplicados, a correção das divergências de valores e o equilíbrio do estoque.
+   - Realize testes de validação regularmente para garantir que as correções foram eficazes.
+
+3. **Plano de Contingência:**
+   - Planeje um plano de contingência que possa ser ativado em caso de interrupção do serviço durante o processo de validação.
+   - Realize testes de validação em um ambiente de produção simulado para minimizar o impacto no serviço.
+
+### Conclusão
+
+As estratégias de auditoria e monitoramento, bem como o plano de validação, são fundamentais para garantir a integridade dos dados e a continuidade operacional do sistema. É crucial definir claramente as regras de auditoria, as métricas de monitoramento, a metodologia de validação e os critérios de aceitação para garantir que as correções sejam eficazes e que o sistema continue operando de forma segura e eficiente.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Plano de Auditoria e Monitoramento para Garantir a Integridade dos Dados no Sistema de Comércio Eletrônico
+
+#### 1. Introdução
+
+Este plano visa garantir a integridade, segurança e continuidade operacional do sistema de comércio eletrônico. As estratégias propostas envolvem auditoria de transações, monitoramento em tempo real e um plano de validação para verificar a eficácia das correções implementadas.
+
+#### 2. Estratégias de Auditoria e Monitoramento
+
+**Responsável:** Avaliador
+
+**Estratégias:**
+
+1. **Auditoria de Transações:**
+   - **Implementação:** Configurar auditoria de transações no banco de dados.
+     ```sql
+     CREATE AUDIT audit_transacoes
+     ON ALL TABLES
+     FOR ALL STATEMENTS
+     WHERE (1=1);
+     ```
+   - **Resultados Esperados:** Configuração de auditoria de transações.
+
+2. **Monitoramento em Tempo Real:**
+   - **Implementação:** Utilizar ferramentas de monitoramento em tempo real, como o MySQL Enterprise Monitor.
+   - **Scripts:** Desenvolver scripts para monitorar e alertar sobre inconsistências.
+     ```sql
+     -- Teste de Pedidos Duplicados
+     SELECT pedido_id, COUNT(*) as duplicidade
+     FROM pedidos
+     GROUP BY pedido_id
+     HAVING COUNT(*) > 1;
+
+     -- Teste de Divergências entre Valores
+     SELECT pedido_id, valor_pago, valor_registrado
+     FROM pedidos
+     WHERE valor_pago != valor_registrado;
+
+     -- Teste de Estoque Negativo
+     SELECT produto_id, SUM(quantidade) as total_quantidade
+     FROM estoque
+     GROUP BY produto_id
+     HAVING total_quantidade < 0;
+
+     -- Teste de Cadastros Inconsistentes
+     SELECT cliente_id, nome, email, telefone
+     FROM clientes
+     WHERE nome = '' OR email = '' OR telefone = '';
+     ```
+   - **Resultados Esperados:** Configuração de monitoramento em tempo real.
+
+#### 3. Plano de Validação para Verificar Se as Correções Ficaram Eficazes
+
+**Responsável:** Avaliador
+
+**Plano:**
+
+1. **Testes de Validação:**
+   - **Implementação:** Executar testes de validação para verificar a correção das inconsistências.
+     ```sql
+     -- Teste de Pedidos Duplicados
+     SELECT pedido_id, COUNT(*) as duplicidade
+     FROM pedidos
+     GROUP BY pedido_id
+     HAVING COUNT(*) > 1;
+
+     -- Teste de Divergências entre Valores
+     SELECT pedido_id, valor_pago, valor_registrado
+     FROM pedidos
+     WHERE valor_pago != valor_registrado;
+
+     -- Teste de Estoque Negativo
+     SELECT produto_id, SUM(quantidade) as total_quantidade
+     FROM estoque
+     GROUP BY produto_id
+     HAVING total_quantidade < 0;
+
+     -- Teste de Cadastros Inconsistentes
+     SELECT cliente_id, nome, email, telefone
+     FROM clientes
+     WHERE nome = '' OR email = '' OR telefone = '';
+     ```
+   - **Resultados Esperados:** Relatórios confirmando a correção das inconsistências.
+
+2. **Relatórios de Validação:**
+   - **Implementação:** Gerar relatórios detalhados sobre a eficácia das correções.
+   - **Resultados Esperados:** Relatórios confirmando a correção das inconsistências.
+
+#### 4. Contribuição do Avaliador
+
+**Análise das Estratégias de Auditoria e Monitoramento**
+
+**Limitações:**
+- **Complexidade:** Implementar um sistema de auditoria e monitoramento pode ser complexo, especialmente se o banco de dados já estiver sobrecarregado.
+- **Recursos:** O processo pode exigir recursos adicionais, como tempo e pessoal especializado.
+- **Interrupção:** A implementação de novos sistemas pode temporariamente interromper o fluxo operacional.
+
+**Riscos:**
+- **Interrupção do Serviço:** Durante a implementação, há risco de interrupção do serviço, especialmente se não houver um plano de contingência adequado.
+- **Segurança:** A implementação de novos sistemas pode criar novos pontos de vulnerabilidade se não for feita com cuidado.
+
+**Inconsistências:**
+- **Definição de Auditoria:** Não está claro como as auditorias serão definidas e implementadas. É necessário definir quaisquer regras de auditoria específicas.
+- **Monitoramento Contínuo:** Não há detalhes sobre como o monitoramento contínuo será realizado e quais métricas serão usadas.
+
+**Critérios Importantes:**
+- **Definição Precisa:** As regras de auditoria devem ser claras e precisas, com definições de quaisquer critérios que serão usados.
+- **Integração:** As estratégias de auditoria e monitoramento devem ser integradas com o sistema existente, minimizando a interrupção operacional.
+- **Segurança:** As medidas de segurança devem ser robustas, protegendo os dados do sistema de qualquer risco.
+
+**Recomendações:**
+
+1. **Definição de Auditoria:**
+   - Defina claramente quaisquer regras de auditoria específicas, como a verificação de pedidos duplicados, divergências de valores, estoque negativo e cadastros inconsistentes.
+   - Crie scripts de auditoria que possam ser executados regularmente para verificar a integridade dos dados.
+
+2. **Monitoramento Contínuo:**
+   - Implemente um sistema de monitoramento contínuo que possa alertar automaticamente sobre quaisquer inconsistências detectadas.
+   - Defina métricas específicas para monitorar, como a frequência de pedidos duplicados, divergências de valores e estoque negativo.
+
+3. **Integração e Continuidade Operacional:**
+   - Planeje a implementação de forma a minimizar a interrupção do serviço, realizando as atividades durante horários de baixa demanda.
+   - Implemente um plano de contingência que possa ser ativado em caso de interrupção do serviço.
+
+4. **Segurança:**
+   - Implemente medidas de segurança robustas, como autenticação dupla, permissões de acesso restritas e backups regulares.
+   - Realize testes de segurança para garantir que o novo sistema não introduza novos pontos de vulnerabilidade.
+
+**Plano de Validação**
+
+**Limitações:**
+- **Tempo de Implementação:** O processo de validação pode levar tempo, especialmente se os testes forem rigorosos.
+- **Recursos:** O processo de validação pode exigir recursos adicionais, como tempo e pessoal especializado.
+
+**Riscos:**
+- **Erro de Implementação:** O processo de validação pode revelar erros de implementação que podem afetar a integridade dos dados.
+- **Interrupção do Serviço:** O processo de validação pode interromper o serviço, especialmente se não houver um plano de contingência adequado.
+
+**Inconsistências:**
+- **Metodologia:** Não está claro como a validação será realizada. É necessário definir uma metodologia clara e detalhada.
+- **Critérios de Aceitação:** Não há definição clara dos critérios de aceitação para considerar as correções eficazes.
+
+**Critérios Importantes:**
+- **Metodologia:** Defina uma metodologia clara e detalhada para a validação, incluindo os critérios que serão usados para avaliar a eficácia das correções.
+- **Critérios de Aceitação:** Defina claramente os critérios de aceitação para considerar as correções eficazes, como a redução do número de pedidos duplicados, a correção das divergências de valores e o equilíbrio do estoque.
+
+**Recomendações:**
+
+1. **Metodologia de Validação:**
+   - Defina uma metodologia clara e detalhada para a validação, incluindo os critérios que serão usados para avaliar a eficácia das correções.
+   - Crie scripts de validação que possam ser executados regularmente para verificar a eficácia das correções implementadas.
+
+2. **Critérios de Aceitação:**
+   - Defina claramente os critérios de aceitação para considerar as correções eficazes, como a redução do número de pedidos duplicados, a correção das divergências de valores e o equilíbrio do estoque.
+   - Realize testes de validação regularmente para garantir que as correções foram eficazes.
+
+3. **Plano de Contingência:**
+   - Planeje um plano de contingência que possa ser ativado em caso de interrupção do serviço durante o processo de validação.
+   - Realize testes de validação em um ambiente de produção simulado para minimizar o impacto no serviço.
+
+#### 5. Conclusão
+
+Este plano
