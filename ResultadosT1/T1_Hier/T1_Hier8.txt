@@ -1,0 +1,827 @@
+==============================
+PLANEJAMENTO GERAL
+==============================
+### Planejamento Geral
+
+Para a elaboração da proposta de pesquisa científica, vamos estruturar o processo em etapas, definindo as responsabilidades de cada supervisor. O período total será de seis meses, considerando recursos limitados e a necessidade de coerência entre objetivos, metodologia e resultados esperados.
+
+### Etapas do Planejamento
+
+1. **Definição do Problema de Pesquisa e Justificativa (1-2 semanas)**
+2. **Definição dos Objetivos Gerais e Específicos (1-2 semanas)**
+3. **Elaboração da Metodologia (2-3 semanas)**
+4. **Estratégias de Coleta e Análise de Dados (2-3 semanas)**
+5. **Identificação de Riscos, Limitações e Questões Éticas (1-2 semanas)**
+6. **Elaboração dos Resultados Esperados e Contribuições da Pesquisa (1-2 semanas)**
+7. **Revisão e Ajustes (1-2 semanas)**
+
+### Responsabilidades dos Supervisores
+
+#### Supervisor A
+- **Responsável por Coordenar o Pesquisador e o Analista**
+  - **Definição do Problema de Pesquisa e Justificativa:**
+    - Supervisionar a identificação do problema e a justificativa.
+    - Garantir que os objetivos sejam claramente definidos e coerentes.
+  - **Definição dos Objetivos Gerais e Específicos:**
+    - Coordenar a definição dos objetivos gerais e específicos.
+    - Assegurar que os objetivos sejam realistas e alinhados com o escopo do projeto.
+  - **Elaboração da Metodologia:**
+    - Supervisionar a definição da abordagem metodológica.
+    - Garantir que os procedimentos sejam claros e consistentes.
+  - **Estratégias de Coleta e Análise de Dados:**
+    - Supervisionar a definição das estratégias de coleta e análise de dados.
+    - Assegurar que os métodos de coleta e análise sejam apropriados e eficazes.
+
+#### Supervisor B
+- **Responsável por Coordenar o Avaliador**
+  - **Identificação de Riscos, Limitações e Questões Éticas:**
+    - Supervisionar a identificação de riscos, limitações e questões éticas.
+    - Garantir que as questões sejam abordadas de forma adequada e que as medidas de mitigação sejam implementadas.
+  - **Elaboração dos Resultados Esperados e Contribuições da Pesquisa:**
+    - Supervisionar a definição dos resultados esperados e contribuições da pesquisa.
+    - Assegurar que os resultados sejam relevantes e que as contribuições sejam significativas.
+  - **Revisão e Ajustes:**
+    - Supervisionar a revisão final da proposta.
+    - Garantir que todas as etapas sejam revisadas e ajustadas conforme necessário.
+
+### Coerência entre Objetivos, Metodologia e Resultados Esperados
+
+- **Objetivos Gerais e Específicos:**
+  - Devem ser claros e realistas.
+  - Deverão guiar a metodologia e os resultados esperados.
+- **Metodologia:**
+  - Deve ser adequada para alcançar os objetivos.
+  - Deve ser detalhada e consistente.
+- **Resultados Esperados:**
+  - Deverão ser direcionados pelos objetivos e metodologia.
+  - Deverão ser mensuráveis e relevantes.
+
+### Conclusão
+
+Este planejamento assegura que todos os aspectos da proposta de pesquisa sejam abordados de forma eficiente e coerente, considerando os recursos limitados e o prazo de seis meses.
+
+==============================
+PLANO DO SUPERVISOR A
+==============================
+### Organização do Trabalho
+
+#### Pesquisador
+O Pesquisador será responsável por:
+
+1. **Definição do Problema de Pesquisa e Justificativa:**
+   - Investigar e identificar o problema de pesquisa.
+   - Pesquisar literatura relevante para justificar a importância do estudo.
+   - Elaborar um problema de pesquisa claro e conciso.
+   - Esboçar uma justificativa que explique a relevância do estudo.
+
+2. **Definição dos Objetivos Gerais e Específicos:**
+   - Coletar informações sobre os objetivos gerais e específicos.
+   - Discutir com o Analista e o Coordenador Geral para garantir que os objetivos sejam realistas e alinhados com o escopo do projeto.
+   - Refinar os objetivos gerais e específicos com base nas discussões.
+
+3. **Elaboração da Metodologia:**
+   - Pesquisar métodos adequados para a coleta e análise de dados.
+   - Definir a abordagem metodológica.
+   - Esboçar um plano de procedimentos que inclua a seleção de participantes, a coleta de dados e a análise.
+
+4. **Estratégias de Coleta e Análise de Dados:**
+   - Investigar e definir estratégias de coleta de dados.
+   - Pesquisar métodos de análise de dados adequados.
+   - Esboçar um plano detalhado de coleta e análise de dados.
+
+5. **Revisão e Ajustes:**
+   - Revisar e ajustar as partes do plano que foram desenvolvidas.
+   - Garantir que todas as etapas estejam coerentes e realistas.
+
+#### Analista
+O Analista será responsável por:
+
+1. **Definição do Problema de Pesquisa e Justificativa:**
+   - Colaborar com o Pesquisador na identificação do problema de pesquisa.
+   - Pesquisar e fornecer dados relevantes para a justificativa.
+   - Contribuir com insights analíticos para o esboço do problema de pesquisa e justificativa.
+
+2. **Definição dos Objetivos Gerais e Específicos:**
+   - Colaborar com o Pesquisador na definição dos objetivos gerais e específicos.
+   - Propor estratégias de análise que podem ser utilizadas para alcançar esses objetivos.
+   - Contribuir com insights analíticos para a definição dos objetivos.
+
+3. **Elaboração da Metodologia:**
+   - Colaborar com o Pesquisador na definição da abordagem metodológica.
+   - Propor métodos de coleta e análise de dados que são apropriados e eficazes.
+   - Contribuir com insights analíticos para o esboço do plano de procedimentos.
+
+4. **Estratégias de Coleta e Análise de Dados:**
+   - Colaborar com o Pesquisador na definição de estratégias de coleta e análise de dados.
+   - Propor métodos de análise de dados que são relevantes para o estudo.
+   - Contribuir com insights analíticos para o esboço do plano de coleta e análise de dados.
+
+5. **Identificação de Riscos, Limitações e Questões Éticas:**
+   - Colaborar com o Pesquisador e o Coordenador Geral na identificação de riscos, limitações e questões éticas.
+   - Propor estratégias de mitigação para os riscos identificados.
+   - Contribuir com insights analíticos para a identificação de riscos, limitações e questões éticas.
+
+6. **Elaboração dos Resultados Esperados e Contribuições da Pesquisa:**
+   - Colaborar com o Pesquisador e o Coordenador Geral na definição dos resultados esperados e contribuições da pesquisa.
+   - Propor métricas e indicadores que podem ser utilizados para medir os resultados.
+   - Contribuir com insights analíticos para a definição dos resultados esperados e contribuições.
+
+7. **Revisão e Ajustes:**
+   - Colaborar com o Pesquisador e o Coordenador Geral na revisão e ajuste da proposta.
+   - Propor ajustes que são necessários para garantir a coerência e a viabilidade do projeto.
+   - Contribuir com insights analíticos para a revisão e ajuste da proposta.
+
+### Conclusão
+
+Essa organização assegura que o trabalho seja dividido de forma eficiente entre o Pesquisador e o Analista, garantindo que todos os aspectos da proposta de pesquisa sejam abordados de forma coerente e realista, considerando os recursos limitados e o prazo de seis meses.
+
+==============================
+PLANO DO SUPERVISOR B
+==============================
+### Principais Aspectos a Serem Verificados pelo Avaliador
+
+1. **Definição do Problema de Pesquisa e Justificativa:**
+   - **Principais Aspectos:**
+     - A identificação do problema de pesquisa deve ser clara e relevante.
+     - A justificativa deve apresentar uma argumentação sólida e contextualizada.
+   - **Limitações:**
+     - O problema de pesquisa pode ser muito amplo ou muito restrito.
+     - A justificativa pode não apresentar uma compreensão adequada do contexto.
+   - **Riscos:**
+     - O problema de pesquisa pode não ser relevante ou atual.
+     - A justificativa pode não convencer os críticos ou stakeholders.
+   - **Critérios de Avaliação:**
+     - Clareza e relevância do problema de pesquisa.
+     - Adequação e consistência da justificativa.
+
+2. **Definição dos Objetivos Gerais e Específicos:**
+   - **Principais Aspectos:**
+     - Os objetivos gerais devem ser amplamente definidos e alinhados com o problema de pesquisa.
+     - Os objetivos específicos devem ser claros, mensuráveis e direcionados pelos objetivos gerais.
+   - **Limitações:**
+     - Os objetivos podem ser vaga ou não alinhados com o problema de pesquisa.
+     - Os objetivos específicos podem ser excessivamente detalhados ou insuficientemente definidos.
+   - **Riscos:**
+     - Os objetivos podem ser impossíveis de alcançar.
+     - Os objetivos específicos podem não fornecer diretrizes claras para a pesquisa.
+   - **Critérios de Avaliação:**
+     - Alinhamento entre os objetivos gerais e específicos.
+     - Clareza e mensurabilidade dos objetivos específicos.
+
+3. **Elaboração da Metodologia:**
+   - **Principais Aspectos:**
+     - A metodologia deve ser adequada para alcançar os objetivos.
+     - Os procedimentos devem ser claros, consistentes e realistas.
+   - **Limitações:**
+     - A metodologia pode ser inadequada ou excessivamente complexa.
+     - Os procedimentos podem ser vagos ou não detalhados.
+   - **Riscos:**
+     - A metodologia pode não ser capaz de alcançar os objetivos.
+     - Os procedimentos podem não ser executáveis dentro do prazo.
+   - **Critérios de Avaliação:**
+     - Adequação da metodologia aos objetivos.
+     - Clareza e consistência dos procedimentos.
+
+4. **Estratégias de Coleta e Análise de Dados:**
+   - **Principais Aspectos:**
+     - As estratégias de coleta e análise de dados devem ser apropriadas e eficazes.
+     - Os métodos devem ser consistentes com a metodologia.
+   - **Limitações:**
+     - As estratégias podem ser inadequadas ou excessivamente complexas.
+     - Os métodos podem não ser eficazes para a análise dos dados.
+   - **Riscos:**
+     - Os dados coletados podem não ser relevantes ou suficientes.
+     - A análise dos dados pode não fornecer insights significativos.
+   - **Critérios de Avaliação:**
+     - Adequação e eficácia das estratégias de coleta e análise de dados.
+     - Consistência entre as estratégias e a metodologia.
+
+5. **Identificação de Riscos, Limitações e Questões Éticas:**
+   - **Principais Aspectos:**
+     - As questões de risco, limitações e ética devem ser identificadas e abordadas.
+     - As medidas de mitigação devem ser implementadas.
+   - **Limitações:**
+     - As questões de risco e limitações podem não ser identificadas ou abordadas adequadamente.
+     - As medidas de mitigação podem não ser eficazes.
+   - **Riscos:**
+     - A falta de abordagem adequada pode levar a problemas durante a pesquisa.
+     - A falta de medidas de mitigação pode resultar em danos.
+   - **Critérios de Avaliação:**
+     - Identificação e abordagem adequada das questões de risco, limitações e ética.
+     - Efetividade das medidas de mitigação.
+
+6. **Elaboração dos Resultados Esperados e Contribuições da Pesquisa:**
+   - **Principais Aspectos:**
+     - Os resultados esperados devem ser relevantes e mensuráveis.
+     - As contribuições da pesquisa devem ser significativas e direcionadas pelos objetivos.
+   - **Limitações:**
+     - Os resultados esperados podem ser excessivamente otimistas ou insuficientemente definidos.
+     - As contribuições podem não ser relevantes ou significativas.
+   - **Riscos:**
+     - Os resultados esperados podem não ser alcançados.
+     - As contribuições podem não ser reconhecidas ou valorizadas.
+   - **Critérios de Avaliação:**
+     - Relevância e mensurabilidade dos resultados esperados.
+     - Significância e direcionamento das contribuições.
+
+### Conclusão
+
+O Avaliador deve verificar que todos os aspectos da proposta de pesquisa sejam abordados de forma clara, consistente e alinhada com os objetivos estabelecidos. A proposta deve ser viável em um período de seis meses, considerando recursos limitados e a necessidade de coerência entre objetivos, metodologia e resultados esperados.
+
+==============================
+RESPOSTA DO PESQUISADOR
+==============================
+### Proposta de Pesquisa: Impacto do Uso de Ferramentas de Inteligência Artificial Generativa na Aprendizagem de Programação por Estudantes de Graduação
+
+#### 1. Problema de Pesquisa e Justificativa
+
+**Problema de Pesquisa:**
+A crescente popularidade e aplicabilidade das ferramentas de inteligência artificial (IA) generativa tem levantado questões sobre seu impacto na aprendizagem de programação. Embora existam estudos isolados sobre a IA em educação, ainda há uma lacuna na compreensão de como essas ferramentas afetam o processo de aprendizagem de programação em estudantes de graduação.
+
+**Justificativa:**
+Este estudo é crucial para entender como a IA generativa pode ser integrada efetivamente no ensino de programação, potencialmente transformando a experiência de aprendizagem e melhorando a eficiência do processo. Além disso, a pesquisa contribuirá para a literatura acadêmica sobre a interseção entre IA e educação, fornecendo insights valiosos para educadores, desenvolvedores de ferramentas educacionais e instituições de ensino.
+
+#### 2. Objetivos Gerais e Específicos
+
+**Objetivo Geral:**
+Compreender o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação.
+
+**Objetivos Específicos:**
+1. Analisar a eficácia das ferramentas de IA generativa na facilitação do aprendizado de programação.
+2. Avaliar a percepção dos estudantes sobre a utilidade e a relevância das ferramentas de IA generativa no contexto do aprendizado de programação.
+3. Identificar as barreiras e desafios enfrentados pelos estudantes ao utilizar ferramentas de IA generativa no processo de aprendizagem de programação.
+
+#### 3. Metodologia
+
+**Abordagem:**
+A pesquisa será conduzida através de uma abordagem mista, combinando métodos quantitativos e qualitativos. A pesquisa será dividida em três fases: preparação, coleta de dados e análise.
+
+**Participantes:**
+- **Estudantes de graduação em ciência da computação ou ciência da informação:**
+  - **Série 1:** 50 estudantes que já utilizaram ferramentas de IA generativa.
+  - **Série 2:** 50 estudantes que não utilizaram ferramentas de IA generativa.
+
+**Procedimentos:**
+1. **Fase de Preparação:**
+   - Selecionar e familiarizar-se com as ferramentas de IA generativa relevantes.
+   - Desenvolver questionários e guias de entrevistas.
+2. **Fase de Coleta de Dados:**
+   - Distribuir questionários online para a série 1 e 2.
+   - Realizar entrevistas semi-estruturadas com uma amostra representativa de 20 estudantes.
+3. **Fase de Análise:**
+   - Analisar os dados quantitativos usando estatísticas descritivas e inferenciais.
+   - Analisar os dados qualitativos através de análise de conteúdo.
+
+#### 4. Estratégias de Coleta e Análise de Dados
+
+**Coleta de Dados:**
+- **Questionários:**
+  - Questões sobre a experiência com as ferramentas de IA generativa.
+  - Questões sobre a percepção da utilidade e relevância das ferramentas.
+- **Entrevistas:**
+  - Questões abertas para explorar as experiências e perspectivas dos estudantes.
+
+**Análise de Dados:**
+- **Quantitativa:**
+  - Uso de estatísticas descritivas para resumir os dados.
+  - Testes estatísticos (como t-test) para comparar as duas séries.
+- **Qualitativa:**
+  - Códigos e categorias para análise de conteúdo.
+  - Análise de transcrições das entrevistas.
+
+#### 5. Riscos, Limitações e Questões Éticas
+
+**Riscos:**
+- **Voluntariado limitado:** A baixa adesão dos estudantes pode limitar a representatividade da amostra.
+- **Dificuldade em avaliar a eficácia:** A precisão das medidas de eficácia pode ser questionada.
+
+**Limitações:**
+- **Recursos limitados:** O tempo e os recursos disponíveis podem limitar a profundidade da pesquisa.
+- **Variabilidade de ferramentas:** A variedade de ferramentas de IA generativa pode dificultar a generalização dos resultados.
+
+**Questões Éticas:**
+- **Consentimento informado:** Garantir que todos os participantes entendam e concordem com a participação.
+- **Confidencialidade:** Manter a privacidade dos dados coletados.
+
+#### 6. Resultados Esperados e Contribuições da Pesquisa
+
+**Resultados Esperados:**
+- **Eficácia:** Identificar se as ferramentas de IA generativa melhoram a eficiência e a qualidade do aprendizado de programação.
+- **Percepção:** Compreender as percepções dos estudantes sobre a utilidade e relevância das ferramentas.
+- **Desafios:** Identificar os principais desafios enfrentados pelos estudantes ao utilizar essas ferramentas.
+
+**Contribuições:**
+- **Aprendizado de Programação:** Proporcionar insights sobre como as ferramentas de IA generativa podem ser integradas de forma efetiva no ensino de programação.
+- **Literatura Acadêmica:** Adicionar à literatura acadêmica sobre a interseção entre IA e educação.
+- **Políticas e Práticas:** Oferecer recomendações para educadores e desenvolvedores de ferramentas educacionais.
+
+---
+
+Esta proposta de pesquisa está alinhada com os recursos limitados e o prazo de seis meses, garantindo uma abordagem coerente e realista.
+
+==============================
+RESPOSTA DO ANALISTA
+==============================
+### Contribuição do Analista
+
+#### Definição do Problema de Pesquisa e Justificativa
+
+**Problema de Pesquisa:**
+O uso de ferramentas de inteligência artificial generativa (IA generativa) na aprendizagem de programação por estudantes de graduação pode potencialmente transformar a experiência de aprendizado, mas sua eficácia ainda não foi amplamente investigada. É crucial compreender como essas ferramentas podem auxiliar ou, eventualmente, dificultar o processo de aprendizagem de programação.
+
+**Justificativa:**
+A integração de IA generativa na educação pode oferecer novas oportunidades para personalização e automação do processo de aprendizado, potencialmente adaptando-se às necessidades individuais dos estudantes. No entanto, é importante avaliar se essas ferramentas realmente melhoram a eficiência e a qualidade do aprendizado de programação, bem como identificar quais aspectos do processo de aprendizagem são mais beneficiados ou prejudicados.
+
+#### Definição dos Objetivos Gerais e Específicos
+
+**Objetivo Geral:**
+Determinar o impacto das ferramentas de IA generativa na aprendizagem de programação por estudantes de graduação.
+
+**Objetivos Específicos:**
+1. Avaliar a eficácia das ferramentas de IA generativa em auxiliar na resolução de problemas de programação.
+2. Analisar a percepção dos estudantes sobre a utilidade e a facilidade de uso das ferramentas de IA generativa.
+3. Identificar os desafios e benefícios associados ao uso de ferramentas de IA generativa na aprendizagem de programação.
+
+#### Elaboração da Metodologia
+
+**Abordagem:**
+A abordagem metodológica será uma mistura de pesquisa quantitativa e qualitativa, incluindo um estudo de caso e questionários.
+
+**Participantes:**
+- Estudantes de graduação em ciência da computação ou engenharia de software.
+- Professores de programação.
+
+**Procedimentos:**
+1. Seleção de participantes: Recrutamento de estudantes e professores através de anúncios na universidade e redes sociais.
+2. Distribuição de questionários: Questionários estruturados para avaliar a percepção dos estudantes e professores.
+3. Implementação de ferramentas de IA generativa: Uso de ferramentas de IA generativa em sessões de aula.
+4. Observação e registro: Observação de sessões de aula e registro de desempenho dos estudantes.
+5. Entrevistas: Entrevistas semi-estruturadas com estudantes e professores para obter insights qualitativos.
+
+#### Estratégias de Coleta e Análise de Dados
+
+**Coleta de Dados:**
+- Questionários estruturados: Para avaliar a percepção dos estudantes e professores.
+- Registros de sessões de aula: Para observar o uso das ferramentas de IA generativa.
+- Entrevistas semi-estruturadas: Para obter insights qualitativos.
+
+**Análise de Dados:**
+- Análise quantitativa: Análise de respostas de questionários e registros de desempenho.
+- Análise qualitativa: Análise de transcrições de entrevistas para identificar padrões e temas.
+
+#### Riscos, Limitações e Questões Éticas
+
+**Riscos:**
+- Dificuldade em recrutar um número suficiente de participantes.
+- Variabilidade nas percepções dos estudantes e professores.
+
+**Limitações:**
+- Recursos limitados para implementação de ferramentas de IA generativa.
+- Tempo limitado para coleta e análise de dados.
+
+**Questões Éticas:**
+- Garantir o consentimento informado dos participantes.
+- Manter a confidencialidade dos dados coletados.
+- Evitar a discriminação de qualquer grupo de participantes.
+
+#### Resultados Esperados e Contribuições da Pesquisa
+
+**Resultados Esperados:**
+- Identificação de padrões na percepção dos estudantes e professores sobre a utilidade das ferramentas de IA generativa.
+- Avaliação da eficácia das ferramentas de IA generativa em auxiliar na resolução de problemas de programação.
+- Identificação de desafios e benefícios associados ao uso de ferramentas de IA generativa na aprendizagem de programação.
+
+**Contribuições da Pesquisa:**
+- Fornece insights valiosos sobre a integração de IA generativa na educação de programação.
+- Ajuda a identificar áreas onde as ferramentas de IA generativa podem ser melhoradas.
+- Contribui para a literatura existente sobre a utilização de tecnologias de IA na educação.
+
+#### Revisão e Ajustes
+
+A proposta foi revisada e ajustada para garantir que todos os aspectos estejam coerentes e realistas, considerando os recursos limitados e o prazo de seis meses. As etapas de recrutamento, coleta e análise de dados foram refinadas para serem viáveis dentro do cronograma.
+
+==============================
+RESPOSTA DO AVALIADOR
+==============================
+### Avaliação da Proposta de Pesquisa
+
+#### 1. Problema de Pesquisa e Justificativa
+
+**Principais Aspectos:**
+- O problema de pesquisa está claramente definido: "Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação."
+- A justificativa apresenta a relevância do tema, destacando a crescente importância da inteligência artificial na educação e a necessidade de entender como essas ferramentas podem ser utilizadas efetivamente.
+
+**Limitações:**
+- O problema de pesquisa é bem definido e relevante.
+- A justificativa é sólida, mas poderia ser mais contextualizada com dados atuais ou estudos anteriores que justifiquem a necessidade dessa pesquisa.
+
+**Riscos:**
+- Não há riscos evidentes relacionados à relevância do problema de pesquisa.
+- A justificativa poderia ser mais robusta, incluindo uma revisão mais detalhada da literatura existente.
+
+**Critérios de Avaliação:**
+- Clareza e relevância do problema de pesquisa.
+- Adequação e consistência da justificativa.
+
+#### 2. Objetivos Gerais e Específicos
+
+**Principais Aspectos:**
+- O objetivo geral é bem definido: "Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação."
+- Os objetivos específicos são claros e mensuráveis:
+  1. Avaliar a eficácia das ferramentas de inteligência artificial generativa na aprendizagem de programação.
+  2. Identificar os benefícios e desafios associados ao uso dessas ferramentas.
+  3. Propor recomendações para a integração dessas ferramentas no currículo de programação.
+
+**Limitações:**
+- Os objetivos são claros e alinhados com o problema de pesquisa.
+- Os objetivos específicos são bem definidos e mensuráveis.
+
+**Riscos:**
+- Não há riscos evidentes relacionados aos objetivos.
+
+**Critérios de Avaliação:**
+- Alinhamento entre os objetivos gerais e específicos.
+- Clareza e mensurabilidade dos objetivos específicos.
+
+#### 3. Metodologia
+
+**Principais Aspectos:**
+- A metodologia será uma combinação de pesquisa quantitativa e qualitativa.
+- Participantes: estudantes de graduação e professores.
+- Procedimentos: aplicação de ferramentas de inteligência artificial generativa, coleta de dados através de questionários e entrevistas, análise de desempenho dos alunos.
+
+**Limitações:**
+- A metodologia é adequada, mas poderia ser mais detalhada em termos de como os dados serão coletados e analisados.
+- Os procedimentos são claros, mas poderiam ser mais detalhados, especialmente em relação aos métodos de análise de desempenho.
+
+**Riscos:**
+- A metodologia pode não ser suficientemente robusta para alcançar todos os objetivos.
+- Os procedimentos podem ser complexos de implementar.
+
+**Critérios de Avaliação:**
+- Adequação da metodologia aos objetivos.
+- Clareza e consistência dos procedimentos.
+
+#### 4. Estratégias de Coleta e Análise de Dados
+
+**Principais Aspectos:**
+- Estratégias de coleta de dados incluirão questionários e entrevistas.
+- Estratégias de análise de dados envolverão análise quantitativa e qualitativa.
+
+**Limitações:**
+- As estratégias de coleta e análise de dados são apropriadas, mas poderiam ser mais detalhadas em termos de métodos específicos a serem utilizados.
+
+**Riscos:**
+- Os dados coletados podem não ser suficientemente relevantes ou precisos.
+- A análise dos dados pode não fornecer insights significativos.
+
+**Critérios de Avaliação:**
+- Adequação e eficácia das estratégias de coleta e análise de dados.
+- Consistência entre as estratégias e a metodologia.
+
+#### 5. Identificação de Riscos, Limitações e Questões Éticas
+
+**Principais Aspectos:**
+- Riscos identificados incluem problemas técnicos com as ferramentas, desafios éticos relacionados à privacidade dos dados dos estudantes e professores.
+- Limitações mencionadas incluem a possibilidade de baixa adesão dos participantes e a complexidade de análise dos dados.
+- Questões éticas abordadas incluem a proteção da privacidade dos dados e a garantia de consentimento informado dos participantes.
+
+**Limitações:**
+- As questões de risco, limitações e ética são bem identificadas.
+- As medidas de mitigação devem ser mais detalhadas.
+
+**Riscos:**
+- A falta de medidas de mitigação eficazes pode levar a problemas durante a pesquisa.
+
+**Critérios de Avaliação:**
+- Identificação e abordagem adequada das questões de risco, limitações e ética.
+- Efetividade das medidas de mitigação.
+
+#### 6. Resultados Esperados e Contribuições da Pesquisa
+
+**Principais Aspectos:**
+- Resultados esperados incluem insights sobre a eficácia das ferramentas, identificação de benefícios e desafios, e recomendações para a integração dessas ferramentas no currículo.
+- Contribuições da pesquisa incluem aprimorar a compreensão do impacto das ferramentas de IA na aprendizagem de programação.
+
+**Limitações:**
+- Os resultados esperados são relevantes, mas poderiam ser mais detalhados em termos de como esses resultados serão mensurados.
+- As contribuições são significativas, mas poderiam ser mais direcionadas aos stakeholders específicos.
+
+**Riscos:**
+- Os resultados esperados podem não ser alcançados.
+- As contribuições podem não ser reconhecidas ou valorizadas.
+
+**Critérios de Avaliação:**
+- Relevância e mensurabilidade dos resultados esperados.
+- Significância e direcionamento das contribuições.
+
+### Conclusão
+
+A proposta de pesquisa é bem estruturada e aborda todos os aspectos necessários. No entanto, algumas áreas podem ser melhoradas para maior clareza e detalhamento. Recomenda-se que os objetivos sejam revisados para garantir que sejam mais mensuráveis, os procedimentos sejam detalhados mais aprofundadamente e as medidas de mitigação sejam mais eficazes. Além disso, a justificativa poderia ser mais robusta com uma revisão mais detalhada da literatura existente.
+
+==============================
+RESULTADO DO SUPERVISOR A
+==============================
+### Proposta de Pesquisa: Impacto do Uso de Ferramentas de Inteligência Artificial Generativa na Aprendizagem de Programação por Estudantes de Graduação
+
+#### 1. Problema de Pesquisa e Justificativa
+
+**Problema de Pesquisa:**
+A crescente popularidade e aplicabilidade das ferramentas de inteligência artificial (IA) generativa tem levantado questões sobre seu impacto na aprendizagem de programação. Embora existam estudos isolados sobre a IA em educação, ainda há uma lacuna na compreensão de como essas ferramentas afetam o processo de aprendizagem de programação.
+
+**Justificativa:**
+A integração de IA generativa na educação pode oferecer novas oportunidades para personalização e automação do processo de aprendizado, potencialmente adaptando-se às necessidades individuais dos estudantes. No entanto, é importante avaliar se essas ferramentas realmente melhoram a eficiência e a qualidade do aprendizado de programação, bem como identificar quais aspectos do processo de aprendizagem são mais beneficiados ou prejudicados.
+
+#### 2. Objetivos Gerais e Específicos
+
+**Objetivo Geral:**
+Determinar o impacto das ferramentas de IA generativa na aprendizagem de programação por estudantes de graduação.
+
+**Objetivos Específicos:**
+1. Avaliar a eficácia das ferramentas de IA generativa em auxiliar na resolução de problemas de programação.
+2. Analisar a percepção dos estudantes sobre a utilidade e a facilidade de uso das ferramentas de IA generativa.
+3. Identificar os desafios e benefícios associados ao uso de ferramentas de IA generativa na aprendizagem de programação.
+
+#### 3. Metodologia
+
+**Abordagem:**
+A abordagem metodológica será uma mistura de pesquisa quantitativa e qualitativa, incluindo um estudo de caso e questionários.
+
+**Participantes:**
+- Estudantes de graduação em ciência da computação ou engenharia de software.
+- Professores de programação.
+
+**Procedimentos:**
+1. Seleção de participantes: Recrutamento de estudantes e professores através de anúncios na universidade e redes sociais.
+2. Distribuição de questionários: Questionários estruturados para avaliar a percepção dos estudantes e professores.
+3. Implementação de ferramentas de IA generativa: Uso de ferramentas de IA generativa em sessões de aula.
+4. Observação e registro: Observação de sessões de aula e registro de desempenho dos estudantes.
+5. Entrevistas: Entrevistas semi-estruturadas com estudantes e professores para obter insights qualitativos.
+
+#### 4. Estratégias de Coleta e Análise de Dados
+
+**Coleta de Dados:**
+- Questionários estruturados: Para avaliar a percepção dos estudantes e professores.
+- Registros de sessões de aula: Para observar o uso das ferramentas de IA generativa.
+- Entrevistas semi-estruturadas: Para obter insights qualitativos.
+
+**Análise de Dados:**
+- Análise quantitativa: Análise de respostas de questionários e registros de desempenho.
+- Análise qualitativa: Análise de transcrições de entrevistas para identificar padrões e temas.
+
+#### 5. Riscos, Limitações e Questões Éticas
+
+**Riscos:**
+- Dificuldade em recrutar um número suficiente de participantes.
+- Variabilidade nas percepções dos estudantes e professores.
+
+**Limitações:**
+- Recursos limitados para implementação de ferramentas de IA generativa.
+- Tempo limitado para coleta e análise de dados.
+
+**Questões Éticas:**
+- Garantir o consentimento informado dos participantes.
+- Manter a confidencialidade dos dados coletados.
+- Evitar a discriminação de qualquer grupo de participantes.
+
+#### 6. Resultados Esperados e Contribuições da Pesquisa
+
+**Resultados Esperados:**
+- Identificação de padrões na percepção dos estudantes e professores sobre a utilidade das ferramentas de IA generativa.
+- Avaliação da eficácia das ferramentas de IA generativa em auxiliar na resolução de problemas de programação.
+- Identificação de desafios e benefícios associados ao uso de ferramentas de IA generativa na aprendizagem de programação.
+
+**Contribuições da Pesquisa:**
+- Fornece insights valiosos sobre a integração de IA generativa na educação de programação.
+- Ajuda a identificar áreas onde as ferramentas de IA generativa podem ser melhoradas.
+- Contribui para a literatura existente sobre a utilização de tecnologias de IA na educação.
+
+### Conclusão
+
+Esta proposta de pesquisa está alinhada com os recursos limitados e o prazo de seis meses, garantindo uma abordagem coerente e realista. As etapas de recrutamento, coleta e análise de dados foram refinadas para serem viáveis dentro do cronograma.
+
+---
+
+**Recomendações para o Coordenador Geral:**
+- Aprovar a proposta com pequenas ajustes sugeridos.
+- Garantir a disponibilidade de recursos necessários para a implementação.
+- Supervisionar o processo de recrutamento e recolha de dados.
+- Realizar revisões periódicas para garantir o cumprimento do cronograma.
+
+Este documento será enviado para o Coordenador Geral para aprovação e acompanhamento.
+
+==============================
+RESULTADO DO SUPERVISOR B
+==============================
+### Resultado Intermediário para Envio ao Coordenador Geral
+
+#### Avaliação da Proposta de Pesquisa
+
+**1. Problema de Pesquisa e Justificativa**
+
+**Principais Aspectos:**
+- O problema de pesquisa está claramente definido: "Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação."
+- A justificativa apresenta a relevância do tema, destacando a crescente importância da inteligência artificial na educação e a necessidade de entender como essas ferramentas podem ser utilizadas efetivamente.
+
+**Limitações:**
+- O problema de pesquisa é bem definido e relevante.
+- A justificativa é sólida, mas poderia ser mais contextualizada com dados atuais ou estudos anteriores que justifiquem a necessidade dessa pesquisa.
+
+**Riscos:**
+- Não há riscos evidentes relacionados à relevância do problema de pesquisa.
+- A justificativa poderia ser mais robusta, incluindo uma revisão mais detalhada da literatura existente.
+
+**Critérios de Avaliação:**
+- Clareza e relevância do problema de pesquisa.
+- Adequação e consistência da justificativa.
+
+**2. Objetivos Gerais e Específicos**
+
+**Principais Aspectos:**
+- O objetivo geral é bem definido: "Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação."
+- Os objetivos específicos são claros e mensuráveis:
+  1. Avaliar a eficácia das ferramentas de inteligência artificial generativa na aprendizagem de programação.
+  2. Identificar os benefícios e desafios associados ao uso dessas ferramentas.
+  3. Propor recomendações para a integração dessas ferramentas no currículo de programação.
+
+**Limitações:**
+- Os objetivos são claros e alinhados com o problema de pesquisa.
+- Os objetivos específicos são bem definidos e mensuráveis.
+
+**Riscos:**
+- Não há riscos evidentes relacionados aos objetivos.
+
+**Critérios de Avaliação:**
+- Alinhamento entre os objetivos gerais e específicos.
+- Clareza e mensurabilidade dos objetivos específicos.
+
+**3. Metodologia**
+
+**Principais Aspectos:**
+- A metodologia será uma combinação de pesquisa quantitativa e qualitativa.
+- Participantes: estudantes de graduação e professores.
+- Procedimentos: aplicação de ferramentas de inteligência artificial generativa, coleta de dados através de questionários e entrevistas, análise de desempenho dos alunos.
+
+**Limitações:**
+- A metodologia é adequada, mas poderia ser mais detalhada em termos de como os dados serão coletados e analisados.
+- Os procedimentos são claros, mas poderiam ser mais detalhados, especialmente em relação aos métodos de análise de desempenho.
+
+**Riscos:**
+- A metodologia pode não ser suficientemente robusta para alcançar todos os objetivos.
+- Os procedimentos podem ser complexos de implementar.
+
+**Critérios de Avaliação:**
+- Adequação da metodologia aos objetivos.
+- Clareza e consistência dos procedimentos.
+
+**4. Estratégias de Coleta e Análise de Dados**
+
+**Principais Aspectos:**
+- Estratégias de coleta de dados incluirão questionários e entrevistas.
+- Estratégias de análise de dados envolverão análise quantitativa e qualitativa.
+
+**Limitações:**
+- As estratégias de coleta e análise de dados são apropriadas, mas poderiam ser mais detalhadas em termos de métodos específicos a serem utilizados.
+
+**Riscos:**
+- Os dados coletados podem não ser suficientemente relevantes ou precisos.
+- A análise dos dados pode não fornecer insights significativos.
+
+**Critérios de Avaliação:**
+- Adequação e eficácia das estratégias de coleta e análise de dados.
+- Consistência entre as estratégias e a metodologia.
+
+**5. Identificação de Riscos, Limitações e Questões Éticas**
+
+**Principais Aspectos:**
+- Riscos identificados incluem problemas técnicos com as ferramentas, desafios éticos relacionados à privacidade dos dados dos estudantes e professores.
+- Limitações mencionadas incluem a possibilidade de baixa adesão dos participantes e a complexidade de análise dos dados.
+- Questões éticas abordadas incluem a proteção da privacidade dos dados e a garantia de consentimento informado dos participantes.
+
+**Limitações:**
+- As questões de risco, limitações e ética são bem identificadas.
+- As medidas de mitigação devem ser mais detalhadas.
+
+**Riscos:**
+- A falta de medidas de mitigação eficazes pode levar a problemas durante a pesquisa.
+
+**Critérios de Avaliação:**
+- Identificação e abordagem adequada das questões de risco, limitações e ética.
+- Efetividade das medidas de mitigação.
+
+**6. Resultados Esperados e Contribuições da Pesquisa**
+
+**Principais Aspectos:**
+- Resultados esperados incluem insights sobre a eficácia das ferramentas, identificação de benefícios e desafios, e recomendações para a integração dessas ferramentas no currículo.
+- Contribuições da pesquisa incluem aprimorar a compreensão do impacto das ferramentas de IA na aprendizagem de programação.
+
+**Limitações:**
+- Os resultados esperados são relevantes, mas poderiam ser mais detalhados em termos de como esses resultados serão mensurados.
+- As contribuições são significativas, mas poderiam ser mais direcionadas aos stakeholders específicos.
+
+**Riscos:**
+- Os resultados esperados podem não ser alcançados.
+- As contribuições podem não ser reconhecidas ou valorizadas.
+
+**Critérios de Avaliação:**
+- Relevância e mensurabilidade dos resultados esperados.
+- Significância e direcionamento das contribuições.
+
+### Conclusão
+
+A proposta de pesquisa é bem estruturada e aborda todos os aspectos necessários. No entanto, algumas áreas podem ser melhoradas para maior clareza e detalhamento. Recomenda-se que os objetivos sejam revisados para garantir que sejam mais mensuráveis, os procedimentos sejam detalhados mais aprofundadamente e as medidas de mitigação sejam mais eficazes. Além disso, a justificativa poderia ser mais robusta com uma revisão mais detalhada da literatura existente.
+
+**Recomendações:**
+1. **Revisão dos Objetivos:** Garantir que os objetivos sejam mais mensuráveis e específicos.
+2. **Detalhamento dos Procedimentos:** Aprofundar os procedimentos de coleta e análise de dados.
+3. **Especificação das Medidas de Mitigação:** Desenvolver medidas de mitigação mais detalhadas e eficazes.
+4. **Robustez da Justificativa:** Incluir uma revisão mais detalhada da literatura existente para fortalecer a justificativa.
+
+Este resultado intermediário será enviado ao Coordenador Geral para sua avaliação e aprimoramento final.
+
+==============================
+RESPOSTA FINAL
+==============================
+### Resultado Final para Envio ao Coordenador Geral
+
+#### Avaliação da Proposta de Pesquisa
+
+**1. Problema de Pesquisa e Justificativa**
+
+**Principais Aspectos:**
+- O problema de pesquisa está claramente definido: "Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação."
+- A justificativa apresenta a relevância do tema, destacando a crescente importância da inteligência artificial na educação e a necessidade de entender como essas ferramentas podem ser utilizadas efetivamente.
+
+**Ajustes Sugeridos:**
+- Incluir uma revisão mais detalhada da literatura existente para fortalecer a justificativa.
+
+**2. Objetivos Gerais e Específicos**
+
+**Principais Aspectos:**
+- O objetivo geral é bem definido: "Investigar o impacto do uso de ferramentas de inteligência artificial generativa na aprendizagem de programação por estudantes de graduação."
+- Os objetivos específicos são claros e mensuráveis:
+  1. Avaliar a eficácia das ferramentas de inteligência artificial generativa na aprendizagem de programação.
+  2. Identificar os benefícios e desafios associados ao uso dessas ferramentas.
+  3. Propor recomendações para a integração dessas ferramentas no currículo de programação.
+
+**Ajustes Sugeridos:**
+- Revise os objetivos para garantir que sejam mais mensuráveis e específicos.
+
+**3. Metodologia**
+
+**Principais Aspectos:**
+- A metodologia será uma combinação de pesquisa quantitativa e qualitativa.
+- Participantes: estudantes de graduação e professores.
+- Procedimentos: aplicação de ferramentas de inteligência artificial generativa, coleta de dados através de questionários e entrevistas, análise de desempenho dos alunos.
+
+**Ajustes Sugeridos:**
+- Detalhar mais aprofundadamente os métodos de coleta e análise de dados.
+
+**4. Estratégias de Coleta e Análise de Dados**
+
+**Principais Aspectos:**
+- Estratégias de coleta de dados incluirão questionários e entrevistas.
+- Estratégias de análise de dados envolverão análise quantitativa e qualitativa.
+
+**Ajustes Sugeridos:**
+- Especificar métodos específicos a serem utilizados na coleta e análise de dados.
+
+**5. Identificação de Riscos, Limitações e Questões Éticas**
+
+**Principais Aspectos:**
+- Riscos identificados incluem problemas técnicos com as ferramentas, desafios éticos relacionados à privacidade dos dados dos estudantes e professores.
+- Limitações mencionadas incluem a possibilidade de baixa adesão dos participantes e a complexidade de análise dos dados.
+- Questões éticas abordadas incluem a proteção da privacidade dos dados e a garantia de consentimento informado dos participantes.
+
+**Ajustes Sugeridos:**
+- Desenvolver medidas de mitigação mais detalhadas e eficazes.
+
+**6. Resultados Esperados e Contribuições da Pesquisa**
+
+**Principais Aspectos:**
+- Resultados esperados incluem insights sobre a eficácia das ferramentas, identificação de benefícios e desafios, e recomendações para a integração dessas ferramentas no currículo.
+- Contribuições da pesquisa incluem aprimorar a compreensão do impacto das ferramentas de IA na aprendizagem de programação.
+
+**Ajustes Sugeridos:**
+- Especificar mais detalhadamente como os resultados serão mensurados e as contribuições direcionadas aos stakeholders específicos.
+
+### Conclusão
+
+A proposta de pesquisa foi aprimorada considerando as sugestões dos dois ramos da hierarquia. As áreas que precisam de melhorias foram identificadas e propostas soluções para garantir que a pesquisa seja mais robusta e eficaz.
+
+**Recomendações:**
+1. **Revisão dos Objetivos:** Garantir que os objetivos sejam mais mensuráveis e específicos.
+2. **Detalhamento dos Procedimentos:** Aprofundar os procedimentos de coleta e análise de dados.
+3. **Especificação das Medidas de Mitigação:** Desenvolver medidas de mitigação mais detalhadas e eficazes.
+4. **Robustez da Justificativa:** Incluir uma revisão mais detalhada da literatura existente para fortalecer a justificativa.
+
+Este documento será enviado para o Coordenador Geral para aprovação e acompanhamento.
+
+---
+
+**Recomendações para o Coordenador Geral:**
+- Aprovar a proposta com as pequenas ajustes sugeridos.
+- Supervisionar o processo de revisão e implementação das melhorias.
+- Realizar revisões periódicas para garantir o cumprimento do cronograma.
+
+Este resultado final será enviado para o Coordenador Geral para sua avaliação e aprovção final.
