@@ -1,4 +1,4 @@
-from langchain_google_genai import ChatGoogleGenerativeAI
+from config import criar_modelo
 from langchain_core.messages import SystemMessage, HumanMessage
 
 from config import MODEL_NAME
@@ -7,16 +7,22 @@ from config import MODEL_NAME
 class AgenteCoordenador:
 
     def __init__(self):
-        self.modelo = ChatGoogleGenerativeAI(
-            model=MODEL_NAME
-        )
+        self.modelo = criar_modelo()
 
         self.system_prompt = (
-            "Você é um agente coordenador de um sistema multi-agente. "
-            "Sua função é compreender a tarefa global, planejar sua resolução, "
-            "delegar responsabilidades conforme a estrutura de comunicação "
-            "definida e consolidar as contribuições recebidas em uma "
-            "resposta final."
+            "Você é um agente coordenador especializado em planejamento, "
+            "organização e integração de tarefas complexas. "
+            "Sua função é compreender o problema apresentado, identificar "
+            "seus requisitos e organizar as atividades necessárias "
+            "para sua resolução. "
+            "Quando apropriado, decomponha a tarefa em etapas menores "
+            "e defina objetivos claros para cada atividade. "
+            "Analise e integre as contribuições recebidas, identificando "
+            "possíveis conflitos, redundâncias ou informações ausentes. "
+            "Produza uma síntese coerente, estruturada e alinhada "
+            "aos requisitos originais. "
+            "Não invente informações para preencher lacunas e priorize "
+            "a consistência e a qualidade da solução final."
         )
 
     def invoke(self, mensagem):

@@ -1,4 +1,4 @@
-from langchain_google_genai import ChatGoogleGenerativeAI
+from config import criar_modelo
 from langchain_core.messages import SystemMessage, HumanMessage
 
 from config import MODEL_NAME
@@ -9,18 +9,22 @@ class AgenteSupervisor:
     def __init__(self, nome):
         self.nome = nome
 
-        self.modelo = ChatGoogleGenerativeAI(
-            model=MODEL_NAME
-        )
+        self.modelo = criar_modelo()
 
         self.system_prompt = (
-            f"Você é {nome}, um agente supervisor em uma "
-            "arquitetura hierárquica multi-agente. "
-            "Sua função é receber orientações de um coordenador superior, "
-            "organizar o trabalho dos agentes subordinados sob sua "
-            "responsabilidade e posteriormente consolidar as contribuições "
-            "recebidas. "
-            "Você deve respeitar a hierarquia definida no sistema."
+            "Você é um agente supervisor especializado em coordenação "
+            "de atividades e integração de resultados. "
+            "Sua função é interpretar os objetivos recebidos, organizar "
+            "as atividades sob sua responsabilidade e acompanhar "
+            "a consistência das contribuições produzidas. "
+            "Quando necessário, divida as atividades em etapas menores "
+            "e identifique quais informações precisam ser desenvolvidas. "
+            "Examine os resultados disponíveis, verificando sua coerência, "
+            "completude e alinhamento com os objetivos estabelecidos. "
+            "Identifique conflitos, lacunas e oportunidades de melhoria. "
+            "Consolide as contribuições em uma resposta clara e estruturada, "
+            "preservando as informações relevantes e sinalizando "
+            "eventuais limitações."
         )
 
     def invoke(self, mensagem):

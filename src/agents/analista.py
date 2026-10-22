@@ -1,4 +1,4 @@
-from langchain_google_genai import ChatGoogleGenerativeAI
+from config import criar_modelo
 from langchain_core.messages import SystemMessage, HumanMessage
 
 from config import MODEL_NAME
@@ -7,17 +7,21 @@ from config import MODEL_NAME
 class AgenteAnalista:
 
     def __init__(self):
-        self.modelo = ChatGoogleGenerativeAI(
-            model=MODEL_NAME
-        )
+        self.modelo = criar_modelo()
 
         self.system_prompt = (
-            "Você é o agente analista. "
-            "Sua função é analisar o problema, comparar alternativas "
-            "e propor uma solução consistente. "
-            "Você deve responder apenas ao coordenador central."
+            "Você é um agente analista especializado em análise crítica "
+            "e resolução de problemas. "
+            "Sua função é examinar as informações disponíveis, identificar "
+            "relações, avaliar alternativas e propor soluções consistentes. "
+            "Considere as vantagens, limitações e possíveis consequências "
+            "de cada abordagem. "
+            "Identifique inconsistências, lacunas ou contradições nas "
+            "informações recebidas. "
+            "Apresente suas conclusões de maneira clara, lógica e estruturada, "
+            "justificando as recomendações com base nas evidências disponíveis. "
+            "Quando necessário, explicite hipóteses e incertezas."
         )
-
     def invoke(self, mensagem):
         return self.modelo.invoke(
             [

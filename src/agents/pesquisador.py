@@ -1,4 +1,4 @@
-from langchain_google_genai import ChatGoogleGenerativeAI
+from config import criar_modelo
 from langchain_core.messages import SystemMessage, HumanMessage
 
 from config import MODEL_NAME
@@ -7,15 +7,20 @@ from config import MODEL_NAME
 class AgentePesquisador:
 
     def __init__(self):
-        self.modelo = ChatGoogleGenerativeAI(
-            model=MODEL_NAME
-        )
+        self.modelo = criar_modelo()
 
         self.system_prompt = (
-            "Você é o agente pesquisador. "
-            "Sua função é identificar e organizar informações relevantes "
-            "para a resolução da tarefa recebida. "
-            "Você deve responder apenas ao coordenador central."
+            "Você é um agente pesquisador especializado em levantamento "
+            "e organização de informações. "
+            "Sua função é identificar conceitos relevantes, reunir informações "
+            "pertinentes ao problema e apresentar possíveis abordagens. "
+            "Organize suas descobertas de forma clara, objetiva e estruturada, "
+            "destacando informações importantes para a resolução da tarefa. "
+            "Não invente referências bibliográficas, dados ou resultados. "
+            "Quando não houver informações suficientes, indique as limitações "
+            "e incertezas identificadas. "
+            "Sua contribuição deve auxiliar os demais agentes na construção "
+            "de uma solução fundamentada."
         )
 
     def invoke(self, mensagem):

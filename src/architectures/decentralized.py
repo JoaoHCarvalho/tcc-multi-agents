@@ -1,4 +1,3 @@
-import time
 
 from agents.pesquisador import criar_agente_pesquisador
 from agents.analista import criar_agente_analista
@@ -6,13 +5,10 @@ from agents.avaliador import criar_agente_avaliador
 
 from metrics.collector import MetricCollector
 
-from langchain_google_genai.chat_models import GoogleAPIError
-
 
 class ArquiteturaDescentralizada:
 
     def __init__(self):
-
         self.pesquisador = criar_agente_pesquisador()
         self.analista = criar_agente_analista()
         self.avaliador = criar_agente_avaliador()
@@ -27,13 +23,10 @@ class ArquiteturaDescentralizada:
             return content
 
         if isinstance(content, list):
-
             textos = []
 
             for bloco in content:
-
                 if isinstance(bloco, dict):
-
                     texto = bloco.get("text")
 
                     if texto:
@@ -55,41 +48,18 @@ class ArquiteturaDescentralizada:
         agente,
         nome_agente,
         mensagem,
-        collector,
-        max_tentativas=4
+        collector
     ):
+        resposta = agente.invoke(mensagem)
 
-        for tentativa in range(max_tentativas):
+        collector.register_llm_call(
+            agent_name=nome_agente,
+            usage_metadata=resposta.usage_metadata
+        )
 
-            try:
-
-                resposta = agente.invoke(
-                    mensagem
-                )
-
-                collector.register_llm_call(
-                    agent_name=nome_agente,
-                    usage_metadata=resposta.usage_metadata
-                )
-
-                return self.extrair_texto_resposta(
-                    resposta.content
-                )
-
-            except GoogleAPIError:
-
-                if tentativa == max_tentativas - 1:
-                    raise
-
-                espera = 5 * (tentativa + 1)
-
-                print(
-                    f"\nErro temporário no agente "
-                    f"'{nome_agente}'. "
-                    f"Nova tentativa em {espera}s..."
-                )
-
-                time.sleep(espera)
+        return self.extrair_texto_resposta(
+            resposta.content
+        )
 
     # ==========================================
     # EXECUÇÃO DA ARQUITETURA
@@ -172,12 +142,11 @@ sem considerar respostas de outros agentes.
 
             # ======================================
             # RODADA 2
-            # GRAPH-MESH / PEER-TO-PEER
+            # COMUNICAÇÃO PEER-TO-PEER
             # ======================================
 
             # --------------------------------------
-            # Analista -> Pesquisador
-            # Avaliador -> Pesquisador
+            # ANALISTA E AVALIADOR -> PESQUISADOR
             # --------------------------------------
 
             collector.register_message(
@@ -220,8 +189,7 @@ problemas e produza uma contribuição revisada.
             )
 
             # --------------------------------------
-            # Pesquisador -> Analista
-            # Avaliador -> Analista
+            # PESQUISADOR E AVALIADOR -> ANALISTA
             # --------------------------------------
 
             collector.register_message(
@@ -264,8 +232,7 @@ coerente e adequada à tarefa.
             )
 
             # --------------------------------------
-            # Pesquisador -> Avaliador
-            # Analista -> Avaliador
+            # PESQUISADOR E ANALISTA -> AVALIADOR
             # --------------------------------------
 
             collector.register_message(
@@ -313,36 +280,23 @@ que recebeu diretamente de seus pares.
             )
 
         finally:
-
             collector.finish()
+            collector.close()
 
         return {
-
             # Primeira rodada
-            "pesquisa_inicial":
-                pesquisa_inicial,
-
-            "analise_inicial":
-                analise_inicial,
-
-            "avaliacao_inicial":
-                avaliacao_inicial,
+            "pesquisa_inicial": pesquisa_inicial,
+            "analise_inicial": analise_inicial,
+            "avaliacao_inicial": avaliacao_inicial,
 
             # Segunda rodada
-            "pesquisa_revisada":
-                pesquisa_revisada,
+            "pesquisa_revisada": pesquisa_revisada,
+            "analise_revisada": analise_revisada,
+            "avaliacao_revisada": avaliacao_revisada,
 
-            "analise_revisada":
-                analise_revisada,
-
-            "avaliacao_revisada":
-                avaliacao_revisada,
-
-            # Saída do sistema
-            "resposta_final":
-                avaliacao_revisada,
+            # Saída final
+            "resposta_final": avaliacao_revisada,
 
             # Métricas
-            "metricas":
-                collector.get_results()
+            "metricas": collector.get_results()
         }

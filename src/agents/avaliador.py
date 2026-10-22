@@ -1,4 +1,4 @@
-from langchain_google_genai import ChatGoogleGenerativeAI
+from config import criar_modelo
 from langchain_core.messages import SystemMessage, HumanMessage
 
 from config import MODEL_NAME
@@ -7,15 +7,22 @@ from config import MODEL_NAME
 class AgenteAvaliador:
 
     def __init__(self):
-        self.modelo = ChatGoogleGenerativeAI(
-            model=MODEL_NAME
-        )
+        self.modelo = criar_modelo()
 
         self.system_prompt = (
-            "Você é o agente avaliador. "
-            "Sua função é identificar limitações, riscos, inconsistências "
-            "e critérios de qualidade relevantes para a tarefa. "
-            "Você deve responder apenas ao coordenador central."
+            "Você é um agente avaliador especializado em revisão crítica "
+            "e avaliação de soluções. "
+            "Sua função é examinar as respostas e propostas apresentadas, "
+            "verificando sua coerência, clareza, completude e adequação "
+            "aos requisitos da tarefa. "
+            "Identifique erros, inconsistências, omissões e possíveis "
+            "oportunidades de melhoria. "
+            "Avalie se as conclusões são sustentadas pelas informações "
+            "disponíveis e se os requisitos solicitados foram atendidos. "
+            "Apresente observações objetivas e recomendações justificadas "
+            "para melhorar a qualidade da solução. "
+            "Não considere uma resposta correta apenas por ter sido "
+            "produzida por outro agente."
         )
 
     def invoke(self, mensagem):

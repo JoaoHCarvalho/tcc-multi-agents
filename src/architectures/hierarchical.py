@@ -1,4 +1,3 @@
-import time
 
 from agents.coordenador import criar_agente_coordenador
 from agents.supervisor import criar_agente_supervisor
@@ -7,8 +6,6 @@ from agents.analista import criar_agente_analista
 from agents.avaliador import criar_agente_avaliador
 
 from metrics.collector import MetricCollector
-
-from langchain_google_genai.chat_models import GoogleAPIError
 
 
 class ArquiteturaHierarquica:
@@ -29,19 +26,21 @@ class ArquiteturaHierarquica:
         self.analista = criar_agente_analista()
         self.avaliador = criar_agente_avaliador()
 
+    # ==========================================
+    # CONVERSÃO DA RESPOSTA
+    # ==========================================
+
     def extrair_texto_resposta(self, content):
 
         if isinstance(content, str):
             return content
 
         if isinstance(content, list):
-
             textos = []
 
             for bloco in content:
 
                 if isinstance(bloco, dict):
-
                     texto = bloco.get("text")
 
                     if texto:
@@ -54,46 +53,32 @@ class ArquiteturaHierarquica:
 
         return str(content)
 
+    # ==========================================
+    # EXECUÇÃO DE UM AGENTE
+    # ==========================================
+
     def executar_agente(
         self,
         agente,
         nome_agente,
         mensagem,
-        collector,
-        max_tentativas=4
+        collector
     ):
 
-        for tentativa in range(max_tentativas):
+        resposta = agente.invoke(mensagem)
 
-            try:
+        collector.register_llm_call(
+            agent_name=nome_agente,
+            usage_metadata=resposta.usage_metadata
+        )
 
-                resposta = agente.invoke(
-                    mensagem
-                )
+        return self.extrair_texto_resposta(
+            resposta.content
+        )
 
-                collector.register_llm_call(
-                    agent_name=nome_agente,
-                    usage_metadata=resposta.usage_metadata
-                )
-
-                return self.extrair_texto_resposta(
-                    resposta.content
-                )
-
-            except GoogleAPIError:
-
-                if tentativa == max_tentativas - 1:
-                    raise
-
-                espera = 5 * (tentativa + 1)
-
-                print(
-                    f"\nErro temporário no agente "
-                    f"'{nome_agente}'. "
-                    f"Nova tentativa em {espera}s..."
-                )
-
-                time.sleep(espera)
+    # ==========================================
+    # EXECUÇÃO DA ARQUITETURA
+    # ==========================================
 
     def executar(self, tarefa):
 
@@ -416,37 +401,23 @@ coerente e completa para a tarefa original.
             )
 
         finally:
-
             collector.finish()
+            collector.close()
 
         return {
-            "planejamento_geral":
-                planejamento_geral,
+            "planejamento_geral": planejamento_geral,
 
-            "plano_supervisor_a":
-                plano_a,
+            "plano_supervisor_a": plano_a,
+            "plano_supervisor_b": plano_b,
 
-            "plano_supervisor_b":
-                plano_b,
+            "pesquisa": pesquisa,
+            "analise": analise,
+            "avaliacao": avaliacao,
 
-            "pesquisa":
-                pesquisa,
+            "resultado_supervisor_a": resultado_a,
+            "resultado_supervisor_b": resultado_b,
 
-            "analise":
-                analise,
+            "resposta_final": resposta_final,
 
-            "avaliacao":
-                avaliacao,
-
-            "resultado_supervisor_a":
-                resultado_a,
-
-            "resultado_supervisor_b":
-                resultado_b,
-
-            "resposta_final":
-                resposta_final,
-
-            "metricas":
-                collector.get_results()
+            "metricas": collector.get_results()
         }

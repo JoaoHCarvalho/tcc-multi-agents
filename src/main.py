@@ -1,314 +1,322 @@
-from pathlib import Path
 
+# Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+# .venv\Scripts\Activate.ps1
+# python src/main.py
+
+from pathlib import Path
 from dotenv import load_dotenv
+
+# ==========================================
+# CONFIGURAÇÃO INICIAL
+# ==========================================
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-load_dotenv(
-    BASE_DIR / ".env"
-)
+load_dotenv(BASE_DIR / ".env")
 
+from task1 import TAREFAS
 
-from architectures.hierarchical import (
-    ArquiteturaHierarquica
-)
+from architectures.centralized import ArquiteturaCentralizada
+from architectures.decentralized import ArquiteturaDescentralizada
+from architectures.hierarchical import ArquiteturaHierarquica
 
 from metrics.exporter import salvar_resultado_excel
 
 
-def main():
+# ==========================================
+# CONFIGURAÇÃO DO EXPERIMENTO
+# ==========================================
 
-    tarefa_id = "T01"
+ARQUITETURA = "hierarquica"
+TAREFA_ID = "T01"
+EXECUCAO = 1
 
-    execucao = 10
 
-    tarefa = """
-Uma biblioteca universitária deseja desenvolver
-um sistema para recomendar livros aos estudantes.
+# ==========================================
+# FUNÇÕES AUXILIARES
+# ==========================================
 
-Proponha uma solução considerando:
-
-- personalização;
-- desempenho;
-- facilidade de manutenção.
-"""
-
-    sistema = ArquiteturaHierarquica()
-
-    resultado = sistema.executar(
-        tarefa
-    )
-
-    metricas = resultado["metricas"]
-
-    # ==========================================
-    # COORDENADOR GERAL
-    # ==========================================
-
+def exibir_secao(titulo, conteudo):
     print("\n==============================")
-    print("PLANEJAMENTO DO COORDENADOR GERAL")
+    print(titulo)
     print("==============================")
+    print(conteudo)
 
-    print(
-        resultado["planejamento_geral"]
-    )
 
-    # ==========================================
-    # SUPERVISOR A
-    # ==========================================
+def exibir_metrica(nome, valor, unidade=""):
+    if valor is None:
+        print(f"{nome}: indisponível")
+    elif isinstance(valor, (int, float)):
+        print(f"{nome}: {valor:.2f}{unidade}")
+    else:
+        print(f"{nome}: {valor}")
 
-    print("\n==============================")
-    print("PLANO DO SUPERVISOR A")
-    print("==============================")
 
-    print(
-        resultado["plano_supervisor_a"]
-    )
+def criar_arquitetura(nome):
+    arquiteturas = {
+        "centralizada": ArquiteturaCentralizada,
+        "descentralizada": ArquiteturaDescentralizada,
+        "hierarquica": ArquiteturaHierarquica
+    }
 
-    # ==========================================
-    # SUPERVISOR B
-    # ==========================================
+    if nome not in arquiteturas:
+        raise ValueError(
+            f"Arquitetura desconhecida: {nome}"
+        )
 
-    print("\n==============================")
-    print("PLANO DO SUPERVISOR B")
-    print("==============================")
+    return arquiteturas[nome]()
 
-    print(
-        resultado["plano_supervisor_b"]
-    )
 
-    # ==========================================
-    # PESQUISADOR
-    # ==========================================
+# ==========================================
+# EXIBIÇÃO DAS RESPOSTAS
+# ==========================================
 
-    print("\n==============================")
-    print("RESPOSTA DO PESQUISADOR")
-    print("==============================")
+def exibir_respostas(resultado, arquitetura):
 
-    print(
-        resultado["pesquisa"]
-    )
+    if arquitetura == "centralizada":
 
-    # ==========================================
-    # ANALISTA
-    # ==========================================
+        exibir_secao(
+            "PLANEJAMENTO DO COORDENADOR",
+            resultado["planejamento"]
+        )
 
-    print("\n==============================")
-    print("RESPOSTA DO ANALISTA")
-    print("==============================")
+        exibir_secao(
+            "RESPOSTA DO PESQUISADOR",
+            resultado["pesquisa"]
+        )
 
-    print(
-        resultado["analise"]
-    )
+        exibir_secao(
+            "RESPOSTA DO ANALISTA",
+            resultado["analise"]
+        )
 
-    # ==========================================
-    # AVALIADOR
-    # ==========================================
+        exibir_secao(
+            "RESPOSTA DO AVALIADOR",
+            resultado["avaliacao"]
+        )
 
-    print("\n==============================")
-    print("RESPOSTA DO AVALIADOR")
-    print("==============================")
+    elif arquitetura == "descentralizada":
 
-    print(
-        resultado["avaliacao"]
-    )
+        exibir_secao(
+            "PESQUISA INICIAL",
+            resultado["pesquisa_inicial"]
+        )
 
-    # ==========================================
-    # CONSOLIDAÇÃO DO SUPERVISOR A
-    # ==========================================
+        exibir_secao(
+            "ANÁLISE INICIAL",
+            resultado["analise_inicial"]
+        )
 
-    print("\n==============================")
-    print("RESULTADO DO SUPERVISOR A")
-    print("==============================")
+        exibir_secao(
+            "AVALIAÇÃO INICIAL",
+            resultado["avaliacao_inicial"]
+        )
 
-    print(
-        resultado["resultado_supervisor_a"]
-    )
+        exibir_secao(
+            "PESQUISA REVISADA",
+            resultado["pesquisa_revisada"]
+        )
 
-    # ==========================================
-    # CONSOLIDAÇÃO DO SUPERVISOR B
-    # ==========================================
+        exibir_secao(
+            "ANÁLISE REVISADA",
+            resultado["analise_revisada"]
+        )
 
-    print("\n==============================")
-    print("RESULTADO DO SUPERVISOR B")
-    print("==============================")
+        exibir_secao(
+            "AVALIAÇÃO REVISADA",
+            resultado["avaliacao_revisada"]
+        )
+    
+    elif arquitetura == "hierarquica":
 
-    print(
-        resultado["resultado_supervisor_b"]
-    )
+        exibir_secao(
+            "PLANEJAMENTO GERAL",
+            resultado["planejamento_geral"]
+        )
 
-    # ==========================================
-    # RESPOSTA FINAL
-    # ==========================================
+        exibir_secao(
+            "PLANO DO SUPERVISOR A",
+            resultado["plano_supervisor_a"]
+        )
 
-    print("\n==============================")
-    print("RESPOSTA FINAL DO COORDENADOR")
-    print("==============================")
+        exibir_secao(
+            "PLANO DO SUPERVISOR B",
+            resultado["plano_supervisor_b"]
+        )
 
-    print(
+        exibir_secao(
+            "RESPOSTA DO PESQUISADOR",
+            resultado["pesquisa"]
+        )
+
+        exibir_secao(
+            "RESPOSTA DO ANALISTA",
+            resultado["analise"]
+        )
+
+        exibir_secao(
+            "RESPOSTA DO AVALIADOR",
+            resultado["avaliacao"]
+        )
+
+        exibir_secao(
+            "RESULTADO DO SUPERVISOR A",
+            resultado["resultado_supervisor_a"]
+        )
+
+        exibir_secao(
+            "RESULTADO DO SUPERVISOR B",
+            resultado["resultado_supervisor_b"]
+        )
+
+
+    exibir_secao(
+        "RESPOSTA FINAL",
         resultado["resposta_final"]
     )
 
-    # ==========================================
-    # MÉTRICAS GERAIS
-    # ==========================================
 
-    print("\n==============================")
-    print("MÉTRICAS")
-    print("==============================")
+# ==========================================
+# EXIBIÇÃO DAS MÉTRICAS
+# ==========================================
 
-    print(
-        f"Tempo de execução: "
-        f"{metricas['execution_time_seconds']:.2f} s"
+def exibir_metricas(metricas):
+
+    exibir_secao("MÉTRICAS GERAIS", "")
+
+    exibir_metrica(
+        "Tempo de execução",
+        metricas.get("execution_time_seconds"),
+        " s"
     )
 
-    print(
-        f"Tokens de entrada: "
-        f"{metricas['input_tokens']}"
-    )
-
-    print(
-        f"Tokens de saída: "
-        f"{metricas['output_tokens']}"
-    )
-
-    print(
-        f"Tokens de raciocínio: "
-        f"{metricas['reasoning_tokens']}"
-    )
-
-    print(
-        f"Tokens totais: "
-        f"{metricas['total_tokens']}"
-    )
-
-    print(
-        f"Chamadas ao LLM: "
-        f"{metricas['llm_calls']}"
-    )
-
-    print(
-        f"Mensagens entre agentes: "
-        f"{metricas['messages_sent']}"
-    )
-
-    print(
-        f"CPU média: "
-        f"{metricas['cpu_average_percent']:.2f}%"
-    )
-
-    print(
-        f"CPU máxima: "
-        f"{metricas['cpu_peak_percent']:.2f}%"
-    )
-
-    print(
-        f"Memória inicial: "
-        f"{metricas['memory_initial_mb']:.2f} MB"
-    )
-
-    print(
-        f"Memória média: "
-        f"{metricas['memory_average_mb']:.2f} MB"
-    )
-
-    print(
-        f"Memória final: "
-        f"{metricas['memory_final_mb']:.2f} MB"
-    )
-
-    print(
-        f"Memória máxima: "
-        f"{metricas['memory_peak_mb']:.2f} MB"
-    )
-
-    # ==========================================
-    # CHAMADAS POR AGENTE
-    # ==========================================
-
-    print("\n==============================")
-    print("CHAMADAS POR AGENTE")
-    print("==============================")
-
-    for agente, quantidade in metricas[
-        "agent_calls"
-    ].items():
-
-        print(
-            f"{agente}: {quantidade}"
-        )
-
-    # ==========================================
-    # TOKENS POR AGENTE
-    # ==========================================
-
-    print("\n==============================")
-    print("TOKENS POR AGENTE")
-    print("==============================")
-
-    for agente, tokens in metricas[
-        "agent_tokens"
-    ].items():
-
-        print(
-            f"\n{agente.upper()}"
-        )
-
-        print(
-            f"  Entrada: "
-            f"{tokens['input_tokens']}"
-        )
-
-        print(
-            f"  Saída: "
-            f"{tokens['output_tokens']}"
-        )
-
-        print(
-            f"  Raciocínio: "
-            f"{tokens['reasoning_tokens']}"
-        )
-
-        print(
-            f"  Total: "
-            f"{tokens['total_tokens']}"
-        )
-
-    # ==========================================
-    # FLUXO DAS MENSAGENS
-    # ==========================================
-
-    print("\n==============================")
-    print("FLUXO DAS MENSAGENS")
-    print("==============================")
-
-    for mensagem in metricas[
-        "message_log"
+    for nome, chave in [
+        ("Tokens de entrada", "input_tokens"),
+        ("Tokens de saída", "output_tokens"),
+        ("Tokens de raciocínio", "reasoning_tokens"),
+        ("Tokens totais", "total_tokens"),
+        ("Chamadas ao LLM", "llm_calls"),
+        ("Mensagens entre agentes", "messages_sent")
     ]:
+        exibir_metrica(nome, metricas.get(chave))
 
+    exibir_secao("PROCESSO PYTHON", "")
+
+    for nome, chave, unidade in [
+        ("CPU média", "cpu_average_percent", "%"),
+        ("CPU máxima", "cpu_peak_percent", "%"),
+        ("Memória inicial", "memory_initial_mb", " MB"),
+        ("Memória média", "memory_average_mb", " MB"),
+        ("Memória final", "memory_final_mb", " MB"),
+        ("Memória máxima", "memory_peak_mb", " MB")
+    ]:
+        exibir_metrica(nome, metricas.get(chave), unidade)
+
+    exibir_secao("SISTEMA OPERACIONAL", "")
+
+    for nome, chave, unidade in [
+        ("CPU média", "system_cpu_average_percent", "%"),
+        ("CPU máxima", "system_cpu_peak_percent", "%"),
+        ("RAM média", "system_ram_average_mb", " MB"),
+        ("RAM máxima", "system_ram_peak_mb", " MB")
+    ]:
+        exibir_metrica(nome, metricas.get(chave), unidade)
+
+    exibir_secao("PROCESSOS OLLAMA", "")
+
+    for nome, chave, unidade in [
+        ("CPU média", "ollama_cpu_average_percent", "%"),
+        ("CPU máxima", "ollama_cpu_peak_percent", "%"),
+        ("RAM média", "ollama_memory_average_mb", " MB"),
+        ("RAM máxima", "ollama_memory_peak_mb", " MB")
+    ]:
+        exibir_metrica(nome, metricas.get(chave), unidade)
+
+    exibir_secao("GPU NVIDIA", "")
+
+    for nome, chave, unidade in [
+        ("GPU média", "gpu_average_percent", "%"),
+        ("GPU máxima", "gpu_peak_percent", "%"),
+        ("VRAM média", "vram_average_mb", " MB"),
+        ("VRAM máxima", "vram_peak_mb", " MB")
+    ]:
+        exibir_metrica(nome, metricas.get(chave), unidade)
+
+    exibir_secao("CHAMADAS POR AGENTE", "")
+
+    for agente, quantidade in metricas.get(
+        "agent_calls", {}
+    ).items():
+        print(f"{agente}: {quantidade}")
+
+    exibir_secao("TOKENS POR AGENTE", "")
+
+    for agente, tokens in metricas.get(
+        "agent_tokens", {}
+    ).items():
+
+        print(f"\n{agente.upper()}")
+
+        for nome, chave in [
+            ("Entrada", "input_tokens"),
+            ("Saída", "output_tokens"),
+            ("Raciocínio", "reasoning_tokens"),
+            ("Total", "total_tokens")
+        ]:
+            print(f"  {nome}: {tokens.get(chave, 0)}")
+
+    exibir_secao("FLUXO DAS MENSAGENS", "")
+
+    for mensagem in metricas.get("message_log", []):
         print(
             f"{mensagem['sender']} "
-            f"-> "
-            f"{mensagem['receiver']}"
+            f"-> {mensagem['receiver']}"
         )
 
-    # ==========================================
-    # EXPORTAR PARA EXCEL
-    # ==========================================
+
+# ==========================================
+# FUNÇÃO PRINCIPAL
+# ==========================================
+
+def main():
+
+    tarefa = TAREFAS[TAREFA_ID]
+
+    sistema = criar_arquitetura(
+        ARQUITETURA
+    )
+
+    print(f"\nArquitetura: {ARQUITETURA}")
+    print(f"Tarefa: {TAREFA_ID}")
+    print(f"Execução: {EXECUCAO}")
+
+    resultado = sistema.executar(tarefa)
+
+    metricas = resultado["metricas"]
+
+    exibir_respostas(
+        resultado,
+        ARQUITETURA
+    )
+
+    exibir_metricas(metricas)
+
+    # ======================================
+    # EXPORTAÇÃO PARA EXCEL
+    # ======================================
 
     salvar_resultado_excel(
         metricas=metricas,
-        arquitetura="Hierárquica",
-        tarefa=tarefa_id,
-        execucao=execucao,
-        resposta_final=resultado[
-            "resposta_final"
-        ]
+        arquitetura=ARQUITETURA.capitalize(),
+        tarefa=TAREFA_ID,
+        execucao=EXECUCAO,
+        resposta_final=resultado["resposta_final"]
     )
 
-    print("\n==============================")
-    print("EXECUÇÃO FINALIZADA")
-    print("==============================")
+    exibir_secao(
+        "EXECUÇÃO FINALIZADA",
+        "Resultados exportados com sucesso."
+    )
 
 
 if __name__ == "__main__":
