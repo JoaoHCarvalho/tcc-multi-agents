@@ -20,3 +20,4 @@ python src/main.py
 
 python src/importar_gsm8k_excel.py results/gsm8k_results.jsonl --excel results/resultados.xlsx
 python src/run_gsm8k.py --dataset data/gsm8k_test.jsonl --limit 100 --selection data/gsm8k_selected_100.json --output results/gsm8k_results.jsonl --excel results/resultados.xlsx
+python src/run_gsm8k.py --dataset data/gsm8k_test.jsonl --output results/gsm8k_results.jsonl --excel results/resultados.xlsx
