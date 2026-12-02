@@ -1,14 +1,5 @@
-
-# Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-# .venv\Scripts\Activate.ps1
-# python src/main.py
-
 from pathlib import Path
 from dotenv import load_dotenv
-
-# ==========================================
-# CONFIGURAÇÃO INICIAL
-# ==========================================
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -22,19 +13,9 @@ from architectures.hierarchical import ArquiteturaHierarquica
 
 from metrics.exporter import salvar_resultado_excel
 
-
-# ==========================================
-# CONFIGURAÇÃO DO EXPERIMENTO
-# ==========================================
-
 ARQUITETURA = "centralizada"
 TAREFA_ID = "T01"
 EXECUCAO = 1
-
-
-# ==========================================
-# FUNÇÕES AUXILIARES
-# ==========================================
 
 def exibir_secao(titulo, conteudo):
     print("\n==============================")
@@ -65,11 +46,6 @@ def criar_arquitetura(nome):
         )
 
     return arquiteturas[nome]()
-
-
-# ==========================================
-# EXIBIÇÃO DAS RESPOSTAS
-# ==========================================
 
 def exibir_respostas(resultado, arquitetura):
 
@@ -175,11 +151,6 @@ def exibir_respostas(resultado, arquitetura):
         resultado["resposta_final"]
     )
 
-
-# ==========================================
-# EXIBIÇÃO DAS MÉTRICAS
-# ==========================================
-
 def exibir_metricas(metricas):
 
     exibir_secao("MÉTRICAS GERAIS", "")
@@ -273,11 +244,6 @@ def exibir_metricas(metricas):
             f"-> {mensagem['receiver']}"
         )
 
-
-# ==========================================
-# FUNÇÃO PRINCIPAL
-# ==========================================
-
 def main():
 
     tarefa = TAREFAS[TAREFA_ID]
@@ -300,11 +266,7 @@ def main():
     )
 
     exibir_metricas(metricas)
-
-    # ======================================
-    # EXPORTAÇÃO PARA EXCEL
-    # ======================================
-
+    
     salvar_resultado_excel(
         metricas=metricas,
         arquitetura=ARQUITETURA.capitalize(),

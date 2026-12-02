@@ -1,8 +1,3 @@
-"""Sincroniza resultados GSM8K de arquivos JSONL para uma aba Excel.
-
-A chave única é (arquivo JSONL, arquitetura, questão); novos pilotos em
-arquivos distintos são preservados como execuções independentes.
-"""
 import json
 from pathlib import Path
 from openpyxl import Workbook, load_workbook

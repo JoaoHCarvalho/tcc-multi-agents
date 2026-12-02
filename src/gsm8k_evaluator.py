@@ -1,5 +1,4 @@
 import re
-# Reconhece Markdown e frases conclusivas, sem capturar cálculos intermediários.
 FINAL_PATTERN = re.compile(
     r'(?:resposta\s+final|final\s+answer)\s*(?:\*{0,2})\s*[:=]\s*(?:\*{0,2})\s*([-+]?\d[\d.,]*)',
     re.I,

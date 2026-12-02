@@ -1,12 +1,3 @@
-"""Executa questões GSM8K nas três arquiteturas existentes, sem alterar seus fluxos.
-
-Uso (na raiz do projeto):
-    python src/run_gsm8k.py --dataset data/gsm8k_test.jsonl --limit 2
-    python src/run_gsm8k.py --dataset data/gsm8k_test.jsonl --limit 100
-
-O dataset deve ser JSONL com campos 'question' e 'answer' (GSM8K test).
-Os mesmos IDs selecionados são persistidos em --selection, para comparação pareada.
-"""
 import argparse
 import csv
 import json
@@ -112,7 +103,6 @@ def main():
                 print(f'Ignorando concluída: {name} {task["id"]}')
                 continue
             print(f'[{name}] questão {index}/{len(selected)} id={task["id"]}', flush=True)
-            # O texto de entrada é idêntico para as três arquiteturas.
             prompt = (f'Resolva o problema matemático abaixo. Apresente o raciocínio e '
                       f'encerre com uma linha no formato exato "Resposta final: NUMERO". '
                       f'Use apenas um número nessa linha, sem unidade.\n\n{task["question"]}')
@@ -142,7 +132,7 @@ def main():
             try:
                 sincronizar_jsonl_excel([args.output], args.excel)
             except (OSError, PermissionError) as exc:
-                print(f'  Aviso: não foi possível atualizar o Excel: {exc}. O JSONL está salvo; feche o Excel e execute a sincronização novamente.', file=sys.stderr)
+                print(f'  nao foi possivel atualizar o Excel: {exc}. O JSONL esta salvo; feche o Excel e execute novamente.', file=sys.stderr)
             if record['status'] == 'ok':
                 completed.add(key)
 

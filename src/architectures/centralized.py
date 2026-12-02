@@ -61,9 +61,6 @@ class ArquiteturaCentralizada:
         collector.start()
 
         try:
-            # ======================================
-            # 1. COORDENADOR PLANEJA
-            # ======================================
 
             planejamento = self.executar_agente(
                 self.coordenador,
@@ -88,10 +85,6 @@ e distribuir o trabalho.
 """,
                 collector
             )
-
-            # ======================================
-            # 2. COORDENADOR -> PESQUISADOR
-            # ======================================
 
             collector.register_message(
                 "coordenador",
@@ -123,10 +116,6 @@ ao Coordenador Central.
                 "coordenador"
             )
 
-            # ======================================
-            # 3. COORDENADOR -> ANALISTA
-            # ======================================
-
             collector.register_message(
                 "coordenador",
                 "analista"
@@ -156,10 +145,6 @@ ao Coordenador Central.
                 "analista",
                 "coordenador"
             )
-
-            # ======================================
-            # 4. COORDENADOR -> AVALIADOR
-            # ======================================
 
             collector.register_message(
                 "coordenador",
@@ -193,10 +178,6 @@ ao Coordenador Central.
                 "avaliador",
                 "coordenador"
             )
-
-            # ======================================
-            # 5. COORDENADOR CONSOLIDA
-            # ======================================
 
             resposta_final = self.executar_agente(
                 self.coordenador,

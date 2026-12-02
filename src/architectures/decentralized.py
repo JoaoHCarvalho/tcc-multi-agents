@@ -13,10 +13,6 @@ class ArquiteturaDescentralizada:
         self.analista = criar_agente_analista()
         self.avaliador = criar_agente_avaliador()
 
-    # ==========================================
-    # CONVERSÃO DA RESPOSTA
-    # ==========================================
-
     def extrair_texto_resposta(self, content):
 
         if isinstance(content, str):
@@ -39,10 +35,6 @@ class ArquiteturaDescentralizada:
 
         return str(content)
 
-    # ==========================================
-    # EXECUÇÃO DE UM AGENTE
-    # ==========================================
-
     def executar_agente(
         self,
         agente,
@@ -61,10 +53,6 @@ class ArquiteturaDescentralizada:
             resposta.content
         )
 
-    # ==========================================
-    # EXECUÇÃO DA ARQUITETURA
-    # ==========================================
-
     def executar(self, tarefa):
 
         collector = MetricCollector(
@@ -74,11 +62,6 @@ class ArquiteturaDescentralizada:
         collector.start()
 
         try:
-
-            # ======================================
-            # RODADA 1
-            # RESPOSTAS INDEPENDENTES
-            # ======================================
 
             pesquisa_inicial = self.executar_agente(
                 self.pesquisador,
@@ -140,15 +123,6 @@ sem considerar respostas de outros agentes.
                 collector
             )
 
-            # ======================================
-            # RODADA 2
-            # COMUNICAÇÃO PEER-TO-PEER
-            # ======================================
-
-            # --------------------------------------
-            # ANALISTA E AVALIADOR -> PESQUISADOR
-            # --------------------------------------
-
             collector.register_message(
                 "analista",
                 "pesquisador"
@@ -188,10 +162,6 @@ problemas e produza uma contribuição revisada.
                 collector
             )
 
-            # --------------------------------------
-            # PESQUISADOR E AVALIADOR -> ANALISTA
-            # --------------------------------------
-
             collector.register_message(
                 "pesquisador",
                 "analista"
@@ -230,10 +200,6 @@ coerente e adequada à tarefa.
 """,
                 collector
             )
-
-            # --------------------------------------
-            # PESQUISADOR E ANALISTA -> AVALIADOR
-            # --------------------------------------
 
             collector.register_message(
                 "pesquisador",

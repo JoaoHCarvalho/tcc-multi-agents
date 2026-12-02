@@ -26,10 +26,6 @@ class ArquiteturaHierarquica:
         self.analista = criar_agente_analista()
         self.avaliador = criar_agente_avaliador()
 
-    # ==========================================
-    # CONVERSÃO DA RESPOSTA
-    # ==========================================
-
     def extrair_texto_resposta(self, content):
 
         if isinstance(content, str):
@@ -53,10 +49,6 @@ class ArquiteturaHierarquica:
 
         return str(content)
 
-    # ==========================================
-    # EXECUÇÃO DE UM AGENTE
-    # ==========================================
-
     def executar_agente(
         self,
         agente,
@@ -76,10 +68,6 @@ class ArquiteturaHierarquica:
             resposta.content
         )
 
-    # ==========================================
-    # EXECUÇÃO DA ARQUITETURA
-    # ==========================================
-
     def executar(self, tarefa):
 
         collector = MetricCollector(
@@ -89,10 +77,6 @@ class ArquiteturaHierarquica:
         collector.start()
 
         try:
-
-            # ======================================
-            # 1. COORDENADOR GERAL
-            # ======================================
 
             planejamento_geral = self.executar_agente(
                 self.coordenador,
@@ -121,10 +105,6 @@ Não produza ainda a resposta final.
 """,
                 collector
             )
-
-            # ======================================
-            # 2. COORDENADOR -> SUPERVISOR A
-            # ======================================
 
             collector.register_message(
                 "coordenador",
@@ -158,10 +138,6 @@ Não resolva completamente a tarefa.
                 collector
             )
 
-            # ======================================
-            # 3. COORDENADOR -> SUPERVISOR B
-            # ======================================
-
             collector.register_message(
                 "coordenador",
                 "supervisor_b"
@@ -189,10 +165,6 @@ Não produza ainda a resposta final.
 """,
                 collector
             )
-
-            # ======================================
-            # 4. SUPERVISOR A -> PESQUISADOR
-            # ======================================
 
             collector.register_message(
                 "supervisor_a",
@@ -224,10 +196,6 @@ ao Supervisor A.
                 "supervisor_a"
             )
 
-            # ======================================
-            # 5. SUPERVISOR A -> ANALISTA
-            # ======================================
-
             collector.register_message(
                 "supervisor_a",
                 "analista"
@@ -257,10 +225,6 @@ ao Supervisor A.
                 "analista",
                 "supervisor_a"
             )
-
-            # ======================================
-            # 6. SUPERVISOR B -> AVALIADOR
-            # ======================================
 
             collector.register_message(
                 "supervisor_b",
@@ -294,10 +258,6 @@ ao Supervisor B.
                 "avaliador",
                 "supervisor_b"
             )
-
-            # ======================================
-            # 7. SUPERVISOR A CONSOLIDA
-            # ======================================
 
             resultado_a = self.executar_agente(
                 self.supervisor_a,
@@ -333,10 +293,6 @@ ser enviado ao Coordenador Geral.
                 "coordenador"
             )
 
-            # ======================================
-            # 8. SUPERVISOR B CONSOLIDA
-            # ======================================
-
             resultado_b = self.executar_agente(
                 self.supervisor_b,
                 "supervisor_b",
@@ -366,10 +322,6 @@ ser enviado ao Coordenador Geral.
                 "supervisor_b",
                 "coordenador"
             )
-
-            # ======================================
-            # 9. COORDENADOR PRODUZ RESPOSTA FINAL
-            # ======================================
 
             resposta_final = self.executar_agente(
                 self.coordenador,

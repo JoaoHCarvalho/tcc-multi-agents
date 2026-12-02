@@ -1,4 +1,3 @@
-"""Gera CSV de resultados e médias por arquitetura, sem dependências externas."""
 import argparse
 import csv
 import json
