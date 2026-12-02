@@ -16,8 +16,6 @@ ollama pull qwen2.5:7b
 ollama serve
 ollama run qwen2.5:7b (ver se tá funcionando)
 
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.venv\Scripts\Activate.ps1
 python src/main.py
 
 python src/importar_gsm8k_excel.py results/gsm8k_results.jsonl --excel results/resultados.xlsx
